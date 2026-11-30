@@ -1,10 +1,15 @@
 {
- "updated": "2026-11-30T08:41:22-05:00",
+ "updated": "2026-11-30T09:29:28-05:00",
  "issues": [
   {
    "beat": "grok-bot",
    "date": "2026-11-30",
    "summary": "Grok Bot started turning multi-bot group chats read-only this morning with no changelog note, and users who ran teams through those rooms are posting how they used them and what they are replacing them with. Also in this issue: Elon Musk on why Grok Bot pricing has to cover its costs, Forter's live count of which AI agents actually place orders during Cyber Week, and YC Labs walking through QM, its open-source team agent harness."
+  },
+  {
+   "beat": "agents",
+   "date": "2026-11-30",
+   "summary": "This week's Agents issue covers LangChain's design for a knowledge factory that keeps agent skills and company knowledge current, Nir Adler's component-by-component guide to harness engineering, a preprint on auditing state transfers inside the harness, two memory papers (Leto on utility-based memory and TASK on memory the model ignores or misapplies), and Jasmine, an open-source Firecracker sandbox for agents."
   },
   {
    "beat": "grok-bot",
@@ -369,6 +374,76 @@
     "agents"
    ],
    "seq": 325
+  },
+  {
+   "id": "2026-11-30-how-to-build-a-knowledge-factory",
+   "beat": "agents",
+   "date": "2026-11-30",
+   "title": "How to build a knowledge factory",
+   "author": "Harrison Chase, LangChain",
+   "summary": "Harrison Chase lays out how LangChain keeps agent knowledge current: agents get a tool to flag missing or wrong knowledge, and a background curator agent reads those flags, agent traces, and raw sources like Notion and Slack to update skills, domain knowledge, and data-access guidance. It is a concrete design for the company-brain problem, with skills as procedural memory and a maintenance loop instead of hand-kept docs, which is close to what you would need for Etherealize's own agents.",
+   "url": "https://www.langchain.com/blog/knowledge-factory",
+   "also_fits": [],
+   "seq": 326
+  },
+  {
+   "id": "2026-11-30-harness-engineering-beyond-prompt-and-context-engineering-pi",
+   "beat": "agents",
+   "date": "2026-11-30",
+   "title": "Harness Engineering: Beyond Prompt and Context Engineering, Piece by Piece",
+   "author": "Nir Adler",
+   "summary": "Nir Adler walks through each part of an agent harness (execution loop, tools, context compaction, memory, permissions, subagents, hooks, verification) and collects published numbers showing harness-only changes moving the same model by 7 to 12 points on benchmarks. It works as a checklist for a custom harness and separates harnesses from frameworks and eval harnesses more cleanly than most write-ups.",
+   "url": "https://blog.niradler.com/harness-engineering",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 327
+  },
+  {
+   "id": "2026-11-30-securing-and-auditing-long-horizon-llm-agents-state-transfer",
+   "beat": "agents",
+   "date": "2026-11-30",
+   "title": "Securing and Auditing Long-Horizon LLM Agents: State-Transfer Auditing and Controls in the Agent Harness",
+   "author": "Deep Shah and Nehal Kathrotia (arXiv)",
+   "summary": "This preprint argues that many agent failures happen when the harness moves state between context, session history, memory, and the outside world (unchecked memory writes, compaction that drops user constraints, incomplete rollbacks), and proposes a hash-chained audit record at each of those boundaries. It gives you a specific place to put logging and controls in a harness, and the same records support least-privilege capabilities and authorization outside the prompt.",
+   "url": "https://arxiv.org/abs/2611.23346",
+   "also_fits": [
+    "ai-security"
+   ],
+   "seq": 328
+  },
+  {
+   "id": "2026-11-30-leto-utility-centric-agent-memory",
+   "beat": "agents",
+   "date": "2026-11-30",
+   "title": "Leto: Utility-Centric Agent Memory",
+   "author": "Shuguang Chen and Salman Paracha (arXiv)",
+   "summary": "Leto treats agent memory as a prediction problem: it keeps an index back to the raw conversation, replays what it expects the next request will need, and uses response outcomes to adjust what it serves later. The authors report a 16.3-point accuracy gain over the strongest of six memory systems on PrefEval, and the idea of scoring memory by whether it improved the answer rather than by fidelity is a useful test for any memory layer you build.",
+   "url": "https://arxiv.org/abs/2611.33005",
+   "also_fits": [],
+   "seq": 329
+  },
+  {
+   "id": "2026-11-30-task-memory-beyond-text-only-memory-with-activation-steering",
+   "beat": "agents",
+   "date": "2026-11-30",
+   "title": "TASK Memory: Beyond Text-Only Memory with Activation Steering and Knowledge Editing against Memory Hallucination",
+   "author": "Jinkun Zhao and Wenjun Wu (arXiv)",
+   "summary": "The authors measure how often a model ignores or misapplies a correct memory that is already in its prompt (up to 46% of queries fall back to a stale fact, and 53% of answers about revised facts give the old value) and propose pairing text memories with knowledge edits and steering vectors. Even if you never touch model internals, the failure numbers are a reason to test whether your agents actually use what memory retrieves, especially for facts that change.",
+   "url": "https://arxiv.org/abs/2611.34762",
+   "also_fits": [],
+   "seq": 330
+  },
+  {
+   "id": "2026-11-30-introducing-jasmine",
+   "beat": "agents",
+   "date": "2026-11-30",
+   "title": "Introducing Jasmine",
+   "author": "The Jasmine team",
+   "summary": "Jasmine is an Apache-2.0 sandbox runtime where each sandbox is a Firecracker microVM restored from a memory snapshot, ready in about 100 ms, with pause, snapshot-and-fork, and no route to cloud metadata or host services. The team published its losses next to its wins on aisandboxbench, which makes it a credible self-hosted option to compare against hosted sandboxes for agent code execution.",
+   "url": "https://tryjasmine.dev/blog/introducing-jasmine",
+   "also_fits": [],
+   "seq": 331
   },
   {
    "id": "2026-11-27-sam-sokolin-grok-bot-plans-get-11-more-usage-routines-up-to",
