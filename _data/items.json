@@ -1,10 +1,15 @@
 {
- "updated": "2026-11-30T09:29:28-05:00",
+ "updated": "2026-11-30T09:36:13-05:00",
  "issues": [
   {
    "beat": "grok-bot",
    "date": "2026-11-30",
    "summary": "Grok Bot started turning multi-bot group chats read-only this morning with no changelog note, and users who ran teams through those rooms are posting how they used them and what they are replacing them with. Also in this issue: Elon Musk on why Grok Bot pricing has to cover its costs, Forter's live count of which AI agents actually place orders during Cyber Week, and YC Labs walking through QM, its open-source team agent harness."
+  },
+  {
+   "beat": "ai-enablement",
+   "date": "2026-11-30",
+   "summary": "Allianz published the full history of AllianzGPT, from a 2023 chatbot to an agent workspace used by about 100,000 employees a month. Binance co-CEO He Yi said the exchange loosened its zero-trust permissions during this year's AI push and that this may be linked to its $6.3 billion hack. HM Treasury reappointed the UK's two Financial Services AI Champions to keep driving the sector's AI adoption plan, and AT&T explained the rule it uses before an agent workflow can run without a human checking it."
   },
   {
    "beat": "agents",
@@ -444,6 +449,54 @@
    "url": "https://tryjasmine.dev/blog/introducing-jasmine",
    "also_fits": [],
    "seq": 331
+  },
+  {
+   "id": "2026-11-30-allianz-on-how-allianzgpt-went-from-internal-chatbot-to-the",
+   "beat": "ai-enablement",
+   "date": "2026-11-30",
+   "title": "Allianz on how AllianzGPT went from internal chatbot to the group's standard AI platform",
+   "author": "Allianz",
+   "summary": "Allianz says AllianzGPT reached more than 120,000 users and about 60 million prompts before it was retired in June 2026 for AllianzGPT 2.0, which adds no-code agents, flows, shared spaces and research, is on by default for every employee, and now has about 100,000 monthly users, with 150,000+ people through its AI Run training. It is a rare first-party account from a large insurer and asset manager of the whole arc (default access, no approvals or per-user cost, agents registered before sharing, confidential content blocked automatically, Claude Enterprise and Copilot layered on top), which is a useful template for how Etherealize sets defaults and guardrails.",
+   "url": "https://www.allianz.com/en/mediacenter/news/articles/261130-how-allianzgpt-evolved-into-the-groups-standard-ai-platform.html",
+   "also_fits": [],
+   "seq": 332
+  },
+  {
+   "id": "2026-11-30-binance-co-ceo-he-yi-says-permissions-were-loosened-during-t",
+   "beat": "ai-enablement",
+   "date": "2026-11-30",
+   "title": "Binance co-CEO He Yi says permissions were loosened during the exchange's AI push",
+   "author": "He Yi, Binance (via ChainCatcher and TokenPost)",
+   "summary": "At Binance Blockchain Week in Bangkok on Nov 28, He Yi said Binance had run on zero-trust departmental isolation since 2019 but loosened permissions during this year's aggressive AI push, that this may be linked to the $6.3 billion hack (not a confirmed cause), and that seven employees failed a follow-up social-engineering test; separately she said a year of AI produced only modest efficiency gains and Binance will not replace staff at scale. It is the clearest public case of a crypto firm saying its AI rollout widened internal access, which bears directly on how agent permissions get scoped at a crypto company (also fits the AI Security beat).",
+   "url": "https://www.chaincatcher.com/en/article/2308653",
+   "also_fits": [
+    "ai-security"
+   ],
+   "seq": 333
+  },
+  {
+   "id": "2026-11-30-uk-reappoints-its-financial-services-ai-champions-until-2027",
+   "beat": "ai-enablement",
+   "date": "2026-11-30",
+   "title": "UK reappoints its Financial Services AI Champions until 2027",
+   "author": "HM Treasury",
+   "summary": "HM Treasury reappointed Harriet Rees (Starling Bank CIO) and Rohit Dhawan (Lloyds head of AI) to coordinate the Financial Services AI Adoption Plan through July 2027, citing 86% of UK financial firms having deployed AI, with both naming agentic AI, agentic payments and a clearer regulatory perimeter as next priorities. It shows where a major financial regulator-government pairing is pointing bank adoption next, and agentic payments is close to Etherealize's own territory.",
+   "url": "https://www.gov.uk/government/news/government-reappoints-ai-champions-to-drive-next-phase-of-ai-in-financial-services",
+   "also_fits": [],
+   "seq": 334
+  },
+  {
+   "id": "2026-11-30-at-t-keeps-a-human-on-every-agent-workflow-until-it-reaches",
+   "beat": "ai-enablement",
+   "date": "2026-11-30",
+   "title": "AT&T keeps a human on every agent workflow until it reaches mid-to-high 90s accuracy",
+   "author": "Luke Corbin, AT&T (reported by SiliconANGLE)",
+   "summary": "Luke Corbin of AT&T Business said its Business Agent Foundry has nearly 500 agentic workflows in production, processes about 45 billion tokens a day, lets employees build personal agents freely but routes anything customer-facing through security, privacy and compliance review, and only lets a workflow run unattended once accuracy reaches the mid-to-high 90s. The split between free personal agents and gated business workflows, plus an explicit accuracy bar for autonomy, is a concrete policy Zakk could adapt for Etherealize's agents.",
+   "url": "https://siliconangle.com/2026/11/14/att-uses-agentic-ai-to-reinvent-business-processes-from-the-ground-up/",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 335
   },
   {
    "id": "2026-11-27-sam-sokolin-grok-bot-plans-get-11-more-usage-routines-up-to",
