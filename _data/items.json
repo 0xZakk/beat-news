@@ -1,6 +1,11 @@
 {
- "updated": "2026-11-27T09:57:41-05:00",
+ "updated": "2026-11-30T08:41:22-05:00",
  "issues": [
+  {
+   "beat": "grok-bot",
+   "date": "2026-11-30",
+   "summary": "Grok Bot started turning multi-bot group chats read-only this morning with no changelog note, and users who ran teams through those rooms are posting how they used them and what they are replacing them with. Also in this issue: Elon Musk on why Grok Bot pricing has to cover its costs, Forter's live count of which AI agents actually place orders during Cyber Week, and YC Labs walking through QM, its open-source team agent harness."
+  },
   {
    "beat": "grok-bot",
    "date": "2026-11-27",
@@ -308,6 +313,63 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-11-30-grok-bot-group-chats-are-going-read-only",
+   "beat": "grok-bot",
+   "date": "2026-11-30",
+   "title": "Grok Bot group chats are going read-only",
+   "author": "Michael Hyatt (user report)",
+   "summary": "Starting the morning of Nov 30, Grok Bot users are getting an in-app notice that says \"Group chats are going away,\" existing multi-bot rooms turn read-only, and there is no changelog entry or official post yet; the docs page at docs.x.ai/grok-bot/chat-and-collaboration still describes 2 to 6 Bot groups. If you coordinate bots through shared rooms, that has to move to bot-to-bot handoffs or a coordinator bot, and Dar Gagnon's reply in the same thread lays out what a seven-bot team loses (one instruction heard by every bot, visible handoffs, no duplicated work).",
+   "url": "https://x.com/MichaelHyatt/status/2127376819888312595",
+   "also_fits": [],
+   "seq": 321
+  },
+  {
+   "id": "2026-11-30-replacing-a-group-chat-with-a-temporary-coordinator-bot-per",
+   "beat": "grok-bot",
+   "date": "2026-11-30",
+   "title": "Replacing a group chat with a temporary coordinator bot per project",
+   "author": "R. Dave Jones",
+   "summary": "R. Dave Jones describes how he is replacing his group-chat project rooms: one coordinator bot per long project, built from a single template and named after the project, that passes work between that project's bots and keeps the notes current but never does the work, posts, or approves anything, and hides itself after the project ends or sits quiet for 30 days. It is a concrete pattern you can copy now that rooms are gone, and it keeps approvals, sign-ins and spending with the human.",
+   "url": "https://x.com/r_davidjones/status/2127382146448805909",
+   "also_fits": [],
+   "seq": 322
+  },
+  {
+   "id": "2026-11-30-elon-musk-grok-bot-can-t-scale-as-a-negative-gross-margin-bu",
+   "beat": "grok-bot",
+   "date": "2026-11-30",
+   "title": "Elon Musk: Grok Bot can't scale as a negative gross margin business",
+   "author": "Elon Musk",
+   "summary": "Replying to a user who said Grok Bot usage limits are still very bad compared with ChatGPT dots, Musk wrote on Nov 27 that SpaceXAI can't scale a negative gross margin business, that a bot worth an excellent employee can cost a lot per month and still pay off, and that making it hard to upgrade to higher tiers was a mistake they need to fix; the same day he told users to give bots specialized roles under a manager bot. Read together with the group chat change, this is the clearest public signal that tighter usage and fewer every-bot-reads-everything features are deliberate.",
+   "url": "https://x.com/elonmusk/status/2126413161607692773",
+   "also_fits": [],
+   "seq": 323
+  },
+  {
+   "id": "2026-11-30-forter-s-live-ranking-of-which-ai-agents-place-real-orders",
+   "beat": "grok-bot",
+   "date": "2026-11-30",
+   "title": "Forter's live ranking of which AI agents place real orders",
+   "author": "Forter Intelligence",
+   "summary": "Forter, a fraud prevention company, publishes live counts of agent-placed orders on its merchant network: for Nov 23 to 29 it lists Meta's Muse at 53% of agentic orders, Grok at 19% and ChatGPT protocol checkout at 18%, with 80% of agent orders going through stores' own pages rather than ACP or UCP. It is one of the few public datasets on what these agents actually do with a card, but it only covers orders Forter can identify on its own network, and the viral \"Grok beats ChatGPT\" posts mix its 7-day and 90-day columns.",
+   "url": "https://ai.forter.com/ai-shopping-agents",
+   "also_fits": [],
+   "seq": 324
+  },
+  {
+   "id": "2026-11-30-yc-labs-explains-qm-its-open-source-multiplayer-agent-harnes",
+   "beat": "grok-bot",
+   "date": "2026-11-30",
+   "title": "YC Labs explains QM, its open-source multiplayer agent harness",
+   "author": "Y Combinator",
+   "summary": "In a Nov 28 Full Stack episode, YC Labs' Josh and Regan show how YC runs QM internally: each person and each Slack room gets an always-on agent with its own memory, files, permissions, crons and sandbox, given goals and compute budgets, and the MIT-licensed code is at github.com/yc-software/qm. It is a self-hosted version of the team setup Grok Bot sells (the README names Grok Bot and ChatGPT dots as the hosted alternatives), with shared rooms, admin-gated skills and your own models and keys; it also fits the Agents beat.",
+   "url": "https://x.com/ycombinator/status/2126719032439292126",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 325
+  },
   {
    "id": "2026-11-27-sam-sokolin-grok-bot-plans-get-11-more-usage-routines-up-to",
    "beat": "grok-bot",
