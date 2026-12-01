@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-01T07:44:27-06:00",
+ "updated": "2026-12-01T09:27:21-06:00",
  "issues": [
   {
    "beat": "grok-bot",
    "date": "2026-12-01",
    "summary": "Cursor was renamed Grok Build and rewritten, Elon Musk said yes to model selection in Grok Bot, and Anthropic put a coordinator-style Projects beta into Claude Team and Enterprise that turns on by default for Team orgs on December 9. Also: Jason Calacanis on moving his company from Claude to Grok Bot, SysAid's Dex IT agent with published resolution numbers, and one builder's side-by-side of five agent products."
+  },
+  {
+   "beat": "formal-verification",
+   "date": "2026-12-01",
+   "summary": "This issue covers Datadog's Ephyra, where coding agents write property-based test generators and found 535 previously unknown bugs; Hao AI Lab's vstack plugin, which stops agents from gaming TLA+ checks and found concurrency bugs in SGLang and vLLM; Antithesis putting its testing platform inside coding agents with a self-serve plan; TLAPS-Bench, a benchmark of TLA+ proofs for real systems; Stanford's VeriBench, which shows agents struggle to state the right theorem; and a Warp session this Thursday on TLA+ and property tests for agent-written code."
   },
   {
    "beat": "grok-bot",
@@ -401,6 +406,80 @@
    "url": "https://x.com/vatsal_sanghvi/status/2127105869838200971",
    "also_fits": [],
    "seq": 341
+  },
+  {
+   "id": "2026-12-01-ephyra-a-new-agentic-property-based-testing-library-to-find",
+   "beat": "formal-verification",
+   "date": "2026-12-01",
+   "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+   "author": "Alp Keles, Datadog",
+   "summary": "Datadog open-sourced Ephyra, a Rust property-based testing framework where engineers write the properties and coding agents write and tune the input generators, and Datadog says it found 535 previously unknown bugs across 26 well-tested open source systems, including a 24-year-old OCaml memory-safety bug and a 13-year-old SQLite corruption, with 313 already fixed. It is a concrete split of labor you could copy: humans own the properties, agents do the tedious generator work, and the bug counts give you a real number to point to when arguing for property tests on agent-written code.",
+   "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 342
+  },
+  {
+   "id": "2026-12-01-towards-verifiable-llm-infra-vstack",
+   "beat": "formal-verification",
+   "date": "2026-12-01",
+   "title": "Towards Verifiable LLM Infra (vstack)",
+   "author": "Hao AI Lab, UC San Diego",
+   "summary": "Hao AI Lab released vstack, an open-source Claude Code and Cursor plugin that runs a five-stage verification workflow with TLA+, Z3, and TLAPS, and the lab says it found three classes of RDMA and cache concurrency bugs in SGLang and vLLM, leading to six proposed upstream PRs. The useful part for you is how they block the agent from reward-hacking the model checker (weakening an invariant, deleting a timeout branch, adding an ASSUME) with pinned specs, fidelity checks, and proof gates.",
+   "url": "https://haoailab.com/blogs/verifiable-llm-infra/",
+   "also_fits": [
+    "agentic-engineering"
+   ],
+   "seq": 343
+  },
+  {
+   "id": "2026-12-01-antithesis-for-the-people-coding-agent-plugin-and-self-serve",
+   "beat": "formal-verification",
+   "date": "2026-12-01",
+   "title": "Antithesis for the people: coding-agent plugin and self-serve Teams plan",
+   "author": "Ben Collins, Antithesis",
+   "summary": "Antithesis launched a plugin for Claude Code, Codex, Cursor, Devin, and Replit whose /antithesis command writes workloads, defines properties, runs deterministic simulation tests, and debugs failures, plus a self-serve Teams plan at $2,999 a month; Collins says one prompt had Claude find and fix a HashiCorp Raft bug for about $50 in tokens and 240 Antithesis compute-hours. This makes deterministic simulation testing something an agent can run in its own loop, which is the kind of outside check agent-written distributed or settlement code needs.",
+   "url": "https://antithesis.com/blog/2026/plugin-launch/",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 344
+  },
+  {
+   "id": "2026-12-01-tlaps-bench-formally-proving-correctness-of-real-world-syste",
+   "beat": "formal-verification",
+   "date": "2026-12-01",
+   "title": "TLAPS-Bench: Formally Proving Correctness of Real-World System Specifications with TLA+ Proof System",
+   "author": "Qian Cheng, Tianyin Xu, Murat Demirbas, Markus Kuppe, Igor Konnov, Stephan Merz, Chris Newcombe, and others",
+   "summary": "TLAPS-Bench is a benchmark of 265 proof targets from 95 TLA+ specs of real systems (etcd Raft, ZooKeeper, CCF, MongoDB transactions) with a harness that guards against reward hacking, and the authors report that the best agent, Codex with GPT-6.1 Sol, proved 31 of 70 targets (44.3%). It tells you how far agents can go past model checking into full TLA+ proofs today, and Murat Demirbas's write-up (muratbuffalo.blogspot.com/2026/11/tlaps-bench-formally-proving.html) explains why TLC and Apalache can knock down bad invariants before the prover runs.",
+   "url": "https://arxiv.org/abs/2611.02849",
+   "also_fits": [],
+   "seq": 345
+  },
+  {
+   "id": "2026-12-01-veribench-end-to-end-formal-verification-benchmark-for-ai-co",
+   "beat": "formal-verification",
+   "date": "2026-12-01",
+   "title": "VeriBench: End-to-End Formal Verification Benchmark for AI Coding Agents in Lean 4",
+   "author": "Stanford Digital Repository (VeriBench authors)",
+   "summary": "VeriBench is an 884-task benchmark where agents translate Python into Lean 4 and must write both the specification and the proof, and the authors report agent scores of 0.29 for Codex, 0.22 for Claude Code, and 0.10 for Leanstral v2, with theorem-to-gold equivalence at or below 0.156. Codex and Claude Code got every file to typecheck, so the gap is in stating the right theorem, which backs up the point that a passing proof of the wrong spec is the main risk with AI-written verified code.",
+   "url": "https://doi.org/10.25740/nw314gc8770",
+   "also_fits": [],
+   "seq": 346
+  },
+  {
+   "id": "2026-12-01-trust-coding-agents-with-formal-verification-warp-session-de",
+   "beat": "formal-verification",
+   "date": "2026-12-01",
+   "title": "Trust coding agents with formal verification (Warp session, Dec 3)",
+   "author": "Warp",
+   "summary": "Warp is running a one-hour session on Thursday, Dec 3 at 1:00 PM CT on guardrails for agent-written code, covering static checks, property-based tests, and modeling an app as a state machine in TLA+, with skills you can take to any agent. It is a practitioner walkthrough of the exact stack this beat tracks, and worth watching if you want reusable skills for your own agents.",
+   "url": "https://www.warp.dev/events/trust-coding-agents-with-formal-verification",
+   "also_fits": [
+    "agentic-engineering"
+   ],
+   "seq": 347
   },
   {
    "id": "2026-11-30-grok-bot-group-chats-are-going-read-only",
