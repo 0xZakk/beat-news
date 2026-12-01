@@ -1,6 +1,11 @@
 {
- "updated": "2026-11-30T09:36:13-05:00",
+ "updated": "2026-12-01T07:44:27-06:00",
  "issues": [
+  {
+   "beat": "grok-bot",
+   "date": "2026-12-01",
+   "summary": "Cursor was renamed Grok Build and rewritten, Elon Musk said yes to model selection in Grok Bot, and Anthropic put a coordinator-style Projects beta into Claude Team and Enterprise that turns on by default for Team orgs on December 9. Also: Jason Calacanis on moving his company from Claude to Grok Bot, SysAid's Dex IT agent with published resolution numbers, and one builder's side-by-side of five agent products."
+  },
   {
    "beat": "grok-bot",
    "date": "2026-11-30",
@@ -323,6 +328,80 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-01-cursor-becomes-grok-build-rewritten-from-scratch",
+   "beat": "grok-bot",
+   "date": "2026-12-01",
+   "title": "Cursor becomes Grok Build, rewritten from scratch",
+   "author": "Grok Build (@build)",
+   "summary": "On Nov 30 the Cursor account announced that Cursor is now Grok Build, and said the app was rewritten from scratch and is 3-10x faster with less memory use; the Grok Build CLI now accepts either an X subscription or a Cursor subscription. This changes the names and plan paths Etherealize people will see when they get Grok Bot and the coding agent through the same subscription, so any internal setup docs that say Cursor will need updating.",
+   "url": "https://x.com/build/status/2127470300136964424",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 336
+  },
+  {
+   "id": "2026-12-01-elon-musk-says-model-selection-is-coming-to-grok-bot",
+   "beat": "grok-bot",
+   "date": "2026-12-01",
+   "title": "Elon Musk says model selection is coming to Grok Bot",
+   "author": "Luca Rossi and Elon Musk",
+   "summary": "Luca Rossi wrote that he runs his company on Grok Bot but still opens Claude or Codex for hard tasks like coding because he can't pick the model, and asked if model selection was coming; Musk replied \"Yes\" (x.com/elonmusk/status/2127644803215343708), with no date given. A model picker would let teams route heavy work to a stronger model inside Grok Bot instead of sending people to a second tool, which bears on how Zakk explains Grok Bot's limits to the team.",
+   "url": "https://x.com/lucaronin/status/2127436968577667080",
+   "also_fits": [],
+   "seq": 337
+  },
+  {
+   "id": "2026-12-01-claude-projects-beta-adds-a-project-coordinator-that-runs-pa",
+   "beat": "grok-bot",
+   "date": "2026-12-01",
+   "title": "Claude Projects beta adds a project coordinator that runs parallel threads",
+   "author": "Anthropic",
+   "summary": "Anthropic's help article says the new Projects beta on Team and Enterprise lets a user describe work in one conversation while Claude starts a thread per piece, runs them in parallel, and reports back; for Team orgs it turns on by default December 9 unless an owner clicks Keep disabled, and Chat and Cowork unified turns on by default December 1. This is Anthropic's version of the coordinator-bot-per-project pattern, and the article's admin details (owner-only toggle, no sharing, read-only when off) are a useful comparison for how Grok Bot team bots are governed.",
+   "url": "https://support.claude.com/en/articles/18672918-turn-on-the-new-version-of-projects-for-your-team-or-enterprise-organization",
+   "also_fits": [
+    "swarms"
+   ],
+   "seq": 338
+  },
+  {
+   "id": "2026-12-01-jason-calacanis-says-he-moved-his-company-from-claude-to-gro",
+   "beat": "grok-bot",
+   "date": "2026-12-01",
+   "title": "Jason Calacanis says he moved his company from Claude to Grok Bot",
+   "author": "Jason Calacanis (clip posted by @cb_doge)",
+   "summary": "In a video clip posted Nov 30, Calacanis says he tried competing agents and \"moved everybody in the company from Claude to Grok Bot\"; a FourWeekMBA post notes that Grok Bot sponsors his show. It is a public whole-company switch Zakk can point to, with the sponsorship caveat attached.",
+   "url": "https://x.com/cb_doge/status/2127486546794500101",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 339
+  },
+  {
+   "id": "2026-12-01-sysaid-launches-dex-an-it-agent-that-closes-requests-itself",
+   "beat": "grok-bot",
+   "date": "2026-12-01",
+   "title": "SysAid launches Dex, an IT agent that closes requests itself",
+   "author": "SysAid",
+   "summary": "SysAid says Dex takes IT requests in Teams, Slack, or Google Chat, makes the change inside the policies IT sets, checks the result, and resolved 64% of 5,233 requests from Feb 24 to Nov 5 with no human involved. It is a team-agent product with a published success metric and per-action approvers, which is the shape of report Zakk can ask for when a bot takes on internal ops work.",
+   "url": "https://www.sysaid.com/news/sysaid-launches-dex-autonomous-it-engineer",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 340
+  },
+  {
+   "id": "2026-12-01-one-builder-compares-hermes-grok-bot-claude-code-instinct-an",
+   "beat": "grok-bot",
+   "date": "2026-12-01",
+   "title": "One builder compares Hermes, Grok Bot, Claude Code, Instinct, and Dots",
+   "author": "Vatsal Sanghvi",
+   "summary": "Sanghvi says after trying five agent products he uses Hermes for collaborative Slack work, Grok Bot for personal work across multiple connected accounts (calling the multiple-bots idea the best part), and Claude Code for coding. It is a short, first-hand read on where Grok Bot is seen as weaker (shared Slack work) versus stronger, which matches the gaps Zakk is weighing for team rollout.",
+   "url": "https://x.com/vatsal_sanghvi/status/2127105869838200971",
+   "also_fits": [],
+   "seq": 341
+  },
   {
    "id": "2026-11-30-grok-bot-group-chats-are-going-read-only",
    "beat": "grok-bot",
