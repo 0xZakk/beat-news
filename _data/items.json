@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-01T09:27:21-06:00",
+ "updated": "2026-12-02T07:42:07-06:00",
  "issues": [
+  {
+   "beat": "grok-bot",
+   "date": "2026-12-02",
+   "summary": "Grok Bot routines can now start the moment an event lands (an email, a Slack message, a pull request, a webhook) instead of polling on a schedule, and the Dec 1 release tightens how team and personal routines behave. On the competitor side, Town, AWS, Snowflake, and Microsoft all shipped team-agent products in the last two days, and three of them lead with shared skills and routines that one person builds and the whole team reuses."
+  },
   {
    "beat": "grok-bot",
    "date": "2026-12-01",
@@ -333,6 +338,75 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-02-grok-bot-routines-now-start-on-events-instead-of-schedules",
+   "beat": "grok-bot",
+   "date": "2026-12-02",
+   "title": "Grok Bot routines now start on events instead of schedules",
+   "author": "Grok Bot (xAI)",
+   "summary": "Grok Bot 1.4.0 (Nov 30) lets a routine wake on an event from Slack, GitHub, Origin, Teams, Linear, Sentry, PagerDuty, Gmail, a bot inbox, or a webhook, with filters, and the official @bot post on Dec 1 passed 3.5 million views. The changelog says event-triggered routines don't spend credits on scheduled checks, so it's worth moving any of your polling routines (inbox and Slack watchers especially) over to triggers.",
+   "url": "https://x.com/bot/status/2127825509849743636",
+   "also_fits": [],
+   "seq": 348
+  },
+  {
+   "id": "2026-12-02-grok-bot-1-6-0-changes-how-routines-on-personal-and-team-bot",
+   "beat": "grok-bot",
+   "date": "2026-12-02",
+   "title": "Grok Bot 1.6.0 changes how routines on personal and team Bots behave",
+   "author": "Grok Bot (xAI)",
+   "summary": "The Dec 1 release says a routine on a personal Bot that's shared with a team now turns off, a routine saved on a personal Bot checks its connected apps under the team it was saved in, and a routine that reads nothing for a day pauses and says so. As a team admin on Etherealize's plan, you'll want to know these rules before people start sharing their personal Bots with the team.",
+   "url": "https://x.ai/changelog/bot",
+   "also_fits": [],
+   "seq": 349,
+   "allow_same_url": true
+  },
+  {
+   "id": "2026-12-02-town-launches-town-for-business-with-townies-that-talk-to-ea",
+   "beat": "grok-bot",
+   "date": "2026-12-02",
+   "title": "Town launches Town for Business with Townies that talk to each other",
+   "author": "Town",
+   "summary": "Town's Dec 1 launch gives each employee a Townie that learns from their email, calendar, and docs, lets one Townie ask a teammate's Townie for information within what that person allows, and lets admins roll a routine out so each teammate gets their own copy. It's the closest match yet to the Grok Bot team setup, and its policy engine (Town Sheriff), per-routine spend view, and team skills give you a direct comparison for rollout and cost controls.",
+   "url": "https://www.town.com/press/introducing-town-for-business",
+   "also_fits": [],
+   "seq": 350
+  },
+  {
+   "id": "2026-12-02-aws-launches-shared-kiro-crew-for-teams",
+   "beat": "grok-bot",
+   "date": "2026-12-02",
+   "title": "AWS launches shared Kiro Crew for teams",
+   "author": "Amazon / AWS",
+   "summary": "Amazon says a shared Kiro Crew gives a team one agent workspace with shared memory, skills, and schedules, turns one developer's corrections into skills for everyone, and runs under its own identity, permissions, and inference budget. Giving the agent its own identity and budget instead of borrowing a person's is the pattern to copy for team Bots, and this also fits the Swarms beat since conductor mode coordinates multiple agents.",
+   "url": "https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise",
+   "also_fits": [
+    "swarms"
+   ],
+   "seq": 351
+  },
+  {
+   "id": "2026-12-02-snowflake-introduces-coco-bots-always-on-agents-for-data-tea",
+   "beat": "grok-bot",
+   "date": "2026-12-02",
+   "title": "Snowflake introduces CoCo Bots, always-on agents for data teams",
+   "author": "Snowflake",
+   "summary": "Snowflake's CoCo Bots (private preview, Dec 1) take a plain-language goal like monitoring revenue dashboard pipelines, watch in the background, test fixes in isolation, open a pull request, and draft notes to owners for a person to send. It's a clear example of a vertical vendor building the background agent into its own product, with the same review-before-send pattern you use for drafts.",
+   "url": "https://www.snowflake.com/en/blog/introducing-snowflake-coco-bots/",
+   "also_fits": [],
+   "seq": 352
+  },
+  {
+   "id": "2026-12-02-microsoft-now-sells-copilot-including-cowork-without-a-micro",
+   "beat": "grok-bot",
+   "date": "2026-12-02",
+   "title": "Microsoft now sells Copilot, including Cowork, without a Microsoft 365 subscription",
+   "author": "Microsoft",
+   "summary": "Starting Dec 1, Microsoft sells Copilot on its own, with Copilot Cowork, Code, and Autopilot plus plugins for Google Drive, Sheets, Calendar, and Contacts, and its Dec 1 release notes say Cowork can now drive your local Edge browser on sites you're already signed in to. That puts Microsoft's agent product within reach of Google Workspace companies, which makes it a real alternative to price against Grok Bot.",
+   "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077",
+   "also_fits": [],
+   "seq": 353
+  },
   {
    "id": "2026-12-01-cursor-becomes-grok-build-rewritten-from-scratch",
    "beat": "grok-bot",
