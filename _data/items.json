@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:28:15-06:00",
+ "updated": "2026-12-02T09:30:08-06:00",
  "issues": [
   {
    "beat": "grok-bot",
@@ -10,6 +10,11 @@
    "beat": "ai-enablement",
    "date": "2026-12-02",
    "summary": "This issue covers MUFG's plan with AWS to get every employee using AI, including Claude Code for its developers; DBS Indonesia on tracking AI training and monthly tool use as it moves staff into new roles; a Brazilian payments company's AI Champions program and the approved-tool process it uses to keep shadow AI in check; a Lucerne study finding that Swiss independent asset managers mostly experiment with public chatbots; and KPMG's 2026 American Worker Survey, where daily AI use is up but manager guidance on AI fell."
+  },
+  {
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-02",
+   "summary": "This issue covers GitHub's write-up on rebuilding Copilot code review around several cheaper reviewers instead of one strong one, Datadog's new agent observability Insights and AI Gateway for spend controls, AWS's harness optimizer in Strands Evals, a new arXiv audit showing coding-agent leaderboards can't tell you whether a harness helps one model more than another, Amazon's open-weights Ergo coding model at $1/$3 per million tokens, and Meta's Contributor mode pricing, which trades training rights on your code for much cheaper tokens."
   },
   {
    "beat": "grok-bot",
@@ -468,6 +473,78 @@
    "url": "https://kpmg.com/us/en/media/news/kpmg-american-worker-survey-2026.html",
    "also_fits": [],
    "seq": 358
+  },
+  {
+   "id": "2026-12-02-github-rebuilds-copilot-code-review-around-multiple-independ",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-02",
+   "title": "GitHub rebuilds Copilot code review around multiple independent reviewers and adds a Max tier",
+   "author": "GitHub (Alejandro Carderera de Diego and Timothée Defoin)",
+   "summary": "GitHub says that at a fixed price, several smaller reviewers on complementary models beat one reviewer on a stronger model, and it rebuilt the Lite and Balanced tiers and launched a Max tier (GPT-6.1 Sol, Claude Opus 5.5 and GPT-6 Astra reviewers merged by agentic aggregation) based on online experiments over 1.4 million pull requests. It is a rare published design for AI code review with the exact model mix, the voting versus aggregation tradeoff, and how GitHub measures precision and severity, which you can borrow for our own review setup and cost decisions.",
+   "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+   "also_fits": [
+    "swarms"
+   ],
+   "seq": 359
+  },
+  {
+   "id": "2026-12-02-datadog-makes-insights-for-agent-observability-generally-ava",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-02",
+   "title": "Datadog makes Insights for Agent Observability generally available and adds an AI Gateway for spend policy",
+   "author": "Datadog",
+   "summary": "Datadog announced on Nov 30 that Insights now analyzes production agent traces, groups recurring failures such as retry loops, recommends fixes, hands them to a coding agent, and turns failing interactions into regression cases, alongside a limited-availability AI Gateway that routes LLM traffic through one endpoint and enforces access and spend policies. It is a concrete picture of where observability vendors are taking agent evals and cost control, and a reference point if we decide whether to buy this or keep building it ourselves.",
+   "url": "https://www.datadoghq.com/blog/automate-improvements-datadog-agent-observability/",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 360
+  },
+  {
+   "id": "2026-12-02-strands-evals-adds-harness-optimization-that-tunes-prompts-t",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-02",
+   "title": "Strands Evals adds harness optimization that tunes prompts, tool descriptions and skills against your own tasks",
+   "author": "Strands Agents (AWS)",
+   "summary": "The Strands team released a strands_evals.optimization module that searches for a better harness configuration on your test cases, and says it raised Claude Haiku 5.5 from 60% to 99% task success on tau2-bench telecom while cutting token cost per task by 16%, with every change delivered as a reviewable diff. It treats skills and tool descriptions as things you tune with evals and a held-out set, and it can optimize for the fewest tokens above a pass-rate floor, which fits how you want to run skills and cost at Etherealize.",
+   "url": "https://strandsagents.com/blog/introducing-harness-optimization-strands-evals/",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 361
+  },
+  {
+   "id": "2026-12-02-audit-finds-terminal-bench-and-swe-bench-leaderboards-can-t",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-02",
+   "title": "Audit finds Terminal-Bench and SWE-bench leaderboards can't show whether a harness helps one model more than another",
+   "author": "Yuanyuan Tan et al. (arXiv 2612.00693)",
+   "summary": "The authors checked the top 20 entries on Terminal-Bench 2.0 and SWE-bench Verified and found that none has the four comparable runs (two models under two harnesses, within 30 days, with matching harness versions) needed to tell whether a harness advantage is model-specific, and they lay out the 28 and 20 runs a clean comparison would need. If you pick a coding agent or model from leaderboard gaps, this paper says the public records don't support that comparison and shows how to run your own paired test.",
+   "url": "https://arxiv.org/abs/2612.00693",
+   "also_fits": [],
+   "seq": 362
+  },
+  {
+   "id": "2026-12-02-amazon-releases-ergo-an-open-weights-coding-and-agent-model",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-02",
+   "title": "Amazon releases Ergo, an open-weights coding and agent model priced at $1 and $3 per million tokens",
+   "author": "Amazon Frontier Model Research",
+   "summary": "Amazon says Ergo ranks first among U.S. open-weights models on the seven coding benchmarks it reports, runs at over 400 output tokens per second on Bedrock for $1 per million input and $3 per million output tokens with zero data retention, and works in Claude Code, Codex, OpenCode and Kiro. It gives you a cheap, self-hostable option for high-volume coding agent work such as background routines, and the benchmark claims are Amazon's own, so they are worth checking against our tasks before switching anything.",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "also_fits": [],
+   "seq": 363
+  },
+  {
+   "id": "2026-12-02-meta-prices-muse-spark-contributor-mode-at-about-a-tenth-of",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-02",
+   "title": "Meta prices Muse Spark Contributor mode at about a tenth of standard rates in exchange for training on your code",
+   "author": "Meta (Meta Model API)",
+   "summary": "Meta's pricing page lists Muse Spark at $1.25 input and $4.25 output per million tokens in Standard mode and $0.10 and $0.20 in Contributor mode, where Meta may use your prompts, code, files and responses to train future models, and Muse Code subscriptions default to Contributor mode (MacRumors covered the Muse Code launch on Dec 2). This is the first major coding agent to make training on your code the default price lever, so it belongs in our AI usage policy and in any guidance to the team about which settings to turn off.",
+   "url": "https://dev.meta.ai/docs/pricing-rate-limits",
+   "also_fits": [],
+   "seq": 364
   },
   {
    "id": "2026-12-01-cursor-becomes-grok-build-rewritten-from-scratch",
