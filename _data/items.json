@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-02T07:42:07-06:00",
+ "updated": "2026-12-02T08:28:15-06:00",
  "issues": [
   {
    "beat": "grok-bot",
    "date": "2026-12-02",
    "summary": "Grok Bot routines can now start the moment an event lands (an email, a Slack message, a pull request, a webhook) instead of polling on a schedule, and the Dec 1 release tightens how team and personal routines behave. On the competitor side, Town, AWS, Snowflake, and Microsoft all shipped team-agent products in the last two days, and three of them lead with shared skills and routines that one person builds and the whole team reuses."
+  },
+  {
+   "beat": "ai-enablement",
+   "date": "2026-12-02",
+   "summary": "This issue covers MUFG's plan with AWS to get every employee using AI, including Claude Code for its developers; DBS Indonesia on tracking AI training and monthly tool use as it moves staff into new roles; a Brazilian payments company's AI Champions program and the approved-tool process it uses to keep shadow AI in check; a Lucerne study finding that Swiss independent asset managers mostly experiment with public chatbots; and KPMG's 2026 American Worker Survey, where daily AI use is up but manager guidance on AI fell."
   },
   {
    "beat": "grok-bot",
@@ -406,6 +411,63 @@
    "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/expanding-the-availability-of-copilot/4578077",
    "also_fits": [],
    "seq": 353
+  },
+  {
+   "id": "2026-12-02-mufg-picks-aws-as-a-main-ai-provider-in-its-plan-to-have-eve",
+   "beat": "ai-enablement",
+   "date": "2026-12-02",
+   "title": "MUFG picks AWS as a main AI provider in its plan to have every employee use AI",
+   "author": "Amazon Web Services and MUFG",
+   "summary": "AWS says MUFG, Japan's largest financial group, is using Amazon Bedrock across operations, has set up Claude Code through Bedrock for MUFG Bank's developers, and built an agent setup on a knowledge graph of its operations documents that it says will cut 90% of the tasks staff handled in each case. It's a large bank giving its developers a coding agent through a governed cloud gateway and stating a firm-wide 'every employee uses AI' goal, which is a reference point for how a regulated firm sets up access.",
+   "url": "https://press.aboutamazon.com/aws/2026/12/mufg-works-with-aws-to-drive-transformation-toward-an-ai-native-financial-group-where-all-employees-use-ai-to-accelerate-generative-ai-adoption",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 354
+  },
+  {
+   "id": "2026-12-02-dbs-indonesia-tracks-ai-training-skill-gains-and-monthly-too",
+   "beat": "ai-enablement",
+   "date": "2026-12-02",
+   "title": "DBS Indonesia tracks AI training, skill gains and monthly tool use as it retrains staff",
+   "author": "Asian Banking & Finance (interview with Aries Nur Prasetyo Sunu, HR director, PT Bank DBS Indonesia)",
+   "summary": "Sunu told Asian Banking & Finance that most of the bank's staff have finished basic AI training, that it now teaches AI fluency covering GPT, Copilot and agents, that it checks tool use every month, and that more than 14% of employees could move to other roles this year. It shows which numbers a bank actually watches during a rollout (training completion, skill gains, internal transfers, monthly use) and how it pairs training with data-handling rules.",
+   "url": "https://asianbankingandfinance.net/exclusive/dbs-indonesia-retrains-staff-ai-automates-routine-work",
+   "also_fits": [],
+   "seq": 355
+  },
+  {
+   "id": "2026-12-02-sem-parar-corpay-on-running-an-ai-champions-program-with-an",
+   "beat": "ai-enablement",
+   "date": "2026-12-02",
+   "title": "Sem Parar Corpay on running an AI Champions program with an approved-tools list to stop shadow AI",
+   "author": "iMasters (talk by Laysa Silva, Sem Parar Corpay, at TDC Rec'n'Play 2026)",
+   "summary": "The Brazilian payments company described a setup with a central AI team, one champion per area, and 'creators' who build agents; cheap tools like Copilot and Power Automate are open to all, while pricier tools need a justification the champion reviews, and it reports 68 finished projects, about 7,600 hours saved and an estimated 2x ROI, though only 4 of 23 champions hit the top maturity stage. It's an unusually candid look at a champions program, including the three months with nothing to show and the hackathon that got it moving, and iMasters notes the hours and ROI figures are the company's own unverified estimates.",
+   "url": "https://imasters.com.br/especial/tdc-stage-at-rec-n-play-2026/c/jn7drq2wyeeyvq77d47svbm8dn8j1r2v",
+   "also_fits": [],
+   "seq": 356
+  },
+  {
+   "id": "2026-12-02-lucerne-study-swiss-independent-asset-managers-mostly-experi",
+   "beat": "ai-enablement",
+   "date": "2026-12-02",
+   "title": "Lucerne study: Swiss independent asset managers mostly experiment with public chatbots, none use agents",
+   "author": "finews.com (study by Tatiana Agnesens and Manfred Stüttgen, Lucerne University of Applied Sciences, with Finup)",
+   "summary": "In a survey of 41 independent asset managers, 20 use AI, mostly for investment research, about two-thirds of uses are experiments with public tools, about one in ten has been scaled, and the researchers found no firm using AI agents; data protection was the top barrier at 85%. It's a useful counterweight to big-bank announcements and shows where small financial firms actually are, with client onboarding and KYC at the top of their wish list.",
+   "url": "https://www.finews.com/news/english-news/74766-ai-readiness-swiss-asset-managers-hslu-study-vsv-tech-fair",
+   "also_fits": [],
+   "seq": 357
+  },
+  {
+   "id": "2026-12-02-kpmg-2026-american-worker-survey-40-use-ai-daily-but-manager",
+   "beat": "ai-enablement",
+   "date": "2026-12-02",
+   "title": "KPMG 2026 American Worker Survey: 40% use AI daily, but manager guidance on AI fell",
+   "author": "KPMG US",
+   "summary": "KPMG says more than two-thirds of US workers use AI several times a week and 40% daily, 72% want more AI training, and the share saying their manager communicates how to use AI dropped from 68.8% to 55.5% in a year. If you're planning enablement for a team, the falling manager number is the one to look at, because it suggests people are using the tools with less guidance than a year ago.",
+   "url": "https://kpmg.com/us/en/media/news/kpmg-american-worker-survey-2026.html",
+   "also_fits": [],
+   "seq": 358
   },
   {
    "id": "2026-12-01-cursor-becomes-grok-build-rewritten-from-scratch",
