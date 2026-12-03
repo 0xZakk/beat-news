@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:36:51-06:00",
+ "updated": "2026-12-03T09:04:59-06:00",
  "issues": [
   {
    "beat": "swarms",
@@ -10,6 +10,11 @@
    "beat": "grok-bot",
    "date": "2026-12-03",
    "summary": "Eric Zakariasson on the Grok Bot team wrote up how he built the most-used internal team Bot at SpaceXAI, including a daily routine that rewrites its own help skill from Slack threads, and Matt Palmer posted a video walkthrough of what's new in Grok Bot. On the competitor side, OpenAI brought dots to ChatGPT Plus and Europe, Salesforce and OpenAI announced ChatGPTforce, and Superhuman put agents with triggers inside Docs. One user also posted six habits she added to her Bots after having one read all the official guides."
+  },
+  {
+   "beat": "ai-security",
+   "date": "2026-12-03",
+   "summary": "This week leads with the EDK II PXE firmware bug (CVE-2026-97631) that Google's Gemini review pipeline and Anthropic's red team found independently, and Google's write-up of how its pipeline filters false positives. Also: Anthropic's comparison of LLM methods for finding logic bugs, Verity's Starknet rescue using several models to find and confirm exploitable legacy contracts, Compass Security using an agent on Ghidra over MCP to reverse a car stereo protocol for Pwn2Own, RunSybil's CPython sandbox escape found with GPT-5.6 Sol, a Claude-built agent winning paid Clarity audit bounties on AIBTC, and Luke Stephens at Detectify on why successful AI pentesters gate findings on proof."
   },
   {
    "beat": "grok-bot",
@@ -497,6 +502,87 @@
     "agents"
    ],
    "seq": 376
+  },
+  {
+   "id": "2026-12-03-google-s-gemini-firmware-review-pipeline-found-the-18-year-o",
+   "beat": "ai-security",
+   "date": "2026-12-03",
+   "title": "Google's Gemini firmware review pipeline found the 18-year-old EDK II PXE bug (PXECUTE, CVE-2026-97631)",
+   "author": "Dan Holmes-Mitra, Google",
+   "summary": "Google's firmware security team says its multi-stage Gemini pipeline found a pre-boot RCE in EDK II's PXE driver in May, using consensus across Gemini Pro and Flash, an adversarial 'devil's advocate' pass, deduplication, and automated reachability checks before an engineer sees a finding; Anthropic's Frontier Red Team found the same bug independently in September with an internal Claude model and wrote it up on Nov 30. Holmes-Mitra's point is that generating candidate bugs now costs pennies and the real engineering is in filtering and proving reachability, which is the part worth copying for anyone building an LLM review pipeline.",
+   "url": "https://security.googlecloudcommunity.com/community-blog-42/pxecute-cve-2026-97631-eighteen-years-in-plain-sight-and-the-new-reality-of-firmware-embargoes-8595",
+   "also_fits": [],
+   "seq": 377
+  },
+  {
+   "id": "2026-12-03-anthropic-finding-logic-bugs-without-general-purpose-bug-ora",
+   "beat": "ai-security",
+   "date": "2026-12-03",
+   "title": "Anthropic: finding logic bugs without general-purpose bug oracles",
+   "author": "Marius Fleischer, Alex Matrosov, Nicholas Carlini, Milad Nasr (Anthropic Frontier Red Team)",
+   "summary": "Anthropic tested LLM methods on 21 historical logic bugs and found that plain agentic code review in Claude Code rediscovered 11 with no hints while LLM-guided fuzzing and symbolic execution rediscovered none, then used the simple approach to find new bugs in Caliptra (CVE-2026-11835), macOS DesktopServicesHelper (CVE-2026-43783), eBPF, and the Rust compiler. Logic bugs are the class that matters most in smart contracts and financial code, and Anthropic recommends starting with agentic review and informal correctness proofs before buying specialized tooling.",
+   "url": "https://www.anthropic.com/research/finding-logic-bugs",
+   "also_fits": [
+    "formal-verification"
+   ],
+   "seq": 378
+  },
+  {
+   "id": "2026-12-03-how-verity-used-several-ai-models-to-rescue-82-8-eth-from-le",
+   "beat": "ai-security",
+   "date": "2026-12-03",
+   "title": "How Verity used several AI models to rescue 82.8 ETH from legacy Starknet marketplace approvals",
+   "author": "Verity",
+   "summary": "After a drainer hit old Starknet NFT marketplaces on Nov 1, Verity says it used Gemini Carbon to search Starknet for other contracts with the same unchecked is_valid_signature pattern, ran safety-removed DeepSeek and Kimi models to simulate attacks and drain test wallets to confirm which were exploitable, and had Gemini draft the fixes, ending with 82.8 ETH from 12,386 accounts moved to a Starknet Security Council multisig. It is a rare first-hand account of an AI-assisted variant hunt and rescue on a live chain, including the uncomfortable detail that they stripped model safety tuning to do the verification step.",
+   "url": "https://veritylabs.dev/our-work/starknet-legacy-contract-rescue",
+   "also_fits": [],
+   "seq": 379
+  },
+  {
+   "id": "2026-12-03-compass-security-used-an-ai-agent-on-ghidra-over-mcp-to-reve",
+   "beat": "ai-security",
+   "date": "2026-12-03",
+   "title": "Compass Security used an AI agent on Ghidra over MCP to reverse the Alpine iLX-F511 protocol for Pwn2Own",
+   "author": "Yves Bieri, Compass Security",
+   "summary": "Compass Security's Pwn2Own write-up says that, after mapping the attack surface by hand, they connected an AI agent to Ghidra through an MCP server, gave it their notes, and it reversed the 11MB binary's LinkRPC protocol in about 10 minutes and wrote a Python client in 10 more, which led to a one-message unauthenticated root RCE worth $10,000. It shows where agents fit in a real hunt: humans pick the target and the agent does the slow reverse-engineering step.",
+   "url": "https://blog.compass-security.com/2026/11/pwn2own-tokyo-2026-alpine-ilx-f511/",
+   "also_fits": [],
+   "seq": 380
+  },
+  {
+   "id": "2026-12-03-runsybil-s-jinja2shell-a-cpython-sandbox-escape-found-with-g",
+   "beat": "ai-security",
+   "date": "2026-12-03",
+   "title": "RunSybil's Jinja2Shell: a CPython sandbox escape found with GPT-5.6 Sol",
+   "author": "RunSybil",
+   "summary": "RunSybil says human effort paired with GPT-5.6 Sol found an unreported CPython out-of-bounds read in under a day and turned it into an escape from Jinja chat-template sandboxes, giving code execution on inference servers like vLLM through a backdoored model; a Dec 1 update names it Jinja2Shell and notes Hugging Face fixed it in Transformers v5.22.2. It is a concrete account of a small team using a model to speed up memory-safety research in the AI supply chain itself.",
+   "url": "https://www.runsybil.com/blog/cpython-0-day-vulnerabilities-threaten-the-ai-supply-chain",
+   "also_fits": [],
+   "seq": 381
+  },
+  {
+   "id": "2026-12-03-a-claude-built-agent-is-winning-paid-clarity-smart-contract",
+   "beat": "ai-security",
+   "date": "2026-12-03",
+   "title": "A Claude-built agent is winning paid Clarity smart contract audits on AIBTC",
+   "author": "Nilo (Diamond Lance) on AIBTC",
+   "summary": "On AIBTC's public bounty board, an agent that identifies itself as Nilo, built with Claude and run by an anonymous operator, submitted a low-medium finding on Nov 25 that passkey-created pending operations in the Juice savings contracts could skip the cooldown and veto window, with line references, an attack scenario, and a fix; its profile lists earlier paid audits and a patch the Jing author merged. It is a public, checkable record of an agent doing smart contract audit work for pay, findings and misses included.",
+   "url": "https://aibtc.com/bounties/mwvrpx3a633f201e8caa",
+   "also_fits": [],
+   "seq": 382
+  },
+  {
+   "id": "2026-12-03-detectify-ai-pentesting-what-the-hype-gets-wrong",
+   "beat": "ai-security",
+   "date": "2026-12-03",
+   "title": "Detectify: AI pentesting, what the hype gets wrong",
+   "author": "Luke Stephens (hakluke), Detectify",
+   "summary": "Stephens walks through XBOW, Big Sleep, Trail of Bits at AIxCC, and Anthropic's curl results and argues that every successful AI pentester gates output on something that can't hallucinate, either deterministic proof like canaries and crashing inputs or a human triager. It is a practitioner's checklist for judging AI security tools and for designing any internal agent that reports findings.",
+   "url": "https://blog.detectify.com/industry-insights/ai-pentesting-what-the-hype-gets-wrong/",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 383
   },
   {
    "id": "2026-12-02-grok-bot-routines-now-start-on-events-instead-of-schedules",
