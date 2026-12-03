@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-02T09:30:08-06:00",
+ "updated": "2026-12-03T07:40:26-06:00",
  "issues": [
+  {
+   "beat": "grok-bot",
+   "date": "2026-12-03",
+   "summary": "Eric Zakariasson on the Grok Bot team wrote up how he built the most-used internal team Bot at SpaceXAI, including a daily routine that rewrites its own help skill from Slack threads, and Matt Palmer posted a video walkthrough of what's new in Grok Bot. On the competitor side, OpenAI brought dots to ChatGPT Plus and Europe, Salesforce and OpenAI announced ChatGPTforce, and Superhuman put agents with triggers inside Docs. One user also posted six habits she added to her Bots after having one read all the official guides."
+  },
   {
    "beat": "grok-bot",
    "date": "2026-12-02",
@@ -348,6 +353,72 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-03-eric-zakariasson-s-best-practices-for-building-team-bots",
+   "beat": "grok-bot",
+   "date": "2026-12-03",
+   "title": "Eric Zakariasson's best practices for building team Bots",
+   "author": "Eric Zakariasson (Grok Bot team)",
+   "summary": "Zakariasson describes how he built the most popular internal team Bot at SpaceXAI, an account-provisioning Bot used by GTM, recruiting, engineering, and support: wrap the existing API as an MCP with hard limits and logging, add an /onboarding skill, keep behavior and style in skills, have the Bot simulate new users, and run a Slack support channel where a daily routine folds what fixed each problem back into its /help skill. This is the closest thing to an official playbook for the team Bots you'd roll out at Etherealize, and the self-updating help skill is a pattern you can copy as-is.",
+   "url": "https://x.com/ericzakariasson/status/2128207123431797100",
+   "also_fits": [],
+   "seq": 365
+  },
+  {
+   "id": "2026-12-03-matt-palmer-s-video-walkthrough-of-what-s-new-in-grok-bot",
+   "beat": "grok-bot",
+   "date": "2026-12-03",
+   "title": "Matt Palmer's video walkthrough of what's new in Grok Bot",
+   "author": "Matt Palmer (Grok Bot team)",
+   "summary": "Palmer's Dec 2 video (about 122,000 views) has chapters on smarter Slack Bots, restock alerts and Buy now, more usage, QuickBooks, a community directory, X drafts, Ashby, email improvements, Vault and payments, and meetings, Salesforce widgets, and reconnect cards. The chapter list is the quickest way to see which releases since the last changelog touch team use; Slack Bots, Ashby, and Salesforce are the ones to check against Etherealize's setup.",
+   "url": "https://x.com/mattyp/status/2128232755452379350",
+   "also_fits": [],
+   "seq": 366
+  },
+  {
+   "id": "2026-12-03-openai-brings-dots-to-chatgpt-plus-and-to-europe",
+   "beat": "grok-bot",
+   "date": "2026-12-03",
+   "title": "OpenAI brings dots to ChatGPT Plus and to Europe",
+   "author": "OpenAI",
+   "summary": "On Dec 2 OpenAI made dots, its proactive assistants, available on Plus worldwide and in the EEA, UK, and Switzerland, on by default in Enterprise, and added 1Password logins, ChatGPT Wallet checkout, and a status view; OpenAI says each dot will soon get its own email address and help in meetings. Dots now match much of what Grok Bot does, including Slack access and background watches, so this is the main comparison if anyone at Etherealize asks why not just use ChatGPT.",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+   "also_fits": [],
+   "seq": 367
+  },
+  {
+   "id": "2026-12-03-salesforce-and-openai-announce-chatgptforce",
+   "beat": "grok-bot",
+   "date": "2026-12-03",
+   "title": "Salesforce and OpenAI announce ChatGPTforce",
+   "author": "Salesforce and OpenAI",
+   "summary": "Salesforce says its new MCP server powers an expanded Salesforce plugin in ChatGPT with skills for sales, marketing, and revenue ops, and that dots can watch accounts around the clock and post updates in Slack under existing Salesforce permissions. It shows a big vendor shipping an MCP server plus packaged role skills together, which is the same shape as a team Bot for Etherealize's BD team.",
+   "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
+   "also_fits": [],
+   "seq": 368
+  },
+  {
+   "id": "2026-12-03-superhuman-launches-agents-in-docs-in-beta",
+   "beat": "grok-bot",
+   "date": "2026-12-03",
+   "title": "Superhuman launches Agents in Docs in beta",
+   "author": "Superhuman",
+   "summary": "Superhuman's Dec 2 beta lets teams build agents in plain language, @-mention them on a doc, and set them to wake when a page is added or a table changes; each agent runs either as itself, seeing only docs shared with it, or as you, and every edit is logged with the agent and the person who authorized it. The run-as-itself versus run-as-you choice and the per-edit attribution are worth copying into how you set up team Bot permissions.",
+   "url": "https://blog.superhuman.com/introducing-agents-in-superhuman-docs/",
+   "also_fits": [],
+   "seq": 369
+  },
+  {
+   "id": "2026-12-03-six-habits-carolina-dill-added-after-her-bot-read-the-offici",
+   "beat": "grok-bot",
+   "date": "2026-12-03",
+   "title": "Six habits Carolina Dill added after her Bot read the official guides",
+   "author": "Carolina Dill",
+   "summary": "Dill had a Bot read the official Grok Bot guides and added six rules it found: save a correction as a rule after two repeats, suggest a fix after three repeat asks, learn from edits to email drafts, try a cheaper route after the first browser run on a site, add routines to existing Bots instead of making new ones, and have Bots review their own work. These are short, copyable instructions you could put into a shared skill for everyone's Bots.",
+   "url": "https://x.com/CarolinaDill/status/2128188898819932375",
+   "also_fits": [],
+   "seq": 370
+  },
   {
    "id": "2026-12-02-grok-bot-routines-now-start-on-events-instead-of-schedules",
    "beat": "grok-bot",
