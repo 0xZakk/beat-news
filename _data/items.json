@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-03T07:40:26-06:00",
+ "updated": "2026-12-03T08:36:51-06:00",
  "issues": [
+  {
+   "beat": "swarms",
+   "date": "2026-12-03",
+   "summary": "Acyclic Labs adds a third large matched test of swarms against single agents, and like Paradigm 3 and the UIUC study last week it finds swarms rarely help and the models that delegate most do worst. Oracle open-sourced an agent runtime that treats swarm, orchestrator, handoff, and debate as interchangeable shapes behind one policy gate, and AWS Ops Agent now lets a lead agent pull in other teams' agents during an incident. Three research items cover need-driven worker activation for long-context search, how quickly agents in a group lose independent views, and deterministic conflict handling for shared agent memory."
+  },
   {
    "beat": "grok-bot",
    "date": "2026-12-03",
@@ -418,6 +423,80 @@
    "url": "https://x.com/CarolinaDill/status/2128188898819932375",
    "also_fits": [],
    "seq": 370
+  },
+  {
+   "id": "2026-12-03-swarmbench-can-a-model-s-own-swarm-beat-it-working-alone",
+   "beat": "swarms",
+   "date": "2026-12-03",
+   "title": "swarmbench: Can a model's own swarm beat it working alone?",
+   "author": "Acyclic Labs",
+   "summary": "Acyclic Labs gave 16 models from 7 labs the option to spawn subagents on 15 long agentic tasks over 1,738 paired runs, and reports no model's swarm clearly beat the same model alone (best gain +3 points, GPT-6.1 Terra lost 24), swarms cost 1.6 to 4.5 times more when they delegated, and only 5 models got any faster. Their most useful finding is about restraint: Claude models delegated on 17 to 25 percent of tasks and gained about 11 points when they did, while models that delegated on 85 to 100 percent of tasks lost the most, so a harness should make delegation a deliberate choice for the few task types where it pays (they found 3 of 15).",
+   "url": "https://acyclic.dev/swarmbench",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 371
+  },
+  {
+   "id": "2026-12-03-oracle-open-sources-the-multi-agent-locus-sdk",
+   "beat": "swarms",
+   "date": "2026-12-03",
+   "title": "Oracle open-sources the Multi-Agent Locus SDK",
+   "author": "Federico Kamelhar, Oracle",
+   "summary": "Oracle released locus-sdk, an open-source agent runtime with one Agent class that can be arranged in eight shapes (pipeline, orchestrator with specialists, swarm on a shared task board, handoff, graph with a human decision point, debate, cross-process agents, and a long-research DeepAgent), plus an admission gate that holds or denies consequential actions under a written policy and logs each decision to a hash-chained audit trail. Keeping the agents fixed while the team shape changes, with one approval gate in front of money-moving or delete actions, is a pattern worth copying for finance workflows, and the code is at github.com/oracle/locus.",
+   "url": "https://blogs.oracle.com/ai-and-datascience/oracle-generative-ai-multi-agent-locus-sdk",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 372
+  },
+  {
+   "id": "2026-12-03-aws-ops-agent-adds-constellations-for-cross-team-incident-re",
+   "beat": "swarms",
+   "date": "2026-12-03",
+   "title": "AWS Ops Agent adds constellations for cross-team incident response",
+   "author": "AWS",
+   "summary": "AWS says Ops Agent (formerly DevOps Agent) can now run a lead Agent Space as incident commander that pulls in other teams' Agent Spaces to investigate the resources they own, with findings shared in real time and each team keeping control of its own agent's skills, memories, and permissions. It's a production example of federated multi-agent design, where each team owns its agent and its access and a coordinator borrows them per incident, which is the shape a company-wide agent setup tends to end up in.",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-ops-agent-constellations/",
+   "also_fits": [],
+   "seq": 373
+  },
+  {
+   "id": "2026-12-03-do-long-context-multi-agent-systems-need-more-agents-antman",
+   "beat": "swarms",
+   "date": "2026-12-03",
+   "title": "Do Long-Context Multi-Agent Systems Need More Agents? (ANTMAN)",
+   "author": "Jerry Wang, Haohan Wang, et al., DREAM Lab, UIUC",
+   "summary": "The UIUC authors explain ANTMAN, which activates worker agents based on the pieces of information a question still lacks, tracked in an explicit Need Graph, instead of assigning one agent per chunk; they report that a 16-fold increase in context (32K to 512K tokens) raised active workers only 1.23 times, and at 512K it scored 0.840 F1 for $0.53 per question against 0.754 F1 for $1.40 for LongAgent. For agents that search a large repo or document store, it shows that tying team size to the question rather than the corpus keeps cost flat, and their ablation says the explicit need tracking, not free-form replanning, is what does the work.",
+   "url": "https://dream.ischool.illinois.edu/blogs/do_multi_agent_systems_need_more_agents.html",
+   "also_fits": [],
+   "seq": 374
+  },
+  {
+   "id": "2026-12-03-redundancy-is-not-independence-measuring-and-delaying-opinio",
+   "beat": "swarms",
+   "date": "2026-12-03",
+   "title": "Redundancy Is Not Independence: Measuring and Delaying Opinion Homogenization in Multi-Agent LLM Systems",
+   "author": "Aya Fadel, Walid Fahs, Rodayna Hmede, Rida Khatoun, Omran Berjawi (arXiv 2611.37216)",
+   "summary": "The authors ran 25 persona agents on three small open models through ten rounds of discussion and, comparing each group run with the same agents working solo, report groups ended with less stance variance in 98 of 108 runs and often all on one side, and that prompt-level fixes only delayed the collapse by about a round. If you use several agents as independent reviewers or a jury, this is evidence that letting them talk erodes the independence you're counting on, so reviewers should judge separately before seeing each other's output.",
+   "url": "https://arxiv.org/abs/2611.37216",
+   "also_fits": [
+    "formal-verification"
+   ],
+   "seq": 375
+  },
+  {
+   "id": "2026-12-03-deterministic-conflict-resolution-for-shared-memory-in-multi",
+   "beat": "swarms",
+   "date": "2026-12-03",
+   "title": "Deterministic Conflict Resolution for Shared Memory in Multi-Agent LLM Systems",
+   "author": "Maryem Jlassi, Hadi Hasan, Ali Chehab (arXiv 2611.41382)",
+   "summary": "The paper presents CRT, middleware with no LLM in the loop that handles contradictory writes to shared agent memory through provenance checks, per-path locks, evidence-based scoring that ignores agents' self-reported confidence, and immutable lineage, and abstains and keeps both claims when they can't be told apart; the authors report it cut incorrect overwrites by 67.8 and 45.3 percent on two benchmarks compared with last-write-wins, at the cost of deciding fewer cases. Shared memory is where swarms quietly corrupt each other's state, and this is a concrete, auditable design for it.",
+   "url": "https://arxiv.org/abs/2611.41382",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 376
   },
   {
    "id": "2026-12-02-grok-bot-routines-now-start-on-events-instead-of-schedules",
