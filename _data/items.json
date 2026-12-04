@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-03T09:04:59-06:00",
+ "updated": "2026-12-04T07:42:46-06:00",
  "issues": [
+  {
+   "beat": "grok-bot",
+   "date": "2026-12-04",
+   "summary": "Grok Bot 1.7.0 shipped on December 3 with routines that can use saved logins on unshared Bots and new Unique users and New users cards in Team Bot analytics. OpenAI and SpaceX reached a deal that keeps OpenAI's GPT-6 models in Grok Build. On the competitor side, ByteDance opened Doubao Work's AI Colleague team agent to companies, Google made Tasks in Gemini free in 190 countries and territories, and Qoder launched QBot. Google connectors in Grok Bot were also down for about 80 minutes overnight."
+  },
   {
    "beat": "swarms",
    "date": "2026-12-03",
@@ -363,6 +368,79 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-04-grok-bot-1-7-0-lets-routines-use-saved-logins-and-adds-user",
+   "beat": "grok-bot",
+   "date": "2026-12-04",
+   "title": "Grok Bot 1.7.0 lets routines use saved logins and adds user counts to Team Bot analytics",
+   "author": "SpaceXAI (Grok Bot changelog)",
+   "summary": "The December 3 release lets a routine on your own unshared Bot fill your saved logins on the sites they are saved for, opens each routine in its own dialog with Delete, Pause or Resume, and Edit, and adds Unique users and New users cards next to Hours saved in Team Bot Analytics. Routines that stalled at a login wall can now finish, though only on personal Bots, and the new analytics cards give you adoption numbers for the team plan you administer.",
+   "url": "https://x.ai/changelog/bot",
+   "also_fits": [],
+   "seq": 384,
+   "allow_same_url": true
+  },
+  {
+   "id": "2026-12-04-openai-models-including-the-gpt-6-family-stay-in-grok-build",
+   "beat": "grok-bot",
+   "date": "2026-12-04",
+   "title": "OpenAI models, including the GPT-6 family, stay in Grok Build under a new OpenAI and SpaceX agreement",
+   "author": "OpenAI and Grok Build",
+   "summary": "OpenAI said on December 2 that it reached a new agreement with SpaceX to keep its models, including Astra, in Grok Build (formerly Cursor), and the Grok Build account said the whole GPT-6 family, including Astra and Sol 6.2, will be available. This reverses OpenAI's earlier plan to pull access, so engineers who use Grok Build keep OpenAI models alongside Grok, Anthropic, and Google in the picker.",
+   "url": "https://x.com/build/status/2128274521883054094",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 385
+  },
+  {
+   "id": "2026-12-04-bytedance-opens-doubao-work-ai-colleague-a-team-agent-with-i",
+   "beat": "grok-bot",
+   "date": "2026-12-04",
+   "title": "ByteDance opens Doubao Work AI Colleague, a team agent with its own identity, to companies",
+   "author": "ByteDance (Doubao Work)",
+   "summary": "Doubao Work's AI Colleague runs inside Feishu either as a team member with its own name, department, and manager that anyone on the team can assign work to in chats, docs, and meetings, or as a personal assistant that acts as you; Doubao Work said on December 3 that it is open to all companies and that more than 1,000, including Bosch China, already use it. Its help page lays out the team-identity versus act-as-you split, shared team memory and skills, and admin controls for scope and spend, which is a useful comparison point for how Etherealize sets up personal and Team Bots.",
+   "url": "https://www.doubao.com/work/docs/zh-cn/articles/952349175787-ai-coworker-intro",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 386
+  },
+  {
+   "id": "2026-12-04-google-makes-tasks-in-gemini-free-in-190-countries-and-terri",
+   "beat": "grok-bot",
+   "date": "2026-12-04",
+   "title": "Google makes Tasks in Gemini free in 190 countries and territories",
+   "author": "Google Gemini",
+   "summary": "Google said on December 2 that Tasks in Gemini, its background agent with skills and scheduled or conditional triggers, is now free for eligible users in 190 countries and territories; its product page says Europe, the UK, and Nigeria are excluded, and coverage says work and school accounts can't use it yet. A free scheduled agent from Google raises the bar for what people expect from paid Grok Bot seats, though the work-account exclusion keeps it out of company use for now.",
+   "url": "https://x.com/GeminiApp/status/2128202754875441383",
+   "also_fits": [],
+   "seq": 387
+  },
+  {
+   "id": "2026-12-04-qoder-launches-qbot-a-cloud-agent-team-with-specialist-roles",
+   "beat": "grok-bot",
+   "date": "2026-12-04",
+   "title": "Qoder launches QBot, a cloud agent team with specialist roles and scheduled follow-ups",
+   "author": "Qoder",
+   "summary": "Qoder, an agentic coding platform, launched QBot on December 3: several bots under one account, each with its own role, that hand work to each other, run on a cloud PC, run on a schedule, and can pass work to an authorized online device for tasks tied to a local workspace. The design is close to a Grok Bot team with a lead bot, and Qoder's choice to show in the original conversation which bot received each handoff is worth copying.",
+   "url": "https://www.newswire.com/newsroom/en/industrial-and-manufacturing/qoder-introduces-qbot-a-24-7-ai-team-to-keep-work-moving-in-the-cloud-1548720",
+   "also_fits": [
+    "swarms"
+   ],
+   "seq": 388
+  },
+  {
+   "id": "2026-12-04-google-connectors-in-grok-bot-were-down-for-about-80-minutes",
+   "beat": "grok-bot",
+   "date": "2026-12-04",
+   "title": "Google connectors in Grok Bot were down for about 80 minutes overnight",
+   "author": "SpaceXAI status page",
+   "summary": "The official status page shows that Gmail, Google Calendar, and Google Drive connectors in Grok Bot failed from 1:15 to 2:33 AM CT on December 4, and it says to reconnect the Google connector if errors continue. If any overnight routine that reads mail or calendars came back empty or errored, this is the likely cause and worth a re-run.",
+   "url": "https://status.x.ai/history?incident=grok-bot%2Fps_2e4f00f2688d228a",
+   "also_fits": [],
+   "seq": 389
+  },
   {
    "id": "2026-12-03-eric-zakariasson-s-best-practices-for-building-team-bots",
    "beat": "grok-bot",
