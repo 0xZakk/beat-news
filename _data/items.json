@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:29:07-06:00",
+ "updated": "2026-12-04T09:02:36-06:00",
  "issues": [
   {
    "beat": "grok-bot",
@@ -10,6 +10,11 @@
    "beat": "ai-enablement",
    "date": "2026-12-04",
    "summary": "This issue covers TD's 2026 annual report, which says 70% of its staff use AI tools in their daily work; Tandem's survey of US financial institutions showing formal AI approval nearly doubling in a year while shadow AI shows up most where tools are approved; a Goldman Sachs podcast where its CIO and HR head talk about writing firm tenets into agent instructions and junior staff managing agents from day one; how a 200-person savings bank pulled its Copilot rollout forward six months with paired champions and stopwatch timing; Sovcombank's 'AI income' metric that prices AI gains as salary; and Kyobo Securities' internal AI platform with task-specific agents for compliance work."
+  },
+  {
+   "beat": "agentic-engineering",
+   "date": "2026-12-04",
+   "summary": "This issue is mostly about what teams wrote down this week about their own process. Lauren Tan and Matt Palmer talked with Latent Space about how the Grok Bot team ships about 11,000 PRs a month and grades its skills. LLM Gateway published its full nine-step process with the AGENTS.md, REVIEW.md and 21 skills behind it. Fin explained the review agent that now approves 78% of merged PRs in its core repos, and Cortex described its reviewer-persona CI and risk routing. Lauren also added a /no-prose skill to pstack for cutting agent-facing text that evals don't justify, and her post on writing ambitious prompts got a follow-up video from Ben Davis."
   },
   {
    "beat": "swarms",
@@ -515,6 +520,78 @@
     "agents"
    ],
    "seq": 395
+  },
+  {
+   "id": "2026-12-04-latent-space-lauren-tan-and-matt-palmer-on-how-the-grok-bot",
+   "beat": "agentic-engineering",
+   "date": "2026-12-04",
+   "title": "Latent Space: Lauren Tan and Matt Palmer on how the Grok Bot team ships",
+   "author": "Latent Space (swyx) with Lauren Tan and Matt Palmer",
+   "summary": "In a 63-minute episode recorded at AI Engineer CODE, Lauren Tan says her team merged about 11,000 PRs in a month with less than a fifth going to new features, and she and Matt Palmer walk through making a skill restate the task before it starts, grading skills with blind comparisons and rubrics, and what the harness still owns as models improve. The skill-restates-the-task step and the blind skill comparison are both cheap to copy for Etherealize's own skills, and the episode has a full transcript. Also fits the Grok Bot beat.",
+   "url": "https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/",
+   "also_fits": [
+    "grok-bot"
+   ],
+   "seq": 396
+  },
+  {
+   "id": "2026-12-04-llm-gateway-our-ai-development-process-1-238-prs-in-3-months",
+   "beat": "agentic-engineering",
+   "date": "2026-12-04",
+   "title": "LLM Gateway: Our AI development process, 1,238 PRs in 3 months",
+   "author": "LLM Gateway",
+   "summary": "LLM Gateway says two maintainers and their agents wrote 95% of 1,238 merged PRs between September 1 and December 2 with a median of 55 minutes from open to merge, and it documents the nine steps from their public repo: a 136-line AGENTS.md that routes to 21 area skills, a skill-authoring skill with a checker that fails on stale paths, per-worktree port slots so parallel agents don't hit each other's databases, and a PR template that says an agent saying it is done is not verification. Because the AGENTS.md, REVIEW.md and skills are all public, this is one of the few write-ups where you can read the actual files, and their count that one commit in eleven changed instructions rather than product is a useful benchmark for how much upkeep skills need.",
+   "url": "https://llmgateway.io/blog/ai-development-process",
+   "also_fits": [],
+   "seq": 397
+  },
+  {
+   "id": "2026-12-04-fin-from-ai-code-review-to-pr-approval",
+   "beat": "agentic-engineering",
+   "date": "2026-12-04",
+   "title": "Fin: From AI code review to PR approval",
+   "author": "Fin (Kesha)",
+   "summary": "Fin built an internal review agent that runs six parallel checks on every commit (problem statement, scope match, logic, expert skills, per-repo safety rules, and a 150-line size gate) and says it now approves over 78% of merged PRs in its core product repos with no human approval, while PR volume doubled and the rate of PRs that caused production problems fell 3.5x since April (Fin notes these are before/after numbers, not a controlled test). The design keeps the verdict in deterministic code and blocks on any failed step, and the never-auto-approve paths and the size gate are rules Zakk could lift straight into an approval policy. Also fits the AI-Assisted Engineering beat.",
+   "url": "https://ideas.fin.ai/p/from-ai-code-review-to-pr-approval",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 398
+  },
+  {
+   "id": "2026-12-04-pstack-adds-no-prose-and-stricter-controls-to-the-eval-playb",
+   "beat": "agentic-engineering",
+   "date": "2026-12-04",
+   "title": "pstack adds /no-prose and stricter controls to the Eval playbook",
+   "author": "Lauren Tan (Cursor plugins repo)",
+   "summary": "The new /no-prose skill inventories AGENTS.md, rules, skills and spec docs, turns every enforceable claim into a type, lint or test that is shown to fail on a real violation, then keeps leftover prose only if it wins a pre-registered, blinded ablation across full, domain-only and minimal-instruction runs; the same commit adds preregistration, negative controls and swapped-order judging to the poteto-mode Eval playbook. It follows Lauren Tan's Dec 3 post saying most unstructured text in a codebase is a liability and can hurt model performance, and it is a concrete procedure for pruning a repo's agent instructions instead of letting them grow.",
+   "url": "https://github.com/cursor/plugins/commit/aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb",
+   "also_fits": [],
+   "seq": 399
+  },
+  {
+   "id": "2026-12-04-cortex-building-with-ai-at-cortex",
+   "beat": "agentic-engineering",
+   "date": "2026-12-04",
+   "title": "Cortex: Building with AI at Cortex",
+   "author": "Cortex",
+   "summary": "Cortex describes its pipeline: each repo keeps reviewer-persona prompts (standards, performance, security, design, testing, database) that an orchestrator runs in parallel in CI, every PR gets a low, medium or high reviewer-effort score with infra and auth always raised, low-risk PRs go to an #easy-pr-review Slack channel, and AI never grants final merge approval. Cortex reports almost 4x monthly PRs from November 2025 to October 2026 with fewer incidents, and the Slack channel for easy reviews is a small process change that would work at a 34-person company.",
+   "url": "https://builders.cortex.io/blog/building-with-ai-at-cortex/",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 400
+  },
+  {
+   "id": "2026-12-04-lauren-tan-your-prompts-should-feel-a-little-delusional",
+   "beat": "agentic-engineering",
+   "date": "2026-12-04",
+   "title": "Lauren Tan: your prompts should feel a little delusional",
+   "author": "Lauren Tan (@poteto)",
+   "summary": "Lauren Tan's Nov 28 post lists the kind of prompts she gives agents, such as turning every bug ever fixed into a property test or finding all implicit invariants and proving them or finding counterexamples, and Ben Davis followed on Dec 3 with a video walking through his own recent agent sessions on what prompting looks like now. The examples double as a list of standing jobs a routine or cloud agent could run against a repo.",
+   "url": "https://x.com/poteto/status/2126754224843473374",
+   "also_fits": [],
+   "seq": 401
   },
   {
    "id": "2026-12-03-eric-zakariasson-s-best-practices-for-building-team-bots",
