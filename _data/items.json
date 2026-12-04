@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-04T07:42:46-06:00",
+ "updated": "2026-12-04T08:29:07-06:00",
  "issues": [
   {
    "beat": "grok-bot",
    "date": "2026-12-04",
    "summary": "Grok Bot 1.7.0 shipped on December 3 with routines that can use saved logins on unshared Bots and new Unique users and New users cards in Team Bot analytics. OpenAI and SpaceX reached a deal that keeps OpenAI's GPT-6 models in Grok Build. On the competitor side, ByteDance opened Doubao Work's AI Colleague team agent to companies, Google made Tasks in Gemini free in 190 countries and territories, and Qoder launched QBot. Google connectors in Grok Bot were also down for about 80 minutes overnight."
+  },
+  {
+   "beat": "ai-enablement",
+   "date": "2026-12-04",
+   "summary": "This issue covers TD's 2026 annual report, which says 70% of its staff use AI tools in their daily work; Tandem's survey of US financial institutions showing formal AI approval nearly doubling in a year while shadow AI shows up most where tools are approved; a Goldman Sachs podcast where its CIO and HR head talk about writing firm tenets into agent instructions and junior staff managing agents from day one; how a 200-person savings bank pulled its Copilot rollout forward six months with paired champions and stopwatch timing; Sovcombank's 'AI income' metric that prices AI gains as salary; and Kyobo Securities' internal AI platform with task-specific agents for compliance work."
   },
   {
    "beat": "swarms",
@@ -440,6 +445,76 @@
    "url": "https://status.x.ai/history?incident=grok-bot%2Fps_2e4f00f2688d228a",
    "also_fits": [],
    "seq": 389
+  },
+  {
+   "id": "2026-12-04-td-annual-report-70-of-staff-use-ai-tools-daily-and-agentic",
+   "beat": "ai-enablement",
+   "date": "2026-12-04",
+   "title": "TD annual report: 70% of staff use AI tools daily and agentic AI supports every new mortgage application",
+   "author": "TD Bank Group (2026 Annual Report)",
+   "summary": "TD's 2026 annual report, published December 3, says 70% of colleagues use AI tools in their day-to-day roles (from AI agents to Microsoft 365 Copilot), that agentic AI supports 100% of new mortgage applications through its Canadian branches and mobile specialists, that colleagues logged more than 23,000 hours of foundational AI learning alongside leader programs and executive Copilot enablement, and that it is investing up to $25 million over three years with Cohere. It's a large bank putting adoption and training numbers in an audited annual report rather than a vendor case study, which makes it a solid benchmark for what a bank counts as an AI rollout metric.",
+   "url": "https://www.td.com/content/dam/tdcom/canada/about-td/pdf/quarterly-results/2026/q4/2026-annual-report-en.pdf",
+   "also_fits": [],
+   "seq": 390
+  },
+  {
+   "id": "2026-12-04-tandem-survey-half-of-us-financial-institutions-now-formally",
+   "beat": "ai-enablement",
+   "date": "2026-12-04",
+   "title": "Tandem survey: half of US financial institutions now formally approve AI, and shadow AI is found most where tools are approved",
+   "author": "Tandem (2026 Cybersecurity GRC Report, Alyssa Pugh and Savannah Richardson)",
+   "summary": "Tandem surveyed 306 security and GRC staff at US financial institutions and found formal AI approval rose from 27% in 2025 to 50% in 2026 while outright bans fell from 32% to 9%; Copilot is used or tested at 80%, ChatGPT at 35%, and Claude jumped from 2% to 23%; 90% have an AI policy; and 27% found employees using AI in unapproved ways, rising to 30% at institutions with approved tools against 17% at those without. It's the compliance side of bank AI adoption in numbers, and the shadow-AI finding says approving tools doesn't end off-policy use, so monitoring and an approved-tool process still matter after rollout.",
+   "url": "https://tandem.app/blog/how-financial-institutions-are-using-and-governing-ai-in-2026",
+   "also_fits": [],
+   "seq": 391
+  },
+  {
+   "id": "2026-12-04-goldman-sachs-cio-and-hr-head-on-putting-firm-tenets-into-ag",
+   "beat": "ai-enablement",
+   "date": "2026-12-04",
+   "title": "Goldman Sachs CIO and HR head on putting firm tenets into agent instructions and how apprenticeship changes",
+   "author": "Goldman Sachs Exchanges podcast (Marco Argenti and Jacqueline Arthur, published Dec 2, recorded Oct 28)",
+   "summary": "CIO Marco Argenti says Goldman aligns its AI with the firm's business principles and engineering tenets by putting them into each model request, its MD instruction files and its skills, and that junior engineers now manage a set of agents from day one, while HR head Jacqueline Arthur says the firm's AI training stresses that a human stays accountable for every outcome and that managers have to explain the why behind changing work. It's a large bank describing its culture-to-agent-instructions layer in plain terms, which maps closely to how a small firm would write shared instructions and skills for its own agents.",
+   "url": "https://www.goldmansachs.com/insights/goldman-sachs-exchanges/how-ai-is-reshaping-the-workplace-at-goldman-sachs",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 392
+  },
+  {
+   "id": "2026-12-04-how-greenfield-savings-bank-pulled-its-ai-rollout-forward-si",
+   "beat": "ai-enablement",
+   "date": "2026-12-04",
+   "title": "How Greenfield Savings Bank pulled its AI rollout forward six months",
+   "author": "IT Revolution (Melissa M. Reeve, interviewing Panna Royal, CIO of Greenfield Savings Bank)",
+   "summary": "Reeve writes that Royal, CIO of a roughly 200-person bank with a small budget, paired a tech-comfortable and a tech-skeptical person from each department, asked staff what the worst part of their job was, timed tasks with stopwatches before and after AI, and turned the results into a contest judged by the board; the biweekly ALCO pack went from two people working eight hours to about five minutes with Copilot, 50 of 200 staff asked to join the pilot, and the bank-wide rollout moved up six months to June 2026. The company is close to Etherealize's size, and the story is honest about the gap it hit: a Copilot update caused an outage because no named person owned testing updates. Reeve is promoting her book Hyperadaptive, so treat the framing as hers.",
+   "url": "https://itrevolution.com/articles/how-greenfield-savings-bank-pulled-its-ai-rollout-forward-six-months/",
+   "also_fits": [],
+   "seq": 393
+  },
+  {
+   "id": "2026-12-04-sovcombank-measures-ai-as-ai-income-pricing-productivity-gai",
+   "beat": "ai-enablement",
+   "date": "2026-12-04",
+   "title": "Sovcombank measures AI as 'AI income', pricing productivity gains as digital employees' salaries",
+   "author": "AK&M (statement from Sovcombank, remarks by deputy chairman Albert Boris)",
+   "summary": "Boris said the Russian bank counts AI gains as salary, so a developer who is 1.5 times more productive with AI adds half a virtual colleague's pay to an 'AI income' figure, and it aims for that to reach 25% of its payroll within a year; he said more than 80% of staff in key departments and 95% in IT use AI assistants regularly, and the bank wants half its employees to have personal agents within three years, built with tools that don't need the IT team. It's an unusual way to report AI value to leadership in money rather than seat counts, though the bank hasn't published the method behind it.",
+   "url": "https://www.akm.ru/eng/news/sovcombank-has-learned-to-count-the-salary-of-robots-how-the-bank-implements-artificial-intelligence/",
+   "also_fits": [],
+   "seq": 394
+  },
+  {
+   "id": "2026-12-04-kyobo-securities-builds-aide-an-internal-ai-platform-with-ta",
+   "beat": "ai-enablement",
+   "date": "2026-12-04",
+   "title": "Kyobo Securities builds AIDE, an internal AI platform with task agents for regulation lookups and consumer-protection reviews",
+   "author": "Financial Post Korea (Choi Jeong-min, on a Kyobo Securities announcement)",
+   "summary": "The Korean brokerage says AIDE runs on its own infrastructure with LLM guardrails, plugs into its existing groupware login and permission system so staff reach several AI services in one place, and offers agents for searching internal and external rules, comparing documents, analyzing DART disclosures, drafting key product descriptions and reviewing financial consumer protection; it follows an earlier project where employees designed and built AI services themselves. It's a regulated firm putting compliance-heavy work behind task-specific agents tied to existing access controls, which is a useful model for wiring internal agents to the access controls a company already has.",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=304370",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 395
   },
   {
    "id": "2026-12-03-eric-zakariasson-s-best-practices-for-building-team-bots",
