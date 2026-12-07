@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-07T08:38:10-06:00",
+ "updated": "2026-12-07T08:38:32-06:00",
  "issues": [
   {
    "beat": "grok-bot",
    "date": "2026-12-07",
    "summary": "SpaceXSI opened Grok University, a free course site for Grok Bot and Grok Build, and it is the main news this weekend. Also in this issue: Vertesia's Paper Trail v2.1 benchmark, which tested Copilot Cowork, ChatGPT and Claude.ai against the same SharePoint library; a solo builder's rule that every automated run writes a log row even when it does nothing; LobsterNest's side-by-side read of the Hermes cron docs and the Grok Bot routine docs; and Meta's Muse agent turning up in EU app stores without an announcement from Meta."
+  },
+  {
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "summary": "This issue leads with Shinhan Financial Group's agents built from department heads' decision rules and its count of about 1,700 agents in a year, then SIX's Copilot rollout to 4,500 people through a power-user community. Two crypto exchanges follow: Bithumb's internal AI lounge and its plan for one agent per employee in 2027, and OKX's Roy van Krimpen saying the exchange spends millions a month on AI credits. It closes with the Bank of England and FCA AI Consortium report on governing agentic deployments and a Wipfli survey showing wealth managers fund AI faster than they govern it."
   },
   {
    "beat": "agents",
@@ -531,6 +536,79 @@
     "ai-assisted-engineering"
    ],
    "seq": 413
+  },
+  {
+   "id": "2026-12-07-shinhan-financial-group-turns-department-heads-decision-rule",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Shinhan Financial Group turns department heads' decision rules into AI agents and reports about 1,700 agents built this year",
+   "author": "Maeil Business Newspaper (MK), reporting on Shinhan Financial Group's Dec 4 AX conference",
+   "summary": "Shinhan Financial Group told its Dec 4 AI transformation conference that it built 'department head persona agents' for 11 departments across four affiliates, and in one case wrote a pension department head's work principles and decision criteria into about 180 rules for an agent that proposes priority tasks for the head to approve; MK reports the group built about 1,700 agents this year under a 'one department, two agents' target and will roll the persona agents out group-wide next year. It is a concrete pattern for capturing senior people's judgment in an agent with a human approval step, plus a per-department agent target Zakk could compare against his own adoption goals.",
+   "url": "https://www.mk.co.kr/en/economy/12227055",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 414
+  },
+  {
+   "id": "2026-12-07-six-rolls-out-microsoft-365-copilot-to-4-500-users-with-93-a",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "SIX rolls out Microsoft 365 Copilot to 4,500 users, with 93% active in 30 days",
+   "author": "Microsoft customer story with SIX (CIO David Brupbacher, Head Digital Workspace Mark Jenkins)",
+   "summary": "SIX, which runs the Swiss and Spanish stock exchanges and clearing, went from a 120-user Copilot pilot in 2025 to 4,500 licensed users, and says 93% were active within 30 days of the company-wide rollout on Feb 1, 2026, with employees building their own agents for code documentation, change requests and knowledge capture. Brupbacher says the power-user community in every department did more for adoption than any training plan, which is a regulated market-infrastructure firm's evidence for champions over mandates.",
+   "url": "https://www.microsoft.com/en/customers/story/27770-six-microsoft-365-copilot",
+   "also_fits": [],
+   "seq": 415
+  },
+  {
+   "id": "2026-12-07-bithumb-opens-an-internal-ai-lounge-with-a-use-and-security",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Bithumb opens an internal AI lounge with a use and security guide and plans one agent per employee from 2027",
+   "author": "Bithumb (press release, Korean)",
+   "summary": "Korean exchange Bithumb says it ran an AX bootcamp for leaders, collected more than 100 work use cases through an internal AI contest, opened an employee AI lounge on Dec 2 with a shared tips channel and an internal AI use and security guide, and will move to 'one person, one agent' work processes in 2027 with recurring hackathons and an internal AI newsletter. It is a crypto exchange's full enablement playbook (leader training, contest, guide, agent target) laid out in one public document.",
+   "url": "https://feed.bithumb.com/press/1656015",
+   "also_fits": [],
+   "seq": 416
+  },
+  {
+   "id": "2026-12-07-okx-s-roy-van-krimpen-says-the-exchange-spends-multiple-mill",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "OKX's Roy van Krimpen says the exchange spends multiple millions a month on AI credits but one agent does not equal one employee",
+   "author": "Scott Melker (The Wolf Of All Streets), interview clip with Roy van Krimpen of OKX",
+   "summary": "In a clip posted by Scott Melker on Dec 3, OKX's Roy van Krimpen says the exchange is 'racking up a bill of multiple millions a month in AI credits' because AI is built into how staff work, while saying 'one AI agent sounds like it equals to one employee, but that's definitely not the case for now.' It is a rare public spend figure from a crypto firm and a useful reference point for Zakk when budgeting AI usage against hiring.",
+   "url": "https://x.com/scottmelker/status/2128510226924245442",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 417
+  },
+  {
+   "id": "2026-12-07-bank-of-england-and-fca-publish-the-ai-consortium-report-202",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Bank of England and FCA publish the AI Consortium Report 2026 on agentic edge cases and AI contagion",
+   "author": "Bank of England and Financial Conduct Authority AI Consortium",
+   "summary": "The Dec 3 report from the Bank of England and FCA's industry consortium (members from Goldman Sachs, JP Morgan, Lloyds, Santander, LSEG and others) says agentic deployments should advance only as fast as firms can show adequate testing and control, and lists controls such as action bounds, rate limits, approval gates, replayable logs and tested degraded modes. Those controls read as a checklist Zakk can hold Etherealize's agent rollout against before a regulator or counterparty asks.",
+   "url": "https://www.bankofengland.co.uk/report/2026/artificial-intelligence-consortium-report-2026",
+   "also_fits": [
+    "agents",
+    "ai-security"
+   ],
+   "seq": 418
+  },
+  {
+   "id": "2026-12-07-wipfli-survey-53-of-wealth-managers-fund-ai-but-only-43-have",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Wipfli survey: 53% of wealth managers fund AI but only 43% have formal acceptable-use policies",
+   "author": "Wipfli (Anna Kooi)",
+   "summary": "Wipfli's survey of 154 US wealth management executives, published Dec 3, found 53% set aside a dedicated budget for AI tools or training while 43% have formal governance policies for acceptable use, and 80% rely on AI-driven analytics for decisions. It is another data point that financial firms put money into AI before writing the use policy, a gap Zakk can avoid by shipping policy alongside access.",
+   "url": "https://www.wipfli.com/insights/research/state-of-the-wealth-management-industry-2027",
+   "also_fits": [],
+   "seq": 419
   },
   {
    "id": "2026-12-04-grok-bot-1-7-0-lets-routines-use-saved-logins-and-adds-user",
