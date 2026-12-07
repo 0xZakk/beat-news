@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T08:38:32-06:00",
+ "updated": "2026-12-07T16:26:18-06:00",
  "issues": [
   {
    "beat": "grok-bot",
@@ -609,6 +609,1535 @@
    "url": "https://www.wipfli.com/insights/research/state-of-the-wealth-management-industry-2027",
    "also_fits": [],
    "seq": 419
+  },
+  {
+   "id": "2026-12-07-ai-fluency-framework-the-4ds-delegation-description-discernm",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "AI Fluency Framework (the 4Ds): Delegation, Description, Discernment and Diligence",
+   "author": "Anthropic, with academic authors Rick Dakan (Ringling College) and Joseph Feller (University College Cork)",
+   "summary": "The framework, which Anthropic turned into a free course, defines AI fluency as four competencies (Delegation, Description, Discernment and Diligence) and three ways of working with AI: Automation, where AI does a task the person defines; Augmentation, where human and AI work on the task together; and Agency, where the person sets up AI to act on its own. The skills research Page rated it a high fit as the backbone of the skill tree's categories, paired with a separate level ladder such as Grok University's five levels.",
+   "url": "https://aifluencyframework.org/",
+   "also_fits": [],
+   "seq": 420
+  },
+  {
+   "id": "2026-12-07-zapier-s-ai-fluency-rubric-four-levels-from-unacceptable-to",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Zapier's AI Fluency Rubric: four levels from Unacceptable to Transformative",
+   "author": "Zapier (company material)",
+   "summary": "Zapier's hiring rubric has four levels of AI fluency (Unacceptable, Capable, Adoptive and Transformative), and the V2 version from March 2026 scores four parts: AI mindset, strategy, building and accountability, with department examples for engineering, product, support and finance. It is one of the few published rubrics that puts AI use into words a manager can score, and Zapier says Capable is now its minimum bar for new hires.",
+   "url": "https://zapier.com/blog/raising-ai-fluency-bar-in-hiring/",
+   "also_fits": [],
+   "seq": 421
+  },
+  {
+   "id": "2026-12-07-section-ai-proficiency-report-june-2026-edition-levels-and-s",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Section AI Proficiency Report, June 2026 edition: levels and scores",
+   "author": "Section (vendor material)",
+   "summary": "Section's June 2026 report sorts workers into four levels (Novice, Experimenter, Practitioner and Expert) and says 73.5% are Experimenters and only 5.5% are Practitioners or Experts, with 21% able to write an effective prompt. The skills research Page rated it a high fit as a model for the survey and diagnostic toolkit, especially its instruction-writing test.",
+   "url": "https://www.sectionai.com/ai/the-ai-proficiency-report",
+   "also_fits": [],
+   "seq": 422
+  },
+  {
+   "id": "2026-12-07-ramp-s-l0-to-l3-ai-proficiency-levels-as-reported-by-peter-y",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Ramp's L0 to L3 AI proficiency levels, as reported by Peter Yang",
+   "author": "Creator Economy (Peter Yang), reporting on Ramp CPO Geoff Charles",
+   "summary": "Peter Yang reports that Ramp sorts staff into four AI proficiency levels: L0 sometimes uses ChatGPT, L1 uses and tweaks GPTs and internal tools, L2 builds an app that automates part of their job, and L3 builds AI infrastructure and skills that speed up everyone else. It is a simple cross-role ladder the skills research Page rated a high fit, though it is a secondhand account and the Page found no Ramp-authored document.",
+   "url": "https://creatoreconomy.so/p/your-new-job-is-to-onboard-ai-agents",
+   "also_fits": [],
+   "seq": 423
+  },
+  {
+   "id": "2026-12-07-dan-shapiro-s-five-levels-from-spicy-autocomplete-to-the-sof",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Dan Shapiro's five levels from spicy autocomplete to the software factory",
+   "author": "Dan Shapiro (blog post)",
+   "summary": "Shapiro's January 2026 post models AI coding on the NHTSA self-driving levels, from level 0 (spicy autocomplete) through levels where developers review diffs and write specs to level 5, a 'dark factory' that turns specs into software. It is a level ladder written for engineers, which the skills research Page rated a high fit for an engineering track.",
+   "url": "https://www.danshapiro.com/blog/2026/01/the-five-levels-from-spicy-autocomplete-to-the-software-factory/",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 424
+  },
+  {
+   "id": "2026-12-07-bloom-s-mastery-learning-and-the-evidence-on-it",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Bloom's mastery learning and the evidence on it",
+   "author": "Benjamin Bloom; meta-analysis by Kulik, Kulik and Bangert-Drowns (JSTOR)",
+   "summary": "Mastery learning breaks material into units, checks each learner, gives extra help to anyone below the mastery bar and re-tests before moving on; a 1990 meta-analysis of 108 studies found an average effect of about 0.52 standard deviations. It is the learning model behind mastery-based levels, which the AI Fluency program uses.",
+   "url": "https://www.jstor.org/stable/1175554",
+   "also_fits": [],
+   "seq": 425
+  },
+  {
+   "id": "2026-12-07-anthropic-ai-fluency-index-11-fluency-behaviors-measured-in",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Anthropic AI Fluency Index: 11 fluency behaviors measured in conversations",
+   "author": "Anthropic, with Rick Dakan and Joe Feller (vendor research)",
+   "summary": "The AI Fluency Index, published Feb 23, 2026, tracks 11 behaviors from the 4D framework that show up in chat, such as iterating, clarifying goals, specifying format and checking facts; it found that when users produced artifacts they were less likely to check facts or question the reasoning. It is a behavior checklist that could be scored on sample Grok Bot sessions in the diagnostic.",
+   "url": "https://academy.claude.com/tutorials/the-ai-fluency-index",
+   "also_fits": [],
+   "seq": 426
+  },
+  {
+   "id": "2026-12-07-metr-randomized-trial-experienced-open-source-developers-wer",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "METR randomized trial: experienced open-source developers were slower with AI",
+   "author": "METR",
+   "summary": "METR's July 2025 trial found experienced open-source developers took 19% longer on real repository tasks when allowed to use AI tools, while believing afterward that AI had sped them up by about 20%. It is the clearest published case of self-reported gains pointing the wrong way, which argues for measuring real tasks in the diagnostic instead of asking people how much AI helps.",
+   "url": "https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 427
+  },
+  {
+   "id": "2026-12-07-anthropic-randomized-trial-on-how-ai-assistance-affects-lear",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Anthropic randomized trial on how AI assistance affects learning coding skills",
+   "author": "Judy Hanwen Shen and Alex Tamkin, Anthropic (vendor research)",
+   "summary": "In a randomized trial published Jan 29, 2026, developers who used AI assistance scored 50% on a quiz about the code they had worked on, against 67% for those who coded by hand, with the largest gap on debugging. It is a reason to include explanation and debugging checks in level gates, especially for junior staff.",
+   "url": "https://www.anthropic.com/research/AI-assistance-coding-skills",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 428
+  },
+  {
+   "id": "2026-12-07-navigating-the-jagged-technological-frontier-bcg-consultant",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Navigating the Jagged Technological Frontier: BCG consultant field experiment",
+   "author": "Fabrizio Dell'Acqua, Ethan Mollick, Karim Lakhani and others, Harvard Business School AI Institute",
+   "summary": "In a field experiment with 758 BCG consultants, those using GPT-4 completed 12.2% more tasks, 25.1% faster and at more than 40% higher quality on tasks inside AI's capabilities, but on a task outside that frontier AI users were less likely to get the right answer. It is the main published evidence that training has to teach where AI fails, not just how to prompt.",
+   "url": "https://aiinstitute.hbs.edu/navigating-the-jagged-technological-frontier/",
+   "also_fits": [],
+   "seq": 429
+  },
+  {
+   "id": "2026-12-07-otis-et-al-the-uneven-impact-of-generative-ai-on-kenyan-entr",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Otis et al.: the uneven impact of generative AI on Kenyan entrepreneurs",
+   "author": "Nicholas Otis, Rowan Clarke, Solène Delecourt, David Holtz and Rembrand Koning (HBS working paper 24-042)",
+   "summary": "In a field experiment giving Kenyan entrepreneurs a GPT-4 business mentor over WhatsApp, there was no average effect: high performers improved about 15% and low performers lost about 10%, a gap the authors tie to which advice people chose to act on. It suggests weaker users need more support and that judgment about which AI advice to follow is a skill worth training.",
+   "url": "https://www.hbs.edu/ris/Publication%20Files/24-042_567db548-5b24-4182-b703-9d5ef1328043.pdf",
+   "also_fits": [],
+   "seq": 430
+  },
+  {
+   "id": "2026-12-07-bcg-ai-at-work-2026-usage-rose-but-only-36-feel-adequately-t",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "BCG AI at Work 2026: usage rose but only 36% feel adequately trained",
+   "author": "Boston Consulting Group",
+   "summary": "BCG's 2026 survey across 14 markets found frontline regular AI use jumped to 74%, but only 36% of employees feel adequately trained, unchanged from 2025, and 66% get little or no guidance on what to do with saved time. BCG's reading is that usage is no longer the bottleneck and guidance is, which supports training beyond access.",
+   "url": "https://www.bcg.com/publications/2026/ai-at-work-why-strategy-matters-more-than-tools",
+   "also_fits": [],
+   "seq": 431
+  },
+  {
+   "id": "2026-12-07-ramp-cpo-geoff-charles-on-ramp-s-ai-rollout-proficiency-ladd",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Ramp CPO Geoff Charles on Ramp's AI rollout: proficiency ladder, internal agent and skills marketplace",
+   "author": "Geoff Charles, Ramp CPO (X post)",
+   "summary": "Geoff Charles describes Ramp's rollout: an L0 to L3 proficiency ladder, Glass, an internal agent connected to more than 30 tools, a Dojo skills marketplace, a 700-person hackathon and AI proficiency in hiring, and says 99.5% of staff are active on AI tools. Charles writes that training doesn't work on its own and that most staff stayed in basic chat until the tooling was fixed, a counterpoint worth weighing when designing the training.",
+   "url": "https://x.com/geoffintech/status/2042002590758572377",
+   "also_fits": [],
+   "seq": 432
+  },
+  {
+   "id": "2026-12-07-coinbase-on-rebuilding-engineering-interviews-to-test-direct",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Coinbase on rebuilding engineering interviews to test directing and judging AI",
+   "author": "Coinbase",
+   "summary": "Coinbase says it rebuilt its engineering interviews in 2026 to test how candidates direct AI, judge its output and apply judgment, and that AI-generated code went from 5.7% of merged code in Q1 2025 to roughly 100% by mid-2026, with humans reviewing all of it. It is a crypto firm's account of how the skills that matter shifted toward directing and checking AI after a hard AI mandate.",
+   "url": "https://www.coinbase.com/blog/interviewing-engineers-in-the-ai-era-lessons-from-a-year-of-rebuilding",
+   "also_fits": [],
+   "seq": 433
+  },
+  {
+   "id": "2026-12-07-circle-q2-2026-earnings-call-weekly-ai-use-and-employee-buil",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Circle Q2 2026 earnings call: weekly AI use and employee-built AI apps",
+   "author": "Circle, Q2 2026 earnings call transcript (Motley Fool)",
+   "summary": "On its Q2 2026 earnings call, Circle said 86% of employees are weekly active users of AI tools and staff shipped more than 1,100 AI applications in the first half of 2026 as part of a company-wide push for employees to build their own. A peer crypto firm measures adoption by weekly active use and apps built rather than by licenses.",
+   "url": "https://www.fool.com/earnings/call-transcripts/2026/08/12/circle-crcl-q2-2026-earnings-call-transcript/",
+   "also_fits": [],
+   "seq": 434
+  },
+  {
+   "id": "2026-12-07-how-zapier-rolled-out-ai-across-the-company",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "How Zapier rolled out AI across the company",
+   "author": "Zapier (company material)",
+   "summary": "Zapier describes its rollout: a 'Code Red' message, a week-long all-company AI hackathon, use guidelines, expedited procurement, an enablement hub and an AI Fluency Rubric used in hiring, and says daily AI use rose from 63% in late 2023 to 97% in January 2026. Zapier's CEO Wade Foster says repetition beat announcements and hackathons need to recur, which is a point for running recurring practice in the program.",
+   "url": "https://zapier.com/blog/how-zapier-rolled-out-ai/",
+   "also_fits": [],
+   "seq": 435
+  },
+  {
+   "id": "2026-12-07-us-office-of-personnel-management-on-measuring-ai-use-sentim",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "US Office of Personnel Management on measuring AI use, sentiment and impact",
+   "author": "US Office of Personnel Management",
+   "summary": "OPM measures its approved AI tools with three numbers: use from logs, sentiment from NPS and impact from existing business metrics, and says 81.4% of staff self-reported using approved tools while telemetry shows about 70%. It is a government example of counting use from logs instead of surveys, and of large differences between teams.",
+   "url": "https://www.opm.gov/news/secrets-of-opm/use-sentiment-impact/",
+   "also_fits": [],
+   "seq": 436
+  },
+  {
+   "id": "2026-12-07-uk-department-for-business-and-trade-copilot-pilot-evaluatio",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "UK Department for Business and Trade Copilot pilot evaluation",
+   "author": "UK Department for Business and Trade (GOV.UK)",
+   "summary": "The Department for Business and Trade's Copilot pilot, which used a control group, found small time savings on drafting and summarizing but no robust evidence of improved productivity. It argues for a control group or baseline when the program reports results.",
+   "url": "https://www.gov.uk/government/publications/microsoft-365-copilot-pilot-dbt-evaluation-report",
+   "also_fits": [],
+   "seq": 437
+  },
+  {
+   "id": "2026-12-07-shopify-ceo-memo-reflexive-ai-use-is-now-a-baseline-expectat",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Shopify CEO memo: reflexive AI use is now a baseline expectation",
+   "author": "Tobi Lütke, Shopify CEO (X post)",
+   "summary": "In an April 2025 memo posted on X, Shopify CEO Tobi Lütke wrote that using AI effectively is now a fundamental expectation for everyone, including executives, that AI should be part of the prototype phase of projects, and that teams must show why AI can't do the work before asking for more headcount. It is a widely cited example of a leader setting an AI expectation for a whole company, and the enablement research Page also cites it in its Shopify write-up.",
+   "url": "https://x.com/tobi/status/1909251946235437514",
+   "also_fits": [],
+   "seq": 438
+  },
+  {
+   "id": "2026-12-07-openai-academy-and-openai-certifications-starting-with-ai-fo",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "OpenAI Academy and OpenAI Certifications, starting with AI Foundations",
+   "author": "OpenAI, with Coursera, ETS and Credly by Pearson (vendor material)",
+   "summary": "OpenAI announced on Dec 9, 2025 that AI Foundations earns a certification through OpenAI Academy, with further courses and a hands-on project leading to a full OpenAI Certification, and named pilot partners including Walmart, Lowe's, BCG and Accenture. It shows how a major vendor is packaging AI skills as credentials, which is a design reference for how the AI Fluency program could recognize completion.",
+   "url": "https://openai.com/index/openai-certificate-courses/",
+   "also_fits": [],
+   "seq": 439
+  },
+  {
+   "id": "2026-12-07-microsoft-work-trend-index-2025-the-frontier-firm-and-the-ag",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Microsoft Work Trend Index 2025: the Frontier Firm and the agent boss",
+   "author": "Microsoft WorkLab (vendor material)",
+   "summary": "Microsoft's 2025 Work Trend Index describes three phases of AI at work (human with assistant, human-agent teams, and human-led agent-operated work) and calls an 'agent boss' someone who builds, delegates to and manages agents. It gives vocabulary for the top of a fluency ladder, where people direct and orchestrate agents rather than use an assistant.",
+   "url": "https://www.microsoft.com/en-us/worklab/work-trend-index/2025-the-year-the-frontier-firm-is-born",
+   "also_fits": [],
+   "seq": 440
+  },
+  {
+   "id": "2026-12-07-microsoft-copilot-adoption-resources-for-users-champions-and",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Microsoft Copilot adoption resources for users, champions and IT admins",
+   "author": "Microsoft Adoption (vendor material)",
+   "summary": "Microsoft's Copilot adoption site sorts Copilot use into four ways of working (Chat, Cowork, Code and Autopilot) and splits its resources by role: users, champions and IT admins. Its champions section is a model for defining what a champions network does in an enablement program.",
+   "url": "https://adoption.microsoft.com/en-us/copilot/",
+   "also_fits": [],
+   "seq": 441
+  },
+  {
+   "id": "2026-12-07-google-ai-essentials-course-on-coursera",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Google AI Essentials course on Coursera",
+   "author": "Google, delivered on Coursera (vendor material)",
+   "summary": "Google AI Essentials is a five-course beginner program covering an introduction to AI, productivity with AI tools, prompting, responsible use, and keeping up with AI. The skills research Page rated it low as a framework but listed it as possible optional pre-work for the least experienced people.",
+   "url": "https://grow.google/ai-essentials/",
+   "also_fits": [],
+   "seq": 442
+  },
+  {
+   "id": "2026-12-07-eu-ai-act-article-4-on-ai-literacy-commission-questions-and",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "EU AI Act Article 4 on AI literacy: Commission questions and answers",
+   "author": "European Commission AI Office (regulator)",
+   "summary": "Article 4 of the EU AI Act requires providers and deployers of AI to take measures supporting the AI literacy of their staff, taking into account their knowledge, experience and the context of use, and after the Digital Omnibus amendment the Commission says no specific level is mandated. It is a regulatory template for documenting that staff have been trained on AI, which matters for any company with EU operations.",
+   "url": "https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers",
+   "also_fits": [],
+   "seq": 443
+  },
+  {
+   "id": "2026-12-07-unesco-ai-competency-framework-for-students",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "UNESCO AI competency framework for students",
+   "author": "UNESCO",
+   "summary": "UNESCO's 2024 student framework has four dimensions (human-centred mindset, ethics of AI, AI techniques and applications, and AI system design) and three progression levels: Understand, Apply and Create. Its Understand, Apply, Create progression is a simple level idea the skills research Page suggested borrowing.",
+   "url": "https://www.unesco.org/en/articles/ai-competency-framework-students",
+   "also_fits": [],
+   "seq": 444
+  },
+  {
+   "id": "2026-12-07-unesco-ai-competency-framework-for-teachers",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "UNESCO AI competency framework for teachers",
+   "author": "UNESCO",
+   "summary": "UNESCO's 2024 teacher framework has five dimensions, including AI pedagogy and AI for professional development, and three levels: Acquire, Deepen and Create. It is one of the few frameworks written for the people who teach AI to others, so it applies to a trainer or champion track.",
+   "url": "https://www.unesco.org/en/articles/ai-competency-framework-teachers",
+   "also_fits": [],
+   "seq": 445
+  },
+  {
+   "id": "2026-12-07-oecd-and-european-commission-ai-literacy-framework-ailit",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "OECD and European Commission AI Literacy Framework (AILit)",
+   "author": "OECD and European Commission, with CodeAI",
+   "summary": "The AILit framework, final in June 2026, organizes AI literacy into four domains (Engage with AI, Create with AI, Manage AI and Shape AI), each combining knowledge, skills and attitudes at basic, intermediate and advanced levels. The skills research Page noted its wording on delegation and on knowing when not to use AI.",
+   "url": "https://ailiteracyframework.org/blog/empowering-learners-for-the-age-of-ai-literacy-framework/",
+   "also_fits": [],
+   "seq": 446
+  },
+  {
+   "id": "2026-12-07-digital-promise-ai-literacy-framework",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Digital Promise AI Literacy Framework",
+   "author": "Digital Promise",
+   "summary": "Digital Promise's 2024 framework describes AI literacy in three modes: Understand (how AI works), Evaluate (benefits, costs, bias and impacts) and Use, with Use split into Interact, Create and Problem Solve. It is another published way of splitting literacy from use, useful for checking that the skill tree covers both.",
+   "url": "https://digitalpromise.org/articles/ai-literacy-a-framework-to-understand-evaluate-and-use-emerging-technology/",
+   "also_fits": [],
+   "seq": 447
+  },
+  {
+   "id": "2026-12-07-long-and-magerko-what-is-ai-literacy-competencies-and-design",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Long and Magerko, What is AI Literacy? Competencies and Design Considerations",
+   "author": "Duri Long and Brian Magerko, Georgia Tech (CHI 2020)",
+   "summary": "This 2020 CHI paper reviews more than 150 sources and lists 17 AI literacy competencies grouped under five questions, such as what AI is, what AI can do and how AI should be used. It is the most cited definition of AI literacy and the base for several later assessment tests.",
+   "url": "https://computationalliteracies.net/publications/long-2020-what/",
+   "also_fits": [],
+   "seq": 448
+  },
+  {
+   "id": "2026-12-07-digcomp-3-0-the-european-digital-competence-framework",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "DigComp 3.0, the European Digital Competence Framework",
+   "author": "European Commission Joint Research Centre",
+   "summary": "DigComp 3.0, released Nov 27, 2025, keeps the earlier structure of five competence areas and 21 competences, adds more than 500 learning outcomes, and builds AI competence into every area, tagging statements as AI-explicit or AI-implicit. The skills research Page listed it as a source for data-hygiene and safety learning outcomes.",
+   "url": "https://joint-research-centre.ec.europa.eu/scientific-activities/key-competences-lifelong-learning/digital-competence-framework-digcomp/digcomp-30_en",
+   "also_fits": [],
+   "seq": 449
+  },
+  {
+   "id": "2026-12-07-stanford-teaching-commons-guide-to-understanding-ai-literacy",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Stanford Teaching Commons guide to understanding AI literacy",
+   "author": "Stanford Teaching Commons",
+   "summary": "Stanford's guide describes AI literacy through four overlapping domains (functional, ethical, rhetorical and pedagogical), each with objectives at progressive levels. Its rhetorical domain, about using AI-generated language to reach a goal, maps to writing and editing skills in the hands-on list.",
+   "url": "https://teachingcommons.stanford.edu/teaching-guides/artificial-intelligence-teaching-guide/understanding-ai-literacy",
+   "also_fits": [],
+   "seq": 450
+  },
+  {
+   "id": "2026-12-07-mit-raise-day-of-ai-curriculum",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "MIT RAISE Day of AI curriculum",
+   "author": "MIT RAISE",
+   "summary": "MIT RAISE's Day of AI is a free K-12 curriculum that, according to MIT RAISE, follows UNESCO's student competency framework. The skills research Page listed it to record that it was checked; it found no separate MIT AI fluency framework for workers.",
+   "url": "https://raise.mit.edu/resources/curricula/day-of-ai/",
+   "also_fits": [],
+   "seq": 451
+  },
+  {
+   "id": "2026-12-07-harvard-center-for-digital-thriving-agency-centered-ai-liter",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Harvard Center for Digital Thriving: Agency-Centered AI Literacy Framework",
+   "author": "Beck Tench, Center for Digital Thriving, Harvard Graduate School of Education",
+   "summary": "Harvard's 2026 framework describes three literacies (technical, market and self) across three modes of agency (individual, collective and proxy), with examples such as deciding if, when and how to use AI and being transparent about AI use. It gives prompts for the judgment and data-sharing parts of a fluency program.",
+   "url": "https://digitalthriving.gse.harvard.edu/agency-centered-ai-literacy-framework/",
+   "also_fits": [],
+   "seq": 452
+  },
+  {
+   "id": "2026-12-07-steve-yegge-s-eight-stages-of-developer-evolution-with-ai-in",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Steve Yegge's eight stages of developer evolution with AI, in Welcome to Gas Town",
+   "author": "Steve Yegge",
+   "summary": "In his January 2026 essay Welcome to Gas Town, Yegge describes eight stages from little or no AI use, through single agents in an IDE or CLI, to running 10 or more agents and building your own orchestrator. It is another practitioner ladder for engineering, more focused on how many agents a developer runs at once than Shapiro's levels.",
+   "url": "https://yegge.ai/essays/welcome-to-gas-town/",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 453
+  },
+  {
+   "id": "2026-12-07-integral-s-ai-native-engineering-career-ladder",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Integral's AI-native engineering career ladder",
+   "author": "Anil Can Baykal, Integral",
+   "summary": "Integral's ladder, at version 0.4 in August 2026, moves the unit of work from a ticket to a whole feature and adds expectations on token cost, fighting low-quality output and knowing when to reach for AI, and it tells juniors to 'learn with AI, not around it.' It is a company career ladder that writes AI cost and output quality into level expectations, which the skills research Page rated a high fit for the engineering ladder.",
+   "url": "https://engineering.integral.de/posts/career-ladder-ai-native/",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 454
+  },
+  {
+   "id": "2026-12-07-meta-adds-ai-driven-impact-to-employee-performance-reviews",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Meta adds AI-driven impact to employee performance reviews",
+   "author": "Business Insider, reporting on an internal Meta memo",
+   "summary": "Business Insider reported in November 2025 that Meta would make AI-driven impact a core expectation in 2026 performance reviews, looking at how employees use AI to deliver results and build productivity tools. It is an example of tying AI use to reviews, which bears on whether the AI Fluency program should connect to performance reviews.",
+   "url": "https://www.businessinsider.com/meta-ai-employee-performance-review-overhaul-2025-11",
+   "also_fits": [],
+   "seq": 455
+  },
+  {
+   "id": "2026-12-07-gartner-ai-maturity-model-and-assessment-toolkit",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Gartner AI Maturity Model and assessment toolkit",
+   "author": "Gartner (analyst firm)",
+   "summary": "Gartner's current model lists five stages of organizational AI maturity (Foundational, Emerging, Operational, Scaled and Transformational), scored across strategy, data, governance, engineering, operating model, culture and value. It measures a whole organization rather than individual skill, and the skills research Page rated it low for a 34-person company.",
+   "url": "https://www.gartner.com/en/chief-information-officer/research/ai-maturity-model-toolkit",
+   "also_fits": [],
+   "seq": 456
+  },
+  {
+   "id": "2026-12-07-mit-cisr-enterprise-ai-maturity-model",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "MIT CISR Enterprise AI Maturity Model",
+   "author": "MIT Sloan Ideas Made to Matter, on MIT CISR research",
+   "summary": "MIT CISR's model has four stages (experiment and prepare, build pilots and capabilities, industrialize AI throughout the enterprise, and become AI future-ready), and MIT CISR found firms in the first two stages had below-industry financial performance. It is a company-level maturity scale that could frame where a company as a whole is, separate from individual skill levels.",
+   "url": "https://mitsloan.mit.edu/ideas-made-to-matter/whats-your-companys-ai-maturity-level",
+   "also_fits": [],
+   "seq": 457
+  },
+  {
+   "id": "2026-12-07-microsoft-agentic-ai-adoption-maturity-model",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Microsoft agentic AI adoption maturity model",
+   "author": "Microsoft Learn (vendor material)",
+   "summary": "Microsoft's model rates agent adoption from Level 100 (Initial) to Level 500 (Efficient) across five pillars: AI strategy and experience, business strategy, governance and security, technology and data, and organization and culture. Its organization and culture pillar gives a way to check the maturity of the enablement program itself.",
+   "url": "https://learn.microsoft.com/en-us/agents/adoption-maturity-model/",
+   "also_fits": [],
+   "seq": 458
+  },
+  {
+   "id": "2026-12-07-bcg-ai-at-work-2025-training-hours-and-regular-ai-use",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "BCG AI at Work 2025: training hours and regular AI use",
+   "author": "Boston Consulting Group",
+   "summary": "BCG's 2025 employee survey across 11 markets found regular AI use was 18% among employees with no training, 63% with one to five hours and 82% with five to ten hours, and that in-person training and coaching raised use further. The training-hours finding helps size how much training time the AI Fluency program should give each person.",
+   "url": "https://www.bcg.com/publications/2025/ai-at-work-momentum-builds-but-gaps-remain",
+   "also_fits": [],
+   "seq": 459
+  },
+  {
+   "id": "2026-12-07-the-cybernetic-teammate-procter-gamble-field-experiment-on-a",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "The Cybernetic Teammate: Procter & Gamble field experiment on AI and teamwork",
+   "author": "Dell'Acqua, Ayoubi, Lifshitz, Sadun, Mollick and others (NBER working paper w33641)",
+   "summary": "In a field experiment at Procter & Gamble, individuals working with AI matched the quality of two-person teams without AI, and the paper reports AI cut time by about 16% for individuals and 13% for teams. It suggests training should cover how people work together with AI, not only individual use.",
+   "url": "https://www.nber.org/papers/w33641",
+   "also_fits": [],
+   "seq": 460
+  },
+  {
+   "id": "2026-12-07-microsoft-research-on-generative-ai-and-critical-thinking-am",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Microsoft Research on generative AI and critical thinking among knowledge workers",
+   "author": "Hao-Ping Lee, Advait Sarkar and others, Microsoft Research and Carnegie Mellon (CHI 2025)",
+   "summary": "A survey of knowledge workers found that with generative AI, critical thinking shifts from gathering information to verifying it, and that higher confidence in AI was linked to less critical thinking. It is evidence for making review and verification a scored skill in the program.",
+   "url": "https://www.microsoft.com/en-us/research/publication/the-impact-of-generative-ai-on-critical-thinking-self-reported-reductions-in-cognitive-effort-and-confidence-effects-from-a-survey-of-knowledge-workers/",
+   "also_fits": [],
+   "seq": 461
+  },
+  {
+   "id": "2026-12-07-generative-ai-at-work-customer-support-agents-using-an-ai-as",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Generative AI at Work: customer support agents using an AI assistant",
+   "author": "Erik Brynjolfsson, Danielle Li and Lindsey Raymond (NBER working paper w31161)",
+   "summary": "A study of a generative AI assistant for customer support agents found productivity rose about 14% on average and about 34% for the least experienced agents, with little gain for the most skilled. It suggests AI training can help newer staff most by spreading the habits of top performers.",
+   "url": "https://www.nber.org/papers/w31161",
+   "also_fits": [],
+   "seq": 462
+  },
+  {
+   "id": "2026-12-07-anthropic-economic-index-january-2026-automation-and-augment",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Anthropic Economic Index, January 2026: automation and augmentation patterns",
+   "author": "Anthropic (vendor research)",
+   "summary": "The January 2026 Economic Index groups how people work with Claude into automation patterns (Directive, Feedback Loop) and augmentation patterns (Task Iteration, Learning, Validation), and reports augmentation at 52% against automation at 45% on Claude.ai in November 2025. Its categories could be used to tag how people use Grok Bot if usage data allows.",
+   "url": "https://www.anthropic.com/research/anthropic-economic-index-january-2026-report",
+   "also_fits": [],
+   "seq": 463
+  },
+  {
+   "id": "2026-12-07-anthropic-on-effective-context-engineering-for-ai-agents",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Anthropic on effective context engineering for AI agents",
+   "author": "Anthropic Applied AI team (vendor material)",
+   "summary": "Anthropic's engineering post covers choosing system prompts at the right level of detail, keeping tools minimal and well scoped, just-in-time retrieval, compaction, structured notes and sub-agents. The hands-on skills Page cites it for the context engineering skill, at the Directing level.",
+   "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 464
+  },
+  {
+   "id": "2026-12-07-snail-a-scale-for-measuring-non-experts-ai-literacy",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "SNAIL: a scale for measuring non-experts' AI literacy",
+   "author": "Matthias Laupichler and colleagues, University of Bonn",
+   "summary": "SNAIL is a 31-item self-report questionnaire with three factors: Technical Understanding (14 items), Critical Appraisal (10) and Practical Application (7). The skills research Page rated it medium as a before-and-after baseline for the survey, not as a way to place people on levels.",
+   "url": "https://doi.org/10.1016/j.chbr.2023.100338",
+   "also_fits": [],
+   "seq": 465
+  },
+  {
+   "id": "2026-12-07-mails-meta-ai-literacy-scale",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "MAILS: Meta AI Literacy Scale",
+   "author": "Astrid Carolus, Martin Koch and colleagues, University of Würzburg",
+   "summary": "MAILS measures AI literacy across use, understanding, detecting AI, ethics and creating AI, and adds self-efficacy measures such as confidence in solving problems with AI. Its self-efficacy items fit the readiness half of the diagnostic, which Grok University's model separates from skill.",
+   "url": "https://doi.org/10.1016/j.chbah.2023.100014",
+   "also_fits": [],
+   "seq": 466
+  },
+  {
+   "id": "2026-12-07-ails-ai-literacy-scale",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "AILS: AI Literacy Scale",
+   "author": "Bingcheng Wang, Pei-Luen Patrick Rau and Tianyi Yuan",
+   "summary": "AILS is a 12-item self-report scale covering awareness, usage, evaluation and ethics of AI. The skills research Page listed it as a possible five-minute baseline.",
+   "url": "https://aicc.edc.org/assessment/ai-literacy-scale-ails/",
+   "also_fits": [],
+   "seq": 467
+  },
+  {
+   "id": "2026-12-07-ai-literacy-test-for-university-students",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "AI literacy test for university students",
+   "author": "Marie Hornberger, Arne Bewersdorff and Claudia Nerdel, TU Munich",
+   "summary": "This 2023 paper builds an objective multiple-choice AI literacy test based on Long and Magerko's competencies and reports reliability of about 0.85. Unlike the self-report scales, it tests knowledge, which is closer to a mastery check.",
+   "url": "https://doi.org/10.1016/j.caeai.2023.100165",
+   "also_fits": [],
+   "seq": 468
+  },
+  {
+   "id": "2026-12-07-glat-generative-ai-literacy-assessment-test",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "GLAT: Generative AI Literacy Assessment Test",
+   "author": "Yueqiao Jin and colleagues, Monash University",
+   "summary": "GLAT is a test of generative AI literacy with items across knowing and understanding, using and applying, and evaluating and creating, with a reported Cronbach's alpha of 0.80. The skills research Page rated it medium as a knowledge check inside Level 1 or 2.",
+   "url": "https://doi.org/10.1016/j.caeai.2025.100436",
+   "also_fits": [],
+   "seq": 469
+  },
+  {
+   "id": "2026-12-07-competency-based-education-network-c-ben",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Competency-Based Education Network (C-BEN)",
+   "author": "Competency-Based Education Network",
+   "summary": "C-BEN promotes programs where learners move forward by demonstrating competencies rather than by time spent, and credentials show demonstrated skill. It is the assessment approach behind mastery-based training in the AI Fluency program.",
+   "url": "https://www.c-ben.org/",
+   "also_fits": [],
+   "seq": 470
+  },
+  {
+   "id": "2026-12-07-dreyfus-model-of-skill-acquisition-1980-report",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Dreyfus model of skill acquisition, 1980 report",
+   "author": "Stuart and Hubert Dreyfus",
+   "summary": "The 1980 Dreyfus report describes five stages of skill (Novice, Competence, Proficiency, Expertise and Mastery); the better-known 1986 book version uses Novice, Advanced beginner, Competent, Proficient and Expert. It is a classic model of how people move from rules to judgment, useful for writing how teaching changes at each level.",
+   "url": "https://public.websites.umich.edu/jmondisa/TK/KATA_Files/1980_Dreyfus_Report.pdf",
+   "also_fits": [],
+   "seq": 471
+  },
+  {
+   "id": "2026-12-07-sfia-9-levels-of-responsibility",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "SFIA 9 levels of responsibility",
+   "author": "SFIA Foundation",
+   "summary": "SFIA 9, from 2024, defines seven levels of responsibility from 1 (Follow) to 7 (Set strategy, inspire, mobilise), and adds a new skill, AI and data ethics, defined at levels 3 to 6. Its responsibility axis, from self to team to organization, is a way to separate individual skill from influence on others.",
+   "url": "https://sfia-online.org/en/sfia-9/responsibilities",
+   "also_fits": [],
+   "seq": 472
+  },
+  {
+   "id": "2026-12-07-open-badges-3-0-standard",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Open Badges 3.0 standard",
+   "author": "1EdTech",
+   "summary": "Open Badges 3.0 is a standard for digital badges that carry an issuer, achievement criteria and optional evidence, issued as W3C Verifiable Credentials. It is a light way to show progress on a skill tree, and the skills research Page notes Grok University already issues course badges after a quiz.",
+   "url": "https://www.1edtech.org/standards/open-badges",
+   "also_fits": [],
+   "seq": 473
+  },
+  {
+   "id": "2026-12-07-jpmorgan-chase-s-ai-training-strategy",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "JPMorgan Chase's AI training strategy",
+   "author": "CIO Dive",
+   "summary": "CIO Dive reports that JPMorgan Chase raised its required training hours about 500% from 2019 to 2023 and trained staff on prompt engineering as part of its AI push. It is a large bank's example of putting required training time behind AI adoption.",
+   "url": "https://www.ciodive.com/news/jpmorgan-chase-ai-training-strategy-prompt-engineering-/717273/",
+   "also_fits": [],
+   "seq": 474
+  },
+  {
+   "id": "2026-12-07-morgan-stanley-s-ai-assistant-for-wealth-advisors-and-the-ev",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Morgan Stanley's AI assistant for wealth advisors and the evals behind it",
+   "author": "OpenAI (vendor-produced customer story)",
+   "summary": "OpenAI's story on Morgan Stanley says every use case for its AI @ Morgan Stanley Assistant went through evaluations (retrieval, summarization and expert-graded accuracy) before advisors saw it, with daily regression tests, and that more than 98% of advisor teams adopted it. It is a wealth-management firm's case for running evals before launch to earn trust and adoption.",
+   "url": "https://openai.com/index/morgan-stanley/",
+   "also_fits": [],
+   "seq": 475
+  },
+  {
+   "id": "2026-12-07-citi-requires-an-adaptive-ai-prompt-training-module-for-staf",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Citi requires an adaptive AI prompt-training module for staff with AI tools",
+   "author": "Fortune",
+   "summary": "Fortune reports that Citi made an adaptive prompt-training module mandatory for staff with AI tools, alongside a volunteer AI Champions and Accelerators network, and that the module took under 10 minutes for experienced users and about 30 for beginners. Letting experienced users test out keeps mandatory training short, which is useful when deciding how to place people into levels.",
+   "url": "https://fortune.com/2025/10/01/citi-ai-prompt-training-mandate-employees-reskilling-workforce-business/",
+   "also_fits": [],
+   "seq": 476
+  },
+  {
+   "id": "2026-12-07-bank-of-america-more-than-90-of-employees-use-erica-for-empl",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Bank of America: more than 90% of employees use Erica for Employees",
+   "author": "Bank of America newsroom",
+   "summary": "Bank of America says more than 90% of employees use its internal assistant Erica for Employees, IT service-desk calls fell by more than 50%, and staff ran over 1 million AI client-interaction simulations in its training academy in 2024. It shows AI simulations used as a training format inside a bank.",
+   "url": "https://newsroom.bankofamerica.com/content/newsroom/press-releases/2025/04/ai-adoption-by-bofa-s-global-workforce-improves-productivity--cl.html",
+   "also_fits": [],
+   "seq": 477
+  },
+  {
+   "id": "2026-12-07-bbva-expands-its-chatgpt-enterprise-licences-to-11-000-emplo",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "BBVA expands its ChatGPT Enterprise licences to 11,000 employees",
+   "author": "BBVA",
+   "summary": "BBVA says it gave ChatGPT Enterprise to 3,000 staff who built nearly 2,900 custom GPTs in about five months, with 80% reporting they saved at least two hours a week, and then expanded to 11,000 licences. A bank that started with a limited cohort and a clear measure before expanding.",
+   "url": "https://www.bbva.com/en/innovation/bbva-expands-its-agreement-with-openai-to-11000-chatgpt-licences-for-the-banks-employees/",
+   "also_fits": [],
+   "seq": 478
+  },
+  {
+   "id": "2026-12-07-commonwealth-bank-of-australia-reverses-ai-job-cuts-after-ca",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Commonwealth Bank of Australia reverses AI job cuts after call volumes rose",
+   "author": "ABC News (Australia)",
+   "summary": "ABC reports that Commonwealth Bank of Australia replaced 45 customer-service roles with an AI voice bot, then reversed the cuts and called its assessment an error after call volumes rose. A cautionary case for measuring a workflow end to end before acting on expected AI savings.",
+   "url": "https://www.abc.net.au/news/2025-08-21/cba-backtracks-on-ai-job-cuts-as-chatbot-lifts-call-volumes/105679492",
+   "also_fits": [],
+   "seq": 479
+  },
+  {
+   "id": "2026-12-07-klarna-says-87-of-staff-use-generative-ai-daily",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Klarna says 87% of staff use generative AI daily",
+   "author": "Klarna press release",
+   "summary": "Klarna said in 2024 that 87% of staff used generative AI daily and 85% used its internal assistant Kiki; in 2025 it began hiring humans back into customer service, with its CEO saying a cost focus had led to lower quality. High usage numbers did not prevent a public reversal on service quality, a reminder to measure quality as well as use.",
+   "url": "https://www.klarna.com/international/press/90-of-klarna-staff-are-using-ai-daily-game-changer-for-productivity/",
+   "also_fits": [],
+   "seq": 480
+  },
+  {
+   "id": "2026-12-07-first-round-review-on-how-shopify-rolled-out-ai",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "First Round Review on how Shopify rolled out AI",
+   "author": "First Round Review, interview with Shopify's Farhan Thawar",
+   "summary": "First Round interviews Shopify about its AI rollout after CEO Tobi Lütke's memo; Farhan Thawar says Copilot reached 80% of engineers early and Shopify ordered 1,500 Cursor licences and then 1,500 more, with support and revenue the fastest-growing user groups. It describes how a company backed a CEO mandate with tool access and tracked which teams adopted.",
+   "url": "https://review.firstround.com/shopify-ai/",
+   "also_fits": [],
+   "seq": 481
+  },
+  {
+   "id": "2026-12-07-intercom-on-doubling-r-d-throughput-with-ai-in-nine-months",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Intercom on doubling R&D throughput with AI in nine months",
+   "author": "Fin (Intercom), Darragh Curran",
+   "summary": "Intercom's Darragh Curran says the company reached its goal of doubling R&D throughput, measured as merged pull requests per R&D employee, in nine months through a dedicated team, shared Claude Code plugins and skills, hackathons and AI immersion days, and cut a core defect backlog by 54%. Curran advises accepting an imperfect measure rather than waiting for a perfect one, which applies to choosing adoption metrics.",
+   "url": "https://ideas.fin.ai/p/2x-nine-months-later",
+   "also_fits": [],
+   "seq": 482
+  },
+  {
+   "id": "2026-12-07-microsoft-on-running-its-copilot-champs-community",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Microsoft on running its Copilot Champs community",
+   "author": "Microsoft Inside Track (company material)",
+   "summary": "Microsoft IT describes a hub-and-spoke Copilot Champs Community where a central team supplies material and local champions run demos and peer coaching and pass back feedback. It is Microsoft's own model for a champions network, with tips on finding engaged people and tracking time saved.",
+   "url": "https://www.microsoft.com/insidetrack/blog/driving-copilot-for-microsoft-365-adoption-with-our-copilot-champs-community/",
+   "also_fits": [],
+   "seq": 483
+  },
+  {
+   "id": "2026-12-07-moderna-on-using-a-prompt-contest-to-find-its-ai-champions",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Moderna on using a prompt contest to find its AI champions",
+   "author": "OpenAI (vendor-produced customer story)",
+   "summary": "OpenAI's story on Moderna describes an internal assistant, mChat, a prompt contest, and making the top 100 power users Generative AI Champions; OpenAI says Moderna saw 80%+ adoption of mChat and 750+ GPTs built in two months. A contest is a cheap way to find champions for an enablement program.",
+   "url": "https://openai.com/index/moderna/",
+   "also_fits": [],
+   "seq": 484
+  },
+  {
+   "id": "2026-12-07-duolingo-ceo-says-its-ai-first-memo-did-not-give-enough-cont",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Duolingo CEO says its AI-first memo did not give enough context",
+   "author": "Fortune",
+   "summary": "Fortune reports that after backlash to Duolingo's April 2025 'AI-first' memo, which put AI use into hiring and performance reviews, CEO Luis von Ahn said the memo did not give enough context, and the company later stopped judging staff on AI use in favor of outcomes. It is a case where grading people on AI use itself backfired, relevant to how fluency levels should be assessed.",
+   "url": "https://fortune.com/2025/08/18/duolingo-ceo-admits-controversial-ai-memo-did-not-give-enough-context-insists-company-never-laid-off-full-time-employees/",
+   "also_fits": [],
+   "seq": 485
+  },
+  {
+   "id": "2026-12-07-anthropic-on-how-ai-is-transforming-work-inside-anthropic",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Anthropic on how AI is transforming work inside Anthropic",
+   "author": "Anthropic (vendor research)",
+   "summary": "Anthropic surveyed its own engineers and researchers and reports staff said Claude covered 59% of their work with a 50% productivity gain, up from 28% and 20% a year earlier. The gains are self-reported and grew over a year of practice, which supports tracking change over time rather than one snapshot.",
+   "url": "https://www.anthropic.com/research/how-ai-is-transforming-work-at-anthropic",
+   "also_fits": [],
+   "seq": 486
+  },
+  {
+   "id": "2026-12-07-how-benchling-used-an-ai-week-to-build-company-wide-ai-fluen",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "How Benchling used an AI Week to build company-wide AI fluency",
+   "author": "Built In",
+   "summary": "Built In reports that Benchling ran a company-wide AI Week with project teams and Slack channels, and that 85% adopted Claude Enterprise, with 148 project ideas from 72 teams. One focused week got most of a mid-size company onto the tool, a format a 34-person company could copy.",
+   "url": "https://builtin.com/articles/how-benchling-used-ai-week-build-companywide-ai-fluency",
+   "also_fits": [],
+   "seq": 487
+  },
+  {
+   "id": "2026-12-07-lattice-pilot-of-live-ai-courses-on-maven",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Lattice pilot of live AI courses on Maven",
+   "author": "Maven (vendor-produced case study)",
+   "summary": "Maven describes a three-month pilot in which 47 Lattice employees chose from 28 live AI courses, and says 87% came away more confident using AI at work. Maven notes people in the same function needed different courses, which supports offering levels or tracks.",
+   "url": "https://maven.com/for-business/case-studies/lattice",
+   "also_fits": [],
+   "seq": 488
+  },
+  {
+   "id": "2026-12-07-every-s-head-of-ai-operations-role-described-by-dan-shipper",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Every's Head of AI Operations role, described by Dan Shipper",
+   "author": "Lenny's Newsletter, interview with Dan Shipper",
+   "summary": "In a Lenny's Newsletter interview, Every CEO Dan Shipper describes a dedicated Head of AI Operations who meets him weekly, collects repetitive tasks and builds prompts and workflows for the team. It is a small company's example of assigning one person to own AI operations, close to Zakk's own role.",
+   "url": "https://www.lennysnewsletter.com/p/inside-every-dan-shipper",
+   "also_fits": [],
+   "seq": 489
+  },
+  {
+   "id": "2026-12-07-pwc-us-on-its-my-ai-upskilling-program",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "PwC US on its My AI upskilling program",
+   "author": "PwC (company material)",
+   "summary": "PwC says 95% of its US staff took part in its My AI upskilling program, which covered responsible AI, prompting and leadership through online and in-person sessions, hackathons, game-show competitions and staff-run prompting parties, voluntarily logging more than 360,000 hours. Social formats such as competitions drove voluntary training hours at a large professional-services firm.",
+   "url": "https://www.pwc.com/us/en/tech-effect/ai-analytics/generative-ai-impact-on-business.html",
+   "also_fits": [],
+   "seq": 490
+  },
+  {
+   "id": "2026-12-07-mckinsey-on-rolling-out-its-internal-ai-tool-lilli",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "McKinsey on rolling out its internal AI tool Lilli",
+   "author": "McKinsey",
+   "summary": "McKinsey describes launching Lilli to about 2,500 colleagues and adding waves, with leaders opening meetings by asking 'Have you asked Lilli?', training in onboarding and Lilli user groups in 10 offices; it says 72% of the firm is active. Starting small, turning early users into advocates and expanding in waves is a rollout pattern for a small company too.",
+   "url": "https://www.mckinsey.com/capabilities/tech-and-ai/how-we-help-clients/rewiring-the-way-mckinsey-works-with-lilli",
+   "also_fits": [],
+   "seq": 491
+  },
+  {
+   "id": "2026-12-07-uk-cross-government-microsoft-365-copilot-experiment-finding",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "UK cross-government Microsoft 365 Copilot experiment findings",
+   "author": "UK Government (GOV.UK)",
+   "summary": "The UK government's three-month Copilot trial across departments found users self-reported saving 26 minutes a day on average, and 82% did not want to go back. Its self-reported savings look large next to the controlled DBT evaluation, a useful pair for deciding how to measure time saved.",
+   "url": "https://www.gov.uk/government/publications/microsoft-365-copilot-experiment-cross-government-findings-report/microsoft-365-copilot-experiment-cross-government-findings-report-html",
+   "also_fits": [],
+   "seq": 492
+  },
+  {
+   "id": "2026-12-07-australian-government-microsoft-365-copilot-trial-employee-o",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Australian government Microsoft 365 Copilot trial: employee outcomes",
+   "author": "Australian Government Digital Transformation Agency",
+   "summary": "The Digital Transformation Agency's whole-of-government Copilot trial found 75% of staff who received three or more forms of training felt confident, against 38% with one form, and that vendor training was often too focused on features. Several kinds of training, tied to real work, beat one generic session.",
+   "url": "https://www.digital.gov.au/initiatives/copilot-trial/microsoft-365-copilot-evaluation-report-full/employee-related-outcomes",
+   "also_fits": [],
+   "seq": 493
+  },
+  {
+   "id": "2026-12-07-pennsylvania-state-government-chatgpt-enterprise-pilot-repor",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Pennsylvania state government ChatGPT Enterprise pilot report",
+   "author": "Commonwealth of Pennsylvania",
+   "summary": "Pennsylvania's year-long ChatGPT Enterprise pilot across 14 agencies found participants self-reported saving 95 minutes a day, and the report stresses human review of all output. Another government pilot with large self-reported savings, paired with an emphasis on checking output.",
+   "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/oa/documents/programs/information-technology/documents/openai-pilot-report-2025.pdf",
+   "also_fits": [],
+   "seq": 494
+  },
+  {
+   "id": "2026-12-07-singapore-public-service-on-adopting-ai-tools-and-a-mandator",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Singapore public service on adopting AI tools and a mandatory AI literacy course",
+   "author": "Singapore Ministry of Digital Development and Information",
+   "summary": "Singapore's MDDI says about 80% of public officers had used its GovTech Pair Chat tool and more than 20,000 custom AIBots had been created by November 2025, and a mandatory AI literacy course started in October 2025. It added a mandatory baseline course after broad access rather than before.",
+   "url": "https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-progress-of-adopting-ai-tools-within-public-service/",
+   "also_fits": [],
+   "seq": 495
+  },
+  {
+   "id": "2026-12-07-anthropic-ai-fluency-framework-and-foundations-course-on-cla",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Anthropic AI Fluency: Framework and Foundations course on Claude Academy",
+   "author": "Anthropic (vendor material), course by Rick Dakan and Joseph Feller",
+   "summary": "Anthropic's free Claude Academy course teaches the 4D framework (Delegation, Description, Discernment and Diligence) in 14 lessons with a quiz. It is a ready-made course on a tool-independent skill model, though the enablement research Page found no outcome data.",
+   "url": "https://academy.claude.com/courses/ai-fluency-framework-foundations",
+   "also_fits": [],
+   "seq": 496
+  },
+  {
+   "id": "2026-12-07-openai-guide-for-leaders-on-ai-adoption-align-activate-ampli",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "OpenAI guide for leaders on AI adoption: align, activate, amplify, accelerate, govern",
+   "author": "OpenAI (vendor material)",
+   "summary": "OpenAI's guide sets out five principles for leaders adopting AI: Align, Activate (role training and champions), Amplify (share wins), Accelerate (fast access) and Govern (simple rules). It is a checklist for the program around the training, such as champions and sharing wins.",
+   "url": "https://openai.com/business/guides-and-resources/staying-ahead-in-the-age-of-ai/",
+   "also_fits": [],
+   "seq": 497
+  },
+  {
+   "id": "2026-12-07-microsoft-work-trend-index-2026-on-agents-human-agency-and-o",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Microsoft Work Trend Index 2026 on agents, human agency and organizational factors",
+   "author": "Microsoft WorkLab (vendor material)",
+   "summary": "Microsoft's 2026 Work Trend Index says only 19% of organizations are 'Frontier' firms, and that culture, manager support and talent practices explain 67% of AI impact against 32% for individual behavior. It suggests the conditions around training, such as manager support, matter as much as individual skill.",
+   "url": "https://www.microsoft.com/en-us/worklab/work-trend-index/agents-human-agency-and-the-opportunity-for-every-organization",
+   "also_fits": [],
+   "seq": 498
+  },
+  {
+   "id": "2026-12-07-microsoft-ai-data-drop-the-11-by-11-tipping-point-for-copilo",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Microsoft AI Data Drop: the 11 by 11 tipping point for Copilot habits",
+   "author": "Microsoft WorkLab (vendor material)",
+   "summary": "Microsoft says that when Copilot users save 11 minutes a day over about 11 weeks, they report the habit sticks. It suggests planning for roughly a quarter of practice before judging adoption.",
+   "url": "https://www.microsoft.com/en-us/worklab/ai-data-drop-the-11-by-11-tipping-point",
+   "also_fits": [],
+   "seq": 499
+  },
+  {
+   "id": "2026-12-07-mckinsey-superagency-in-the-workplace-report",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "McKinsey Superagency in the workplace report",
+   "author": "McKinsey",
+   "summary": "McKinsey's 2025 survey found C-suite leaders estimated 4% of employees use generative AI for 30% or more of their daily work, while employees reported three times that (13%), and 48% named formal training as what would most increase daily use. Employees say they want formal training and are further ahead than leaders think.",
+   "url": "https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/superagency-in-the-workplace-empowering-people-to-unlock-ais-full-potential-at-work",
+   "also_fits": [],
+   "seq": 500
+  },
+  {
+   "id": "2026-12-07-gallup-manager-support-drives-employee-ai-adoption",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Gallup: manager support drives employee AI adoption",
+   "author": "Gallup",
+   "summary": "Gallup found employees who strongly agree their manager supports AI use are 2.1 times as likely to use it a few times a week or more. It supports bringing managers into the AI Fluency program.",
+   "url": "https://www.gallup.com/workplace/694682/manager-support-drives-employee-adoption.aspx",
+   "also_fits": [],
+   "seq": 501
+  },
+  {
+   "id": "2026-12-07-kpmg-and-university-of-melbourne-study-on-trust-in-ai",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "KPMG and University of Melbourne study on trust in AI",
+   "author": "KPMG and University of Melbourne",
+   "summary": "The 2025 global study found 47% of employees report receiving AI training, while 66% say they rely on AI output without evaluating it and 56% say AI caused mistakes in their work. It argues that training has to cover checking output, not only producing it.",
+   "url": "https://kpmg.com/xx/en/media/press-releases/2025/04/trust-of-ai-remains-a-critical-challenge.html",
+   "also_fits": [],
+   "seq": 502
+  },
+  {
+   "id": "2026-12-07-wharton-and-gbk-2025-ai-adoption-report",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Wharton and GBK 2025 AI adoption report",
+   "author": "Wharton Human-AI Research and GBK Collective",
+   "summary": "The 2025 Wharton and GBK enterprise AI adoption report found investment in generative AI training fell 8 points from 2024, and confidence in training as the main path to fluency fell 14 points. It shows firms pulling back on training budgets, a counterpoint to surveys that say employees want training.",
+   "url": "https://ai.wharton.upenn.edu/wp-content/uploads/2025/10/2025-Wharton-GBK-AI-Adoption-Report_Executive-Summary.pdf",
+   "also_fits": [],
+   "seq": 503
+  },
+  {
+   "id": "2026-12-07-fortune-on-the-mit-nanda-report-that-95-of-generative-ai-pil",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Fortune on the MIT NANDA report that 95% of generative AI pilots show no return",
+   "author": "Fortune, on the MIT NANDA 'GenAI Divide' report",
+   "summary": "Fortune reports on MIT NANDA's finding that 95% of organizations get zero return from generative AI and that workers at more than 90% of companies use personal AI tools; the enablement research Page notes critics say the 95% mixes units and uses a six-month window. The shadow-AI finding is the sturdier one, and a reason to give people approved tools and training.",
+   "url": "https://fortune.com/2025/08/18/mit-report-95-percent-generative-ai-pilots-at-companies-failing-cfo/",
+   "also_fits": [],
+   "seq": 504
+  },
+  {
+   "id": "2026-12-07-upwork-research-institute-on-ai-and-employee-workload",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Upwork Research Institute on AI and employee workload",
+   "author": "Upwork Research Institute (vendor material)",
+   "summary": "Upwork's 2024 survey found 96% of C-suite leaders expected productivity gains from AI, while 77% of employees using AI said it had added to their workload in at least one way. Reviewing output and learning tools take time, which the program should budget for.",
+   "url": "https://www.upwork.com/research/ai-enhanced-work-models",
+   "also_fits": [],
+   "seq": 505
+  },
+  {
+   "id": "2026-12-07-section-blog-only-10-of-knowledge-workers-are-ai-proficient",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Section blog: only 10% of knowledge workers are AI-proficient",
+   "author": "Section (vendor material)",
+   "summary": "Section's 2025 blog post on its proficiency assessment says only 10% of knowledge workers are AI-proficient. It is an earlier edition of Section's proficiency report, and it separates use from proficiency.",
+   "url": "https://www.sectionai.com/blog/new-data-on-ai-proficiency",
+   "also_fits": [],
+   "seq": 506
+  },
+  {
+   "id": "2026-12-07-atlassian-ai-collaboration-report",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Atlassian AI Collaboration Report",
+   "author": "Atlassian (vendor material)",
+   "summary": "Atlassian's 2025 report says the most strategic AI collaborators save 105 minutes a day. It suggests how people work with AI matters more than whether they use it.",
+   "url": "https://www.atlassian.com/blog/ai-at-work/ai-collaboration-report",
+   "also_fits": [],
+   "seq": 507
+  },
+  {
+   "id": "2026-12-07-humlum-and-vestergaard-large-language-models-small-labor-mar",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Humlum and Vestergaard: large language models, small labor market effects in Denmark",
+   "author": "Anders Humlum and Emilie Vestergaard (Becker Friedman Institute, University of Chicago)",
+   "summary": "A Danish survey linked to administrative data found employer encouragement raised chatbot adoption from 47% to 83% and employer training raised adoption, while average time saved was 2.8% of work hours. Employer encouragement and training change who adopts, but measured savings were modest.",
+   "url": "https://bfi.uchicago.edu/working-papers/large-language-models-small-labor-market-effects/",
+   "also_fits": [],
+   "seq": 508
+  },
+  {
+   "id": "2026-12-07-shifting-work-patterns-with-generative-ai-six-month-randomiz",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Shifting Work Patterns with Generative AI: six-month randomized Copilot experiment",
+   "author": "Dillon, Jaffe, Peng and Cambon (Microsoft Research), arXiv",
+   "summary": "A six-month randomized experiment with Microsoft 365 Copilot found users spent two fewer hours a week on email, but the authors detected no change in the quantity or mix of tasks from giving individuals access. Handing out individual licences did not change how work was organized, which argues for redesigning workflows as part of enablement.",
+   "url": "https://arxiv.org/abs/2504.11436",
+   "also_fits": [],
+   "seq": 509
+  },
+  {
+   "id": "2026-12-07-grok-bot-best-practices-article-on-grok-university",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Grok Bot Best Practices article on Grok University",
+   "author": "Grok University (vendor material)",
+   "summary": "The Grok Bot Best Practices article covers practical habits for working with Bots, such as writing clear asks, giving context, checking output, managing memory and handling approvals. It is the hands-on skills Page's most-cited source, linked to 14 of its 38 skills.",
+   "url": "https://learn.grok.com/learn/article/grok-bot-best-practices",
+   "also_fits": [
+    "grok-bot"
+   ],
+   "seq": 510
+  },
+  {
+   "id": "2026-12-07-grok-bot-docs-skills-routines-and-automations",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Grok Bot docs: skills, routines and automations",
+   "author": "Grok Bot documentation (vendor material)",
+   "summary": "Grok Bot's documentation covers writing reusable skills, scheduling routines and handling failures in automated runs. The hands-on skills Page cites it for ten skills, including writing and testing skills, scheduling routines, failure handling and maintaining Bots over time.",
+   "url": "https://docs.grok.com/grok-bot/skills-routines-and-automations",
+   "also_fits": [
+    "agents",
+    "grok-bot"
+   ],
+   "seq": 511
+  },
+  {
+   "id": "2026-12-07-grok-bot-docs-how-grok-bot-works",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Grok Bot docs: how Grok Bot works",
+   "author": "Grok Bot documentation (vendor material)",
+   "summary": "Grok Bot's documentation explains how Bots work, including their computer, connected apps, permissions and background work. The hands-on skills Page cites it for five skills, from picking the right tool to designing a Bot roster and background agents.",
+   "url": "https://docs.grok.com/grok-bot/how-grok-bot-works",
+   "also_fits": [
+    "agents",
+    "grok-bot"
+   ],
+   "seq": 512
+  },
+  {
+   "id": "2026-12-07-grok-university-course-ai-foundations",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Grok University course: AI Foundations",
+   "author": "Grok University (vendor material)",
+   "summary": "Grok University's AI Foundations course covers how a response is produced, picking a model, hallucinations, tokens, context and agents, according to the hands-on skills Page. It is official entry-level training that could serve as Level 1 material in the AI Fluency program.",
+   "url": "https://learn.grok.com/courses/ai-foundations",
+   "also_fits": [
+    "grok-bot"
+   ],
+   "seq": 513
+  },
+  {
+   "id": "2026-12-07-simon-willison-the-lethal-trifecta-for-ai-agents",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Simon Willison: the lethal trifecta for AI agents",
+   "author": "Simon Willison",
+   "summary": "Willison describes the lethal trifecta: an agent that has access to private data, exposure to untrusted content and a way to send data out can be tricked into leaking data. The hands-on skills Page cites it for data, secrets and prompt-injection hygiene.",
+   "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+   "also_fits": [],
+   "seq": 514
+  },
+  {
+   "id": "2026-12-07-anthropic-building-effective-agents",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Anthropic: building effective agents",
+   "author": "Anthropic (vendor material)",
+   "summary": "Anthropic's post distinguishes workflows, where LLMs follow predefined code paths, from agents, where LLMs direct their own process, and describes common workflow patterns. The hands-on skills Page cites it for breaking down and scoping work to hand off and for turning repeated work into workflows.",
+   "url": "https://www.anthropic.com/research/building-effective-agents",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 515
+  },
+  {
+   "id": "2026-12-07-hamel-husain-s-evals-faq-why-error-analysis-matters-and-how",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Hamel Husain's evals FAQ: why error analysis matters and how to do it",
+   "author": "Hamel Husain",
+   "summary": "Hamel Husain's FAQ entry explains error analysis: reading and labeling individual failures in LLM output, grouping them into categories and fixing the biggest ones first. The hands-on skills Page cites it for debugging when an agent goes wrong.",
+   "url": "https://hamel.dev/blog/posts/evals-faq/why-is-error-analysis-so-important-in-llm-evals-and-how-is-it-performed.html",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 516
+  },
+  {
+   "id": "2026-12-07-agents-md-an-open-format-for-agent-instructions-in-a-reposit",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "AGENTS.md: an open format for agent instructions in a repository",
+   "author": "AGENTS.md (open format)",
+   "summary": "AGENTS.md is an open format for a Markdown file that gives coding agents project instructions, such as build steps, conventions and checks, and is read by several coding agents. The hands-on skills Page cites it for context engineering and for rules and guardrails for coding agents.",
+   "url": "https://agents.md/",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 517
+  },
+  {
+   "id": "2026-12-07-claude-code-hooks-guide",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Claude Code hooks guide",
+   "author": "Anthropic, Claude Code docs (vendor material)",
+   "summary": "Anthropic's hooks guide explains how to run commands automatically at set points in Claude Code's work, such as before or after a tool call, to enforce checks or block actions. The hands-on skills Page cites it for the skill of setting rules, hooks and guardrails for coding agents.",
+   "url": "https://code.claude.com/docs/en/hooks-guide",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 518
+  },
+  {
+   "id": "2026-12-07-openai-prompt-engineering-guide",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "OpenAI prompt engineering guide",
+   "author": "OpenAI (vendor material)",
+   "summary": "OpenAI's guide covers writing clear instructions, giving examples, breaking tasks into steps and giving the model time to think. The hands-on skills Page cites it for the entry-level skill of writing clear asks.",
+   "url": "https://developers.openai.com/api/docs/guides/prompt-engineering",
+   "also_fits": [],
+   "seq": 519
+  },
+  {
+   "id": "2026-12-07-github-docs-using-copilot-code-review",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "GitHub docs: using Copilot code review",
+   "author": "GitHub (vendor material)",
+   "summary": "GitHub's documentation explains how to ask Copilot to review a pull request and how to read and act on its comments. The hands-on skills Page cites it for the AI code review skill.",
+   "url": "https://docs.github.com/en/copilot/how-tos/use-copilot-agents/use-code-review",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 520
+  },
+  {
+   "id": "2026-12-07-grok-bot-docs-approvals-security-and-privacy",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Grok Bot docs: approvals, security and privacy",
+   "author": "Grok Bot documentation (vendor material)",
+   "summary": "Grok Bot's documentation covers how approvals work for actions a Bot wants to take, and the security and privacy settings around them. The hands-on skills Page cites it for the skill of setting approvals and safe autonomy.",
+   "url": "https://docs.grok.com/grok-bot/approvals-security-and-privacy",
+   "also_fits": [
+    "grok-bot"
+   ],
+   "seq": 521
+  },
+  {
+   "id": "2026-12-07-grok-bot-docs-creating-and-managing-bots",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Grok Bot docs: creating and managing Bots",
+   "author": "Grok Bot documentation (vendor material)",
+   "summary": "Grok Bot's documentation covers creating Bots, their settings and memory, and managing them over time. The hands-on skills Page cites it for managing memory and for catching made-up or stale information.",
+   "url": "https://docs.grok.com/grok-bot/bots",
+   "also_fits": [
+    "grok-bot"
+   ],
+   "seq": 522
+  },
+  {
+   "id": "2026-12-07-grok-bot-docs-chat-and-collaboration",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Grok Bot docs: chat and collaboration",
+   "author": "Grok Bot documentation (vendor material)",
+   "summary": "Grok Bot's documentation covers messaging Bots and working with them in group chats, including handoffs between Bots. The hands-on skills Page cites it for group chats and Bot-to-Bot handoffs, a top-level skill.",
+   "url": "https://docs.grok.com/grok-bot/chat-and-collaboration",
+   "also_fits": [
+    "agents",
+    "grok-bot"
+   ],
+   "seq": 523
+  },
+  {
+   "id": "2026-12-07-grok-bot-docs-using-the-computer-and-apps",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Grok Bot docs: using the computer and apps",
+   "author": "Grok Bot documentation (vendor material)",
+   "summary": "Grok Bot's documentation covers how a Bot uses its own computer and connected apps to do work. The hands-on skills Page cites it for connecting apps and MCP servers.",
+   "url": "https://docs.grok.com/grok-bot/computer-and-apps",
+   "also_fits": [
+    "grok-bot"
+   ],
+   "seq": 524
+  },
+  {
+   "id": "2026-12-07-grok-bot-docs-creating-and-sharing-a-team-bot",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Grok Bot docs: creating and sharing a Team Bot",
+   "author": "Grok Bot documentation (vendor material)",
+   "summary": "Grok Bot's documentation covers creating a Team Bot and sharing it with a team. The hands-on skills Page cites it for understanding access and permissions and for building Team Bots.",
+   "url": "https://docs.grok.com/grok-bot/create-a-team-bot",
+   "also_fits": [
+    "agents",
+    "grok-bot"
+   ],
+   "seq": 525
+  },
+  {
+   "id": "2026-12-07-grok-bot-docs-files-and-results",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Grok Bot docs: files and results",
+   "author": "Grok Bot documentation (vendor material)",
+   "summary": "Grok Bot's documentation covers how Bots take in files and deliver results such as documents, spreadsheets and Pages. The hands-on skills Page cites it for eight skills, including using examples and format specs, reviewing output, research, data analysis and building documents.",
+   "url": "https://docs.grok.com/grok-bot/files-and-results",
+   "also_fits": [
+    "grok-bot"
+   ],
+   "seq": 526
+  },
+  {
+   "id": "2026-12-07-grok-bot-docs-mcp-support",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Grok Bot docs: MCP support",
+   "author": "Grok Bot documentation (vendor material)",
+   "summary": "Grok Bot's documentation covers connecting MCP servers to give Bots access to tools and data. The hands-on skills Page cites it for the skill of connecting apps and MCP servers.",
+   "url": "https://docs.grok.com/grok-bot/mcp",
+   "also_fits": [
+    "agents",
+    "grok-bot"
+   ],
+   "seq": 527
+  },
+  {
+   "id": "2026-12-07-grok-bot-docs-adding-a-bot-to-meetings",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Grok Bot docs: adding a Bot to meetings",
+   "author": "Grok Bot documentation (vendor material)",
+   "summary": "Grok Bot's documentation covers adding a Bot to meetings to capture notes and follow-ups. The hands-on skills Page cites it for the meeting capture and follow-ups skill.",
+   "url": "https://docs.grok.com/grok-bot/meetings",
+   "also_fits": [
+    "grok-bot"
+   ],
+   "seq": 528
+  },
+  {
+   "id": "2026-12-07-grok-bot-docs-routine-triggers",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Grok Bot docs: routine triggers",
+   "author": "Grok Bot documentation (vendor material)",
+   "summary": "Grok Bot's documentation covers starting routines on a schedule or from events, and filtering which events trigger them. The hands-on skills Page cites it for event triggers and filters and for AI code review.",
+   "url": "https://docs.grok.com/grok-bot/routine-triggers",
+   "also_fits": [
+    "agents",
+    "grok-bot"
+   ],
+   "seq": 529
+  },
+  {
+   "id": "2026-12-07-grok-bot-docs-team-bots",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Grok Bot docs: Team Bots",
+   "author": "Grok Bot documentation (vendor material)",
+   "summary": "Grok Bot's documentation covers Team Bots that a team shares, including their memory and access. The hands-on skills Page cites it for managing memory, permissions and building Team Bots.",
+   "url": "https://docs.grok.com/grok-bot/team-bots",
+   "also_fits": [
+    "agents",
+    "grok-bot"
+   ],
+   "seq": 530
+  },
+  {
+   "id": "2026-12-07-grok-bot-docs-teams-and-enterprises",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Grok Bot docs: teams and enterprises",
+   "author": "Grok Bot documentation (vendor material)",
+   "summary": "Grok Bot's documentation covers team and enterprise features such as admin settings and sharing across a team. The hands-on skills Page cites it for building decks, documents and Pages.",
+   "url": "https://docs.grok.com/grok-bot/teams-and-enterprises",
+   "also_fits": [
+    "grok-bot"
+   ],
+   "seq": 531
+  },
+  {
+   "id": "2026-12-07-wikipedia-signs-of-ai-writing",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Wikipedia: Signs of AI writing",
+   "author": "Wikipedia editors",
+   "summary": "Wikipedia's guide lists patterns common in AI-written text, such as stock phrases, inflated significance and formulaic structure, used by editors to spot AI-generated content. The hands-on skills Page cites it for writing and editing with AI without sounding like AI.",
+   "url": "https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing",
+   "also_fits": [],
+   "seq": 532
+  },
+  {
+   "id": "2026-12-07-pstack-plugin-in-cursor-plugins",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "pstack plugin in cursor/plugins",
+   "author": "cursor/plugins repository (Lauren Tan's pstack)",
+   "summary": "pstack is a set of skills and playbooks for coding agents in the cursor/plugins repository, including eval and verification playbooks. The hands-on skills Page cites it for verification-first engineering with agents; the agentic engineering beat has covered individual pstack updates but not this source page.",
+   "url": "https://github.com/cursor/plugins/tree/main/pstack",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 533
+  },
+  {
+   "id": "2026-12-07-openai-help-data-analysis-with-chatgpt",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "OpenAI help: data analysis with ChatGPT",
+   "author": "OpenAI Help Center (vendor material)",
+   "summary": "OpenAI's help article explains uploading spreadsheets and data files to ChatGPT for analysis, charts and calculations. The hands-on skills Page cites it for analyzing data and spreadsheets.",
+   "url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt",
+   "also_fits": [],
+   "seq": 534
+  },
+  {
+   "id": "2026-12-07-grok-university-course-coding-agents",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Grok University course: Coding Agents",
+   "author": "Grok University (vendor material)",
+   "summary": "Grok University's Coding Agents course covers working with agents that write code. The hands-on skills Page cites it for the engineering skill of working with coding agents.",
+   "url": "https://learn.grok.com/courses/coding-agents",
+   "also_fits": [
+    "ai-assisted-engineering",
+    "grok-bot"
+   ],
+   "seq": 535
+  },
+  {
+   "id": "2026-12-07-grok-university-course-directing-agents",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Grok University course: Directing Agents",
+   "author": "Grok University (vendor material)",
+   "summary": "Grok University's Directing Agents course covers steering agents through a task. The hands-on skills Page cites it for background agents and parallel work; the Grok Bot beat's Dec 7 item on Grok University's launch names this course.",
+   "url": "https://learn.grok.com/courses/directing-agents",
+   "also_fits": [
+    "grok-bot"
+   ],
+   "seq": 536
+  },
+  {
+   "id": "2026-12-07-grok-university-course-getting-started-with-grok-build",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Grok University course: Getting Started With Grok Build",
+   "author": "Grok University (vendor material)",
+   "summary": "Grok University's Getting Started With Grok Build course introduces Grok Build. The hands-on skills Page cites it for working with coding agents; the Grok Bot beat's Dec 7 item on Grok University's launch names this course.",
+   "url": "https://learn.grok.com/courses/getting-started-with-grok-build",
+   "also_fits": [
+    "ai-assisted-engineering",
+    "grok-bot"
+   ],
+   "seq": 537
+  },
+  {
+   "id": "2026-12-07-grok-university-course-rules-skills-and-mcps",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Grok University course: Rules, Skills, and MCPs",
+   "author": "Grok University (vendor material)",
+   "summary": "Grok University's Rules, Skills, and MCPs course covers setting rules for agents, writing skills and connecting MCP servers. The hands-on skills Page cites it for rules, hooks and guardrails for coding agents.",
+   "url": "https://learn.grok.com/courses/rules-skills-and-mcps",
+   "also_fits": [
+    "ai-assisted-engineering",
+    "grok-bot"
+   ],
+   "seq": 538
+  },
+  {
+   "id": "2026-12-07-model-context-protocol-introduction",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Model Context Protocol introduction",
+   "author": "Model Context Protocol project",
+   "summary": "The MCP introduction explains the open protocol that connects AI applications to tools and data sources through MCP servers. The hands-on skills Page cites it for the skill of connecting apps and MCP servers.",
+   "url": "https://modelcontextprotocol.io/docs/getting-started/intro",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 539
+  },
+  {
+   "id": "2026-12-07-anthropic-skill-authoring-best-practices",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Anthropic skill authoring best practices",
+   "author": "Anthropic (vendor material)",
+   "summary": "Anthropic's guide covers how to write Agent Skills: clear descriptions of when to use a skill, concise instructions and testing. The hands-on skills Page cites it for writing skill descriptions and testing skills.",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 540
+  },
+  {
+   "id": "2026-12-07-anthropic-agent-skills-overview",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Anthropic Agent Skills overview",
+   "author": "Anthropic (vendor material)",
+   "summary": "Anthropic's overview explains Agent Skills as folders of instructions, scripts and resources that Claude loads when a task calls for them. The hands-on skills Page cites it for writing reusable skills and playbooks.",
+   "url": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 541
+  },
+  {
+   "id": "2026-12-07-anthropic-prompting-best-practices-for-claude",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Anthropic prompting best practices for Claude",
+   "author": "Anthropic (vendor material)",
+   "summary": "Anthropic's prompting guide covers being clear and direct, using examples, specifying output format and giving context. The hands-on skills Page cites it for writing clear asks and for using examples and format specs.",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+   "also_fits": [],
+   "seq": 542
+  },
+  {
+   "id": "2026-12-07-simon-willison-ai-assisted-search-based-research-actually-wo",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Simon Willison: AI-assisted search-based research actually works now",
+   "author": "Simon Willison",
+   "summary": "Willison writes that AI tools that search the web and summarize sources have become reliable enough for research, with caveats about checking sources. The hands-on skills Page cites it for the research with AI skill.",
+   "url": "https://simonwillison.net/2025/Apr/21/ai-assisted-search/",
+   "also_fits": [],
+   "seq": 543
+  },
+  {
+   "id": "2026-12-07-simon-willison-how-i-use-llms-to-help-me-write-code",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Simon Willison: how I use LLMs to help me write code",
+   "author": "Simon Willison",
+   "summary": "Willison describes his habits for coding with LLMs, such as choosing tasks, reviewing generated code and testing it. The hands-on skills Page cites it for working with coding agents.",
+   "url": "https://simonwillison.net/2025/Mar/11/using-llms-for-code/",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 544
+  },
+  {
+   "id": "2026-12-07-simon-willison-not-all-ai-assisted-programming-is-vibe-codin",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Simon Willison: not all AI-assisted programming is vibe coding",
+   "author": "Simon Willison",
+   "summary": "Willison argues that vibe coding means building software with an LLM without reviewing the code it writes, and that careful AI-assisted programming is different. The hands-on skills Page cites it for building small tools and apps with AI.",
+   "url": "https://simonwillison.net/2025/Mar/19/vibe-coding/",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 545
+  },
+  {
+   "id": "2026-12-07-simon-willison-embracing-the-parallel-coding-agent-lifestyle",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Simon Willison: embracing the parallel coding agent lifestyle",
+   "author": "Simon Willison",
+   "summary": "Willison describes running several coding agents at the same time on separate tasks and reviewing their output. The hands-on skills Page cites it for background agents and parallel work.",
+   "url": "https://simonwillison.net/2025/Oct/5/parallel-coding-agents/",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 546
+  },
+  {
+   "id": "2026-12-07-anthropic-claude-code-best-practices-for-agentic-coding",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Anthropic: Claude Code best practices for agentic coding",
+   "author": "Anthropic (vendor material)",
+   "summary": "Anthropic's guide covers practices for Claude Code, such as giving context, planning before coding, using tests and managing permissions. The hands-on skills Page cites it for working with coding agents.",
+   "url": "https://www.anthropic.com/engineering/claude-code-best-practices",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 547
+  },
+  {
+   "id": "2026-12-07-anthropic-equipping-agents-for-the-real-world-with-agent-ski",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Anthropic: equipping agents for the real world with Agent Skills",
+   "author": "Anthropic (vendor material)",
+   "summary": "Anthropic's engineering post introduces Agent Skills, packaged instructions and resources that agents load as needed, and explains how they are structured. The hands-on skills Page cites it for writing reusable skills and playbooks.",
+   "url": "https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 548
+  },
+  {
+   "id": "2026-12-07-ethan-mollick-getting-started-with-ai-and-good-enough-prompt",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Ethan Mollick: getting started with AI and good-enough prompting",
+   "author": "Ethan Mollick, One Useful Thing",
+   "summary": "Mollick advises starting with real work tasks, treating prompting as a conversation and not worrying about perfect prompts. The hands-on skills Page cites it for the entry-level skill of writing clear asks.",
+   "url": "https://www.oneusefulthing.org/p/getting-started-with-ai-good-enough",
+   "also_fits": [],
+   "seq": 549
+  },
+  {
+   "id": "2026-12-07-andrej-karpathy-coins-vibe-coding",
+   "beat": "ai-enablement",
+   "date": "2026-12-07",
+   "title": "Andrej Karpathy coins vibe coding",
+   "author": "Andrej Karpathy (X post)",
+   "summary": "In a February 2025 post on X, Karpathy described a new way of coding he called vibe coding, where you give in to the vibes and forget the code exists. The hands-on skills Page cites it for building small tools and apps with AI.",
+   "url": "https://x.com/karpathy/status/1886192184808149383",
+   "also_fits": [],
+   "seq": 550
   },
   {
    "id": "2026-12-04-grok-bot-1-7-0-lets-routines-use-saved-logins-and-adds-user",
