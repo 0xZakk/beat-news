@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-04T09:02:36-06:00",
+ "updated": "2026-12-07T07:41:48-06:00",
  "issues": [
+  {
+   "beat": "grok-bot",
+   "date": "2026-12-07",
+   "summary": "SpaceXSI opened Grok University, a free course site for Grok Bot and Grok Build, and it is the main news this weekend. Also in this issue: Vertesia's Paper Trail v2.1 benchmark, which tested Copilot Cowork, ChatGPT and Claude.ai against the same SharePoint library; a solo builder's rule that every automated run writes a log row even when it does nothing; LobsterNest's side-by-side read of the Hermes cron docs and the Grok Bot routine docs; and Meta's Muse agent turning up in EU app stores without an announcement from Meta."
+  },
   {
    "beat": "grok-bot",
    "date": "2026-12-04",
@@ -378,6 +383,67 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-07-spacexsi-opens-grok-university-in-beta",
+   "beat": "grok-bot",
+   "date": "2026-12-07",
+   "title": "SpaceXSI opens Grok University in beta",
+   "author": "Agrim Singh, SpaceXSI",
+   "summary": "Agrim Singh of SpaceXSI announced Grok University at learn.grok.com, a free, self-paced course site with an Introduction to Grok Bot course (bots, connected apps, skills, routines, approvals, team habits), Grok Bot for Marketing, Getting Started With Grok Build, Directing Agents, a Model Selection and Token Efficiency webinar, a 5-level AI Adoption Maturity Model, and completion badges. It gives you official training material you can point Etherealize people at during Grok Bot onboarding instead of writing it all yourself, and the maturity model could serve as a shared scale for where each person is.",
+   "url": "https://x.com/agrimsingh/status/2129827127319052424",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 402
+  },
+  {
+   "id": "2026-12-07-paper-trail-v2-1-a-context-layer-moved-enterprise-assistants",
+   "beat": "grok-bot",
+   "date": "2026-12-07",
+   "title": "Paper Trail v2.1: a context layer moved enterprise assistants far more than the model did",
+   "author": "Eric Barroca, Vertesia",
+   "summary": "Vertesia ran Copilot Cowork, Copilot Chat, ChatGPT and Claude.ai against 9,832 NASA documents in SharePoint with 150 workplace questions. Barroca reports that Copilot Cowork came back with empty search results on 112 of the 150 questions and scored below zero, that every assistant gained 39 to 86 points once Vertesia's context layer sat underneath, and that swapping 17 models on that same layer only changed scores within a 15-point band. It is a vendor-run benchmark, but the dataset, code and grading are open, and it is the clearest public number yet on why a team agent's file search matters more than which model it runs, which applies to any company-brain decision you make.",
+   "url": "https://ebarroca.substack.com/p/paper-trail-v2-1-results",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 403
+  },
+  {
+   "id": "2026-12-07-yizheng-s-agentic-org-every-automated-run-writes-one-log-row",
+   "beat": "grok-bot",
+   "date": "2026-12-07",
+   "title": "Yizheng's agentic org: every automated run writes one log row, even when it does nothing",
+   "author": "Yizheng (Hubu)",
+   "summary": "Yizheng, who builds the open-source agent spend tool Hubu, described his one-person setup of researcher, PM, tech lead, release and growth agents spread across ChatGPT, Claude Duet, Codex and Claude, and the rule he adopted after three paused automations stayed off for days after Thanksgiving with nothing telling him: every run writes one record to Linear in the same format, and a run that cannot write its log counts as failed. Your beat and admin routines are silent by design on quiet days, so this is a cheap pattern to copy for telling a quiet run apart from a dead one.",
+   "url": "https://x.com/hacker_no_ice/status/2128270450828419509",
+   "also_fits": [
+    "agentic-engineering"
+   ],
+   "seq": 404
+  },
+  {
+   "id": "2026-12-07-lobsternest-compares-the-hermes-cron-docs-with-the-grok-bot",
+   "beat": "grok-bot",
+   "date": "2026-12-07",
+   "title": "LobsterNest compares the Hermes cron docs with the Grok Bot routine docs",
+   "author": "Eve Doerr, LobsterNest",
+   "summary": "LobsterNest, which sells Grok Bot setup and whose owner uses Hermes, read both vendors' docs side by side and reports that Hermes documents catch-up rules for missed runs, repeat-failure alerts and a no-model script mode, while the Grok Bot pages describe wait-and-retry when the service is busy, per-run usage cost, hourly run limits, and approval gates for sending, buying and deleting, with no catch-up rules. It is a useful checklist of what Grok Bot routines do not document today if you are deciding which recurring jobs to trust to them.",
+   "url": "https://x.com/TheLobsterNest/status/2129284278164807869",
+   "also_fits": [],
+   "seq": 405
+  },
+  {
+   "id": "2026-12-07-meta-s-muse-agent-appears-in-eu-app-stores",
+   "beat": "grok-bot",
+   "date": "2026-12-07",
+   "title": "Meta's Muse agent appears in EU app stores",
+   "author": "MacRumors (Tim Hardwick)",
+   "summary": "MacRumors reports that Meta's Muse personal agent app showed up in EU app stores on December 7, first spotted by TestingCatalog, after launching in the US in September and the UK on November 24; Meta has not announced it or named countries or pricing. With ChatGPT dots reaching Europe last week, the main personal-agent products are now available in nearly the same markets, which matters if you compare them for colleagues outside the US.",
+   "url": "https://www.macrumors.com/2026/12/07/meta-muse-ai-agent-ios-app-eu/",
+   "also_fits": [],
+   "seq": 406
+  },
   {
    "id": "2026-12-04-grok-bot-1-7-0-lets-routines-use-saved-logins-and-adds-user",
    "beat": "grok-bot",
