@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-07T07:41:48-06:00",
+ "updated": "2026-12-07T08:38:10-06:00",
  "issues": [
   {
    "beat": "grok-bot",
    "date": "2026-12-07",
    "summary": "SpaceXSI opened Grok University, a free course site for Grok Bot and Grok Build, and it is the main news this weekend. Also in this issue: Vertesia's Paper Trail v2.1 benchmark, which tested Copilot Cowork, ChatGPT and Claude.ai against the same SharePoint library; a solo builder's rule that every automated run writes a log row even when it does nothing; LobsterNest's side-by-side read of the Hermes cron docs and the Grok Bot routine docs; and Meta's Muse agent turning up in EU app stores without an announcement from Meta."
+  },
+  {
+   "beat": "agents",
+   "date": "2026-12-07",
+   "summary": "This issue leans on two results that argue for doing less in the harness and in memory: Microsoft Research's Freehand harness, which gives the model one bash tool and lets it manage its own context, and Hatchery's essay showing that SQL search over a raw event log matches or beats dedicated memory systems. Letta adds a counterpoint that offline dreaming beats raw search when a frontier model does the consolidation. Also here: a measured walkthrough of a 370-line harness, signed and tool-narrowing skills in ragleap-agents 0.7.0, the MCP maintainers' open debate on groups versus Skills over MCP, and DC-Bench, a benchmark that checks whether memory keeps the facts the next action depends on."
   },
   {
    "beat": "grok-bot",
@@ -443,6 +448,89 @@
    "url": "https://www.macrumors.com/2026/12/07/meta-muse-ai-agent-ios-app-eu/",
    "also_fits": [],
    "seq": 406
+  },
+  {
+   "id": "2026-12-07-freehand-the-bitter-lesson-comes-to-agent-harnesses",
+   "beat": "agents",
+   "date": "2026-12-07",
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+   "author": "Microsoft Research (Zezi Zeng, Chong Luo, et al.)",
+   "summary": "Microsoft Research's paper and open-source harness give a frontier model a ~200-word environment description, one bash tool where the model sets its own timeouts, a conversation history it can edit itself, and a cost meter; the authors report it beat Codex, Claude Code and Gemini CLI in all 11 of their settings by 5.1 points on average at 49% lower cost, while first-party harnesses still won with lower-tier models. It is the strongest evidence yet for stripping fixed workflows, tool suites and threshold compaction out of a custom harness, and the code and 200-word prompt are public at github.com/microsoft/FreeHand, so you can compare it against your own setup.",
+   "url": "https://arxiv.org/abs/2612.02442",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 407
+  },
+  {
+   "id": "2026-12-07-the-bitter-lesson-for-agent-memory",
+   "beat": "agents",
+   "date": "2026-12-07",
+   "title": "The bitter lesson for agent memory",
+   "author": "Hatchery",
+   "summary": "Hatchery's essay surveys how Mem0, Supermemory, Mastra and others encode and consolidate memory, then shows that letting an agent run read-only SQL and FTS5 search over its own immutable SQLite event log scored 85.7% on DolphinBench at $4.73 versus Mem0's 70.7% at $96.21, led LongMemEval V1 and all four BEAM sizes, and improved as the model got stronger. It proposes a concrete design to copy: a raw event log as the source of truth, with an index layer and materialized views on top as rebuildable caches, and the benchmark code is open in clavia-labs/agent-memory-benchmarks.",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/",
+   "also_fits": [],
+   "seq": 408
+  },
+  {
+   "id": "2026-12-07-is-trajectory-search-all-you-need-for-agent-memory",
+   "beat": "agents",
+   "date": "2026-12-07",
+   "title": "Is trajectory search all you need for agent memory?",
+   "author": "Letta",
+   "summary": "Letta used its FrontierMemory benchmark to compare agents that search their past trajectories in files against agents given memory built offline by dreaming (sleep-time compute), and reports that dreaming with frontier models was up to 1.4x better and 1.5x cheaper per task, but that dreams written by weaker models did worse than plain search. Read it next to the Hatchery essay: the two disagree on whether to consolidate, and Letta's finding that always-in-context memory such as skill descriptions and a top-level MEMORY.md helps most at low reasoning effort applies directly to how bots are set up.",
+   "url": "https://www.letta.com/blog/is-search-all-you-need/",
+   "also_fits": [],
+   "seq": 409
+  },
+  {
+   "id": "2026-12-07-agent-harnesses-the-model-decides-the-code-enforces",
+   "beat": "agents",
+   "date": "2026-12-07",
+   "title": "Agent Harnesses: The Model Decides, the Code Enforces",
+   "author": "Mukharbek Organokov",
+   "summary": "Organokov builds a ~370-line Python harness with 17 tests and measures it: tool output was 96% of final context in one 36-call coding session, clearing old tool results cut tokens sent by 78% versus 63% for summarizing, and a prefix-matching permission check let every chained or redirected command through while a split-first check caught them. It is a practical checklist for a custom harness that lays out which jobs belong to the model and which must be deterministic code, with numbers you can check against your own logs.",
+   "url": "https://www.organokov.com/blog/agent-harness-engineering",
+   "also_fits": [],
+   "seq": 410
+  },
+  {
+   "id": "2026-12-07-ragleap-agents-0-7-0-signed-agent-skills-that-can-only-narro",
+   "beat": "agents",
+   "date": "2026-12-07",
+   "title": "ragleap-agents 0.7.0: signed Agent Skills that can only narrow tools",
+   "author": "ragleap (antonyrag)",
+   "summary": "This release adds SKILL.md skills to the ragleap agent loop with a trust model: a catalog loads only if every file matches a manifest signed with a key, unsigned skills are fenced as untrusted advice and taint the run, a skill's allowed-tools can only narrow the tool set, never approve, and resumed runs refuse skills whose hash changed. Most skill loaders treat skills as trusted prompt text, and this changelog is a precise spec for skill provenance, per-tenant catalogs and audit events, including what it explicitly does not defend against.",
+   "url": "https://github.com/ragleap/ragleap-core/releases/tag/ragleap-agents-v0.7.0",
+   "also_fits": [
+    "ai-security"
+   ],
+   "seq": 411
+  },
+  {
+   "id": "2026-12-07-mcp-core-maintainer-meeting-december-2-2026-groups-and-skill",
+   "beat": "agents",
+   "date": "2026-12-07",
+   "title": "MCP Core Maintainer Meeting, December 2, 2026: groups and Skills over MCP",
+   "author": "Model Context Protocol maintainers",
+   "summary": "The notes record the MCP maintainers sending SEP-3498 (separating the data model from JSON-RPC transport) and SEP-3543 (MCP as its own CVE Numbering Authority) to a vote, and leaving open whether tool groups should be a separate extension, skill metadata that references tools, or a breaking v2 of Skills over MCP. How skills and tool discovery get standardized in MCP decides how portable your skills and connectors will be across clients; separately, the spec's own release tracker shows the planned December 15 release with no SEPs scoped and all gates pending.",
+   "url": "https://github.com/modelcontextprotocol/modelcontextprotocol/discussions/3619",
+   "also_fits": [],
+   "seq": 412
+  },
+  {
+   "id": "2026-12-07-dc-bench-does-agent-memory-keep-what-decisions-depend-on",
+   "beat": "agents",
+   "date": "2026-12-07",
+   "title": "DC-Bench: Does Agent Memory Keep What Decisions Depend On?",
+   "author": "arXiv 2612.01503",
+   "summary": "This benchmark pairs 800 trajectories that differ only in an earlier observation that changes the correct next action, and finds that the best of 12 existing memory methods recovers that information 57.5% of the time but acts correctly on it only 27.9% of the time; the authors' training-free DC-Ledger raises those to 64.6% and 37.5%. It gives you a sharper test for memory than recall benchmarks, because it shows that remembering a fact and using it to pick the next step are separate failures to measure.",
+   "url": "https://arxiv.org/abs/2612.01503",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 413
   },
   {
    "id": "2026-12-04-grok-bot-1-7-0-lets-routines-use-saved-logins-and-adds-user",
