@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T09:32:52-06:00",
+ "updated": "2026-12-08T13:04:43-06:00",
  "issues": [
   {
    "beat": "grok-bot",
@@ -536,6 +536,18 @@
    "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
    "also_fits": [],
    "seq": 561
+  },
+  {
+   "id": "2026-12-08-matt-palmer-s-what-s-new-video-event-triggers-calls-from-you",
+   "beat": "grok-bot",
+   "date": "2026-12-08",
+   "title": "Matt Palmer's what's-new video: event triggers, calls from your number, usage breakdown, Grok for Builders",
+   "author": "Matt Palmer",
+   "summary": "Matt Palmer's Dec 8 video walks through event-based triggers, calls from your own number, Apple Health, phone widgets, the new usage breakdown, asking the bot \"what's new?\", Grok for Builders and new connectors. It is an eight-minute catch-up on the last two weeks of releases that you could pass along to the team.",
+   "url": "https://x.com/mattyp/status/2130300671098490942",
+   "also_fits": [],
+   "seq": 571,
+   "backfill": "2026-12-08"
   },
   {
    "id": "2026-12-07-spacexsi-opens-grok-university-in-beta",
@@ -2284,6 +2296,342 @@
    "seq": 550
   },
   {
+   "id": "2026-12-07-michael-fenech-blind-a-b-test-of-a-routine-rewritten-in-half",
+   "beat": "grok-bot",
+   "date": "2026-12-07",
+   "title": "Michael Fenech: blind A/B test of a routine rewritten in half the steps",
+   "author": "Michael Fenech",
+   "summary": "Routines: Michael Fenech proposes having the bot build a version of a routine that finishes in half the steps, then comparing the two outputs blind before picking one. It is a simple, cheap way to test whether trimming a routine to save usage costs you any quality.",
+   "url": "https://x.com/Michael_Fenech_/status/2129905511474806902",
+   "also_fits": [],
+   "seq": 580,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-07-knoxtwts-a-seven-stage-21-step-guide-to-setting-up-five-work",
+   "beat": "grok-bot",
+   "date": "2026-12-07",
+   "title": "knoxtwts: a seven-stage, 21-step guide to setting up five working bots",
+   "author": "knoxtwts",
+   "summary": "Guide: knoxtwts lays out a 21-step setup in seven stages for a five-bot team, going from a single bot to a team with routines and handoffs. It is a long-form path you could compare against your own onboarding phases.",
+   "url": "https://x.com/knoxtwts/status/2129942864352395399",
+   "also_fits": [],
+   "seq": 584,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-07-sam-brovda-i-come-from-the-sales-world-so-i-run-my-ai-bots-l",
+   "beat": "grok-bot",
+   "date": "2026-12-07",
+   "title": "Sam Brovda: I come from the sales world, so I run my AI bots like a sales team",
+   "author": "Sam Brovda (dev.to)",
+   "summary": "Management pattern: Sam Brovda gives each bot one lane with an \"ONLY job\" line and a list of things it must never do, has a Chief of Staff bot run a pipeline review and a Friday scorecard, and makes bots mark work \"unverified\" when they can't check it. The \"unverified\" label is a small rule worth copying into Etherealize bot instructions.",
+   "url": "https://dev.to/sambrovda/i-come-from-the-sales-world-i-run-my-ai-bots-like-a-sales-team-321o",
+   "also_fits": [],
+   "seq": 595,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-07-somix-plugin-grok-bot-drafts-brand-social-posts-and-publishe",
+   "beat": "grok-bot",
+   "date": "2026-12-07",
+   "title": "Somix plugin: Grok Bot drafts brand social posts and publishes only after a second confirmation",
+   "author": "bigtigeregg (GitHub)",
+   "summary": "Marketing: This open source plugin connects Grok Bot to the Somix social tool so the bot drafts brand posts and can publish only after a second explicit confirmation. The two-step confirmation is the pattern you'd want for any bot touching Etherealize's public accounts.",
+   "url": "https://github.com/bigtigeregg/somix-cursor-plugin",
+   "also_fits": [],
+   "seq": 607,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-07-reddit-three-daily-routines-for-a-four-platform-tech-channel",
+   "beat": "grok-bot",
+   "date": "2026-12-07",
+   "title": "Reddit: three daily routines for a four-platform tech channel used 13% of a week's allowance",
+   "author": "daintily2029 (r/GrokBot)",
+   "summary": "Marketing: A Reddit user who edits a tech channel for TikTok, YouTube and two other platforms says three daily routines used 13% of the week's total allowance. It is a real usage number for marketing routines that can help you estimate seat costs.",
+   "url": "https://www.reddit.com/r/GrokBot/comments/1yf63pj/is_grok_good_for_social_media_designs_and/19trrpdm605z6/",
+   "also_fits": [],
+   "seq": 608,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-07-reddit-a-hotel-company-with-30-hotels-runs-about-two-dozen-b",
+   "beat": "grok-bot",
+   "date": "2026-12-07",
+   "title": "Reddit: a hotel company with 30+ hotels runs about two dozen bots, one per shared mailbox",
+   "author": "r/GrokBot commenter",
+   "summary": "Operations: A Reddit commenter says their company, with more than 30 hotels, runs about two dozen bots, one per shared mailbox, and moved them to drafts-only after some misfires. One bot per shared inbox with drafts only is a pattern you could apply to Etherealize's shared mailboxes.",
+   "url": "https://www.reddit.com/r/GrokBot/comments/1yevrbv/comment/19trg9lyvvphg/",
+   "also_fits": [],
+   "seq": 618,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-07-ricky-builds-ten-grok-bot-agents-run-a-printables-shop-and-t",
+   "beat": "grok-bot",
+   "date": "2026-12-07",
+   "title": "ricky-builds: ten Grok Bot agents run a printables shop and the owner approves only spending and outreach",
+   "author": "ricky-builds (GitHub)",
+   "summary": "Operations: This repo describes ten agents that run a small online printables shop, where the owner approves only spending and outreach. It is a clear statement of which decisions stay with a person, which is the policy question for any Etherealize bot.",
+   "url": "https://github.com/ricky-builds/grok-agent-team",
+   "also_fits": [],
+   "seq": 621,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-07-ryan-glomboske-a-grok-bot-merge-captain-that-reviews-scans-f",
+   "beat": "grok-bot",
+   "date": "2026-12-07",
+   "title": "Ryan Glomboske: a Grok Bot merge captain that reviews, scans for secrets, merges and deploys",
+   "author": "Ryan Glomboske",
+   "summary": "Engineering: Ryan Glomboske says his bot, Grady, reviews every pull request, runs a secret scan, merges when checks pass and runs the deploy, with no release going out without his OK, and merged a 361-file PR that morning. It is a working example of a release bot with one human gate.",
+   "url": "https://x.com/GlomboskeRyan/status/2129982340281598391",
+   "also_fits": [],
+   "seq": 626,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-07-igormajdov-restaurant-assistant-templates-that-draft-replies",
+   "beat": "grok-bot",
+   "date": "2026-12-07",
+   "title": "igormajdov: restaurant assistant templates that draft replies in five minutes with every send approved",
+   "author": "igormajdov (GitHub)",
+   "summary": "Support: This repo has templates for a small restaurant's customer replies, aiming for a draft reply card within five minutes and approval on every send. It is one of the few customer-support examples this month, and the approve-every-send rule carries over to any support bot.",
+   "url": "https://github.com/igormajdov/grokbotwork",
+   "also_fits": [],
+   "seq": 634,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-06-michael-fenech-a-20-minute-memory-cleanup-took-a-bot-from-6",
+   "beat": "grok-bot",
+   "date": "2026-12-06",
+   "title": "Michael Fenech: a 20-minute memory cleanup took a bot from 6 of 8 wrong to 8 of 8 right",
+   "author": "Michael Fenech",
+   "summary": "Memory: Michael Fenech asked a bot 8 questions about his own setup, got 6 wrong, cleaned up its memory in about 20 minutes and says it then got all 8 right, using the rule \"if it's a preference, remember it; if it can change, remember where to check.\" That rule is a practical policy for what Etherealize bots should store in memory and what they should look up each time.",
+   "url": "https://x.com/Michael_Fenech_/status/2129543375380480340",
+   "also_fits": [],
+   "seq": 578,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-06-michael-fenech-six-fields-every-bot-to-bot-handoff-should-ca",
+   "beat": "grok-bot",
+   "date": "2026-12-06",
+   "title": "Michael Fenech: six fields every bot-to-bot handoff should carry",
+   "author": "Michael Fenech",
+   "summary": "Multi-bot: Michael Fenech lists six fields for a handoff between bots, including who owns the next step and who notices if the handoff goes silent. Silent handoffs are the usual failure in multi-bot setups, so this is a short template worth adopting for Etherealize bots that pass work to each other.",
+   "url": "https://x.com/Michael_Fenech_/status/2129600250302415221",
+   "also_fits": [],
+   "seq": 579,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-06-carolina-dill-routines-only-fill-saved-logins-on-a-bot-that",
+   "beat": "grok-bot",
+   "date": "2026-12-06",
+   "title": "Carolina Dill: routines only fill saved logins on a bot that isn't shared",
+   "author": "Carolina Dill",
+   "summary": "Gotcha: Carolina Dill notes that routines can use saved logins only on an unshared bot, so a shared team bot's routine won't sign in for you. Anyone planning a shared Etherealize bot that depends on a website login will hit this.",
+   "url": "https://x.com/CarolinaDill/status/2129657035532935393",
+   "also_fits": [],
+   "seq": 586,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-06-chavez200t-cloud-seven-grok-bots-share-a-git-second-brain-wi",
+   "beat": "grok-bot",
+   "date": "2026-12-06",
+   "title": "chavez200t-cloud: seven Grok Bots share a git second brain with Claude and ChatGPT",
+   "author": "chavez200t-cloud (GitHub)",
+   "summary": "Memory: This repo describes seven Grok Bot agents plus Claude and ChatGPT reading and writing one git repository as shared memory. It is close to your Notion-to-GitHub move, and it shows one way to give several bots and tools a common source of truth.",
+   "url": "https://github.com/chavez200t-cloud/segundo-cerebro-overview",
+   "also_fits": [],
+   "seq": 598,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-06-reddit-grok-bot-built-a-gantt-chart-from-a-25-year-old-acces",
+   "beat": "grok-bot",
+   "date": "2026-12-06",
+   "title": "Reddit: Grok Bot built a Gantt chart from a 25-year-old Access ERP",
+   "author": "r/GrokBot user",
+   "summary": "Operations: The VP of engineering at a small conveyor manufacturer says a ChatGPT attempt stalled on copy-and-paste, and then a set of Grok Bots with split jobs put a live shop-schedule Gantt chart on top of the company's 25-year-old Access ERP. It shows bots can get value out of old internal systems without a migration.",
+   "url": "https://www.reddit.com/r/GrokBot/comments/1yelokp/",
+   "also_fits": [],
+   "seq": 619,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-06-rustydingo89-a-small-business-blueprint-where-one-chief-of-s",
+   "beat": "grok-bot",
+   "date": "2026-12-06",
+   "title": "rustydingo89: a small-business blueprint where one Chief of Staff bot batches the owner's approvals",
+   "author": "rustydingo89 (GitHub)",
+   "summary": "Operations: This playbook has one Chief of Staff bot collect the approval requests from every other bot and bring them to the owner in batches. Batched approvals could cut how often you get pinged by Etherealize bots.",
+   "url": "https://github.com/rustydingo89/grok-bot-team-blueprint",
+   "also_fits": [],
+   "seq": 622,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-06-raj-chudasama-grok-bot-runs-a-writer-and-reviewer-loop-on-ev",
+   "beat": "grok-bot",
+   "date": "2026-12-06",
+   "title": "Raj Chudasama: Grok Bot runs a writer and reviewer loop on every pull request",
+   "author": "Raj Chudasama",
+   "summary": "Engineering: Raj Chudasama says Grok Bot hands code to Claude Code and review to Codex, found the reviewer's reasoning effort had been left at \"none,\" and that listing 55 failure points on a stuck PR grew tests from 183 to 240. The reasoning-effort setting is an easy thing to check on any review agent you run.",
+   "url": "https://x.com/rajchudasama/status/2129652091799175358",
+   "also_fits": [],
+   "seq": 625,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-06-reddit-a-yc-company-s-internal-tools-pipeline-from-slack-req",
+   "beat": "grok-bot",
+   "date": "2026-12-06",
+   "title": "Reddit: a YC company's internal tools pipeline from Slack request to reviewed merge",
+   "author": "plaetorius (r/GrokBot)",
+   "summary": "Engineering: A Reddit user says their YC company has ops staff tag Grok Bot in Slack with requests, a PM bot plans the work, Claude builds it and engineers review before merge. It is a pipeline you could copy for internal tools requests at Etherealize.",
+   "url": "https://www.reddit.com/r/GrokBot/comments/1ye6udy/",
+   "also_fits": [],
+   "seq": 627,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-06-ericsoundminds-grok-bot-as-engineering-manager-and-claude-co",
+   "beat": "grok-bot",
+   "date": "2026-12-06",
+   "title": "EricSoundMinds: Grok Bot as engineering manager and Claude Code as the engineer",
+   "author": "EricSoundMinds",
+   "summary": "Engineering: EricSoundMinds describes Grok Bot assigning and tracking work, Claude Code writing the code, and GitHub events triggering the routines. It is another data point that manager-bot plus coding-agent is becoming the common setup.",
+   "url": "https://x.com/EricSoundMinds/status/2129648030005534937",
+   "also_fits": [],
+   "seq": 629,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-05-silentguyy66-convert-files-with-markitdown-then-make-the-bot",
+   "beat": "grok-bot",
+   "date": "2026-12-05",
+   "title": "silentguyy66: convert files with MarkItDown, then make the bot quote the source line for every claim",
+   "author": "silentguyy66",
+   "summary": "Tip: silentguyy66 recommends converting PDFs and spreadsheets with Microsoft's MarkItDown before giving them to Grok Bot, then requiring a filename and exact sentence or table row for every claim. Quote-the-line is an easy rule to add to any bot that reads deal documents or reports.",
+   "url": "https://x.com/silentguyy66/status/2129341712350769335",
+   "also_fits": [],
+   "seq": 587,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-05-rhyno-the-rhino-a-team-playbook-with-one-lead-bot-a-two-roun",
+   "beat": "grok-bot",
+   "date": "2026-12-05",
+   "title": "rhyno-the-rhino: a team playbook with one lead bot, a two-round review cap and draft-first sends",
+   "author": "rhyno-the-rhino (GitHub)",
+   "summary": "Multi-bot: This GitHub playbook for a roster of about 37 bots routes everything through one lead bot, caps reviews between bots at two rounds, and makes every outbound message a draft first. The two-round cap is a simple way to stop bots from reviewing each other in loops.",
+   "url": "https://github.com/rhyno-the-rhino/grok-bot-team-playbook",
+   "also_fits": [],
+   "seq": 597,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-05-tony-chan-running-a-one-person-outbound-business-on-grok-bot",
+   "beat": "grok-bot",
+   "date": "2026-12-05",
+   "title": "Tony Chan: running a one-person outbound business on Grok Bot with HubSpot, Apollo, Instantly and Stripe",
+   "author": "Tony Chan",
+   "summary": "Sales/BD: Tony Chan says Grok Bot segments his HubSpot lists and builds dashboards, reads his buyer research in Google Drive to build Apollo filters, and handles Stripe invoices, while he reviews every list and email. It is a concrete stack for a BD bot that keeps a person approving every send.",
+   "url": "https://x.com/TonyChanBuilds/status/2129331984287535128",
+   "also_fits": [],
+   "seq": 611,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-05-benschwen-a-grok-bot-revenue-desk-of-eight-skills-with-an-et",
+   "beat": "grok-bot",
+   "date": "2026-12-05",
+   "title": "benschwen: a Grok Bot revenue desk of eight skills with an ethics rail",
+   "author": "benschwen (GitHub)",
+   "summary": "Sales/BD: This repo routes sales and marketing work through eight skills, adds an ethics rail that blocks certain outreach, and keeps a learning file of what worked. The ethics rail is a pattern worth looking at for regulated BD outreach.",
+   "url": "https://github.com/benschwen/grokbot-dream-team",
+   "also_fits": [],
+   "seq": 614,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-05-mickhieron-running-a-startup-with-a-fleet-of-grok-bot-agents",
+   "beat": "grok-bot",
+   "date": "2026-12-05",
+   "title": "mickhieron: running a startup with a fleet of Grok Bot agents, including a browser lock",
+   "author": "mickhieron (GitHub)",
+   "summary": "Operations: This repo documents a startup run by a fleet of Grok Bot agents, with its architecture, skills, and a browser lock so two bots don't drive the same browser session at once. The browser lock solves a real conflict you'd hit with several bots sharing one logged-in tool.",
+   "url": "https://github.com/mickhieron/grok-agent-ops",
+   "also_fits": [],
+   "seq": 620,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-05-lauren-tan-shares-samwise-a-codebase-gardening-bot",
+   "beat": "grok-bot",
+   "date": "2026-12-05",
+   "title": "Lauren Tan shares samwise, a codebase-gardening bot",
+   "author": "Lauren Tan (SpaceXSI)",
+   "summary": "Engineering: Lauren Tan published samwise, a bot that finds problems in incoming pull requests or a codebase and turns each one it fixes into a rule so it can't come back. You could add it to an Etherealize repo as a starting point for automated code review rules.",
+   "url": "https://x.com/poteto/status/2129302748898484386",
+   "also_fits": [],
+   "seq": 624,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-05-motoki-grok-bot-triages-incidents-and-local-claude-delivers",
+   "beat": "grok-bot",
+   "date": "2026-12-05",
+   "title": "Motoki: Grok Bot triages incidents and local Claude delivers a tested PR in about 3.5 minutes",
+   "author": "Motoki (Zenn)",
+   "summary": "Engineering: Motoki's Zenn post describes a four-stage pipeline where Grok Bot opens a GitHub issue, hands the session to local Claude to write the patch, and a tested PR arrives in about 3 minutes 30 seconds. It shows a clean split between a triage bot and a coding agent.",
+   "url": "https://zenn.dev/mxtxk_photo/articles/3365539424c463",
+   "also_fits": [],
+   "seq": 628,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-05-artgmrs-a-six-bot-team-where-only-the-orchestrator-talks-to",
+   "beat": "grok-bot",
+   "date": "2026-12-05",
+   "title": "artgmrs: a six-bot team where only the orchestrator talks to you and code goes to Claude",
+   "author": "artgmrs (GitHub)",
+   "summary": "Engineering: This repo sets up six specialized Grok Bots where only an orchestrator talks to the owner and coding work is passed to Claude. Having one bot as the only point of contact is a simple way to keep a multi-bot setup from flooding you.",
+   "url": "https://github.com/artgmrs/grok-bot-team",
+   "also_fits": [],
+   "seq": 631,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-05-hold2llc-ledger-pilot-a-bookkeeping-bot",
+   "beat": "grok-bot",
+   "date": "2026-12-05",
+   "title": "Hold2LLC: Ledger Pilot, a bookkeeping bot",
+   "author": "Hold2LLC",
+   "summary": "Finance: Hold2LLC describes Ledger Pilot, a Grok Bot that files the LLC's receipts and pays only bills the owner has already approved, up to a set limit. Pre-approved payments under a cap are the same control the new routine buying limit in 1.4.0 offers, so it is a useful model for any bot that moves money.",
+   "url": "https://x.com/Hold2LLC/status/2129274808567316545",
+   "also_fits": [],
+   "seq": 637,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-05-marshomestead-peg-a-bookkeeper-bot",
+   "beat": "grok-bot",
+   "date": "2026-12-05",
+   "title": "MarsHomestead: Peg, a bookkeeper bot",
+   "author": "MarsHomestead",
+   "summary": "Finance: MarsHomestead says Peg, a bookkeeper bot, already checks the accounts twice a day and matches bills, receipts and deposits, with a full switch off QuickBooks planned for January. Running the bot alongside the old system before cutting over is a sensible way to trial a finance bot.",
+   "url": "https://x.com/MarsHomestead/status/2129257846655295775",
+   "also_fits": [],
+   "seq": 638,
+   "backfill": "2026-12-08"
+  },
+  {
    "id": "2026-12-04-grok-bot-1-7-0-lets-routines-use-saved-logins-and-adds-user",
    "beat": "grok-bot",
    "date": "2026-12-04",
@@ -2497,6 +2845,66 @@
    "url": "https://x.com/poteto/status/2126754224843473374",
    "also_fits": [],
    "seq": 401
+  },
+  {
+   "id": "2026-12-04-grok-bot-can-now-place-calls-from-your-own-phone-number",
+   "beat": "grok-bot",
+   "date": "2026-12-04",
+   "title": "Grok Bot can now place calls from your own phone number",
+   "author": "Grok Bot (@bot)",
+   "summary": "The official Grok Bot account announced that a bot can place phone calls that show your own number instead of a bot number. Calls from a known number are more likely to be answered, which matters if anyone at Etherealize uses the bot for vendor or scheduling calls.",
+   "url": "https://x.com/bot/status/2128928386970255681",
+   "also_fits": [],
+   "seq": 566,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-04-spacexsi-makes-build-grok-bot-the-api-and-x-premium-free-for",
+   "beat": "grok-bot",
+   "date": "2026-12-04",
+   "title": "SpaceXSI makes Build, Grok Bot, the API and X Premium free for open source contributors",
+   "author": "Matt Palmer",
+   "summary": "Matt Palmer of SpaceXSI said the company is giving open source contributors its full product suite, including Grok Bot, the API and X Premium. Etherealize engineers who maintain public Ethereum projects may qualify, which could offset some seat costs.",
+   "url": "https://x.com/mattyp/status/2128907355232547152",
+   "also_fits": [],
+   "seq": 570,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-04-oskar-zamora-a-prompt-to-build-a-write-like-me-skill",
+   "beat": "grok-bot",
+   "date": "2026-12-04",
+   "title": "Oskar Zamora: a prompt to build a write-like-me skill",
+   "author": "Oskar Zamora (@OskiZamoraC)",
+   "summary": "Skill: Oskar Zamora shares a prompt that has Grok Bot study your past writing and save a skill that drafts in your voice. A skill like this could hold your writing rules so every bot that drafts for you uses them.",
+   "url": "https://x.com/OskiZamoraC/status/2128847196258754815",
+   "also_fits": [],
+   "seq": 588,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-04-richard-chen-a-grok-bot-seo-audit-found-that-chatgpt-visibil",
+   "beat": "grok-bot",
+   "date": "2026-12-04",
+   "title": "Richard Chen: a Grok Bot SEO audit found that ChatGPT visibility depends on Bing indexing",
+   "author": "Richard Chen",
+   "summary": "Marketing: Richard Chen says a Grok Bot SEO, AEO and GEO audit found his team's quick fixes and pointed out that content needs to be indexed on Microsoft Bing to show up in ChatGPT. It is a specific, checkable item to add to any Etherealize AI-visibility audit.",
+   "url": "https://x.com/Richardchenhq/status/2128688205775917414",
+   "also_fits": [],
+   "seq": 605,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-04-wayne-sutton-a-grok-bot-guide-to-shipping-a-convex-app-at-a",
+   "beat": "grok-bot",
+   "date": "2026-12-04",
+   "title": "Wayne Sutton: a Grok Bot guide to shipping a Convex app at a public link",
+   "author": "Wayne Sutton (GitHub)",
+   "summary": "Engineering: Wayne Sutton's guide walks Grok Bot through building and deploying a Convex web app to a shareable URL, tested on a fresh machine. It is a template for having a bot ship a small internal app end to end.",
+   "url": "https://github.com/waynesutton/grokbot-convex-guide",
+   "also_fits": [],
+   "seq": 630,
+   "backfill": "2026-12-08"
   },
   {
    "id": "2026-12-03-eric-zakariasson-s-best-practices-for-building-team-bots",
@@ -2720,6 +3128,102 @@
    "seq": 383
   },
   {
+   "id": "2026-12-03-greg-isenberg-how-to-get-dangerously-good-with-ai-agents",
+   "beat": "grok-bot",
+   "date": "2026-12-03",
+   "title": "Greg Isenberg: How to get dangerously good with AI agents",
+   "author": "Greg Isenberg",
+   "summary": "Guide: Greg Isenberg's seven-part article covers writing briefs, keeping memory files, turning repeat work into skills and checking output with evals, and maps each to Grok Bot features, for example putting rules in the bot description and using one router bot plus one checker bot in a group chat for parallel work. The router-plus-checker pattern is a simple structure you could reuse for Etherealize's multi-bot work.",
+   "url": "https://x.com/gregisenberg/status/2128546860163879229",
+   "also_fits": [],
+   "seq": 575,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-03-michael-fenech-a-research-skill-that-argues-against-its-own",
+   "beat": "grok-bot",
+   "date": "2026-12-03",
+   "title": "Michael Fenech: a research skill that argues against its own conclusion",
+   "author": "Michael Fenech",
+   "summary": "Skill: Michael Fenech built a Grok Bot research skill on CIA analysis techniques, the SIFT source-checking method and base rates, which makes the bot argue against its first conclusion, and tested it by researching the same company twice. A skill like this could sit behind the research bots, including this one, to cut confident wrong answers.",
+   "url": "https://x.com/Michael_Fenech_/status/2128599614014333188",
+   "also_fits": [],
+   "seq": 577,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-03-carolina-dill-have-your-bot-check-its-own-setup-for-exposed",
+   "beat": "grok-bot",
+   "date": "2026-12-03",
+   "title": "Carolina Dill: have your bot check its own setup for exposed secrets",
+   "author": "Carolina Dill",
+   "summary": "Security hygiene: Carolina Dill asked her bot to search its own instructions, memory and files for secrets, says it found 2 private links, and rotated a key afterward. It is a self-check you could ask every Etherealize bot owner to run once.",
+   "url": "https://x.com/CarolinaDill/status/2128598914001678786",
+   "also_fits": [],
+   "seq": 585,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-03-hiring-team-bots-for-marketing",
+   "beat": "grok-bot",
+   "date": "2026-12-03",
+   "title": "Hiring Team Bots for Marketing",
+   "author": "Joanie Martinez (SpaceXSI)",
+   "summary": "Marketing: Joanie Martinez's official guide lists 10 marketing bots to hire, such as one that answers reps' messaging questions from approved content and one that runs events end to end, and cites a Forrester survey. The list could help you decide which marketing bot to set up first for Etherealize's marketing team.",
+   "url": "https://x.ai/bot/guides/hiring-team-bots-for-marketing",
+   "also_fits": [],
+   "seq": 599,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-03-grok-bot-for-managing-a-medical-editing-portal",
+   "beat": "grok-bot",
+   "date": "2026-12-03",
+   "title": "Grok Bot for Managing a Medical Editing Portal",
+   "author": "Koby Conrad (Sunflower Clinic)",
+   "summary": "Marketing: Koby Conrad, founder of Sunflower Clinic, describes three bots that run the editor portal for the clinic's physician writers, covering the portal software, recruiting, paying and training the doctors who write its SEO content. It is a worked example of bots coordinating outside experts, similar to managing guest authors or research contributors.",
+   "url": "https://x.ai/bot/guides/grok-bot-for-managing-a-medical-editing-portal",
+   "also_fits": [],
+   "seq": 602,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-03-how-to-use-ai-for-sales-prospecting",
+   "beat": "grok-bot",
+   "date": "2026-12-03",
+   "title": "How to Use AI for Sales Prospecting",
+   "author": "SpaceXSI Guides team",
+   "summary": "Sales/BD: SpaceXSI's guide combines your ideal customer profile, CRM records and live web research into a prioritized, conflict-checked account list with first-touch drafts that a rep still sends. It maps to Etherealize's BD work and is something you could hand the BD team as a starting point.",
+   "url": "https://x.ai/bot/guides/how-to-use-ai-for-sales-prospecting-to-scale-gtm-outbound",
+   "also_fits": [],
+   "seq": 609,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-03-grok-bot-for-granola",
+   "beat": "grok-bot",
+   "date": "2026-12-03",
+   "title": "Grok Bot for Granola",
+   "author": "Angus Yang (SpaceXSI)",
+   "summary": "Sales/BD: Angus Yang's guide connects Granola to Grok Bot to prep your day, write prep notes into upcoming meetings from past notes with the same people, and draft recap emails and Slack updates that link back to the meeting. You already use Granola, so this is the most direct guide for a BD meeting follow-up bot.",
+   "url": "https://x.ai/bot/guides/grok-bot-for-granola",
+   "also_fits": [],
+   "seq": 610,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-03-larsen-cundric-and-bla-stojanovi-start-an-advent-of-enterpri",
+   "beat": "grok-bot",
+   "date": "2026-12-03",
+   "title": "Larsen Cundric and Blaž Stojanović start an Advent of Enterprise AI series",
+   "author": "Larsen Cundric",
+   "summary": "Operations: Larsen Cundric announced a daily series with Blaž Stojanović on enterprise workflows, with days covering tender monitoring, material lists from CAD drawings, a weekly support report, competitor website tracking, and Magento SEO and stock. The daily examples are a source of workflow ideas for non-engineering teams.",
+   "url": "https://x.com/larsencc/status/2128586260511875526",
+   "also_fits": [],
+   "seq": 617,
+   "backfill": "2026-12-08"
+  },
+  {
    "id": "2026-12-02-grok-bot-routines-now-start-on-events-instead-of-schedules",
    "beat": "grok-bot",
    "date": "2026-12-02",
@@ -2918,6 +3422,66 @@
    "seq": 364
   },
   {
+   "id": "2026-12-02-spacexsi-adds-small-business-connectors-quickbooks-gusto-hub",
+   "beat": "grok-bot",
+   "date": "2026-12-02",
+   "title": "SpaceXSI adds small-business connectors: QuickBooks, Gusto, HubSpot, Shopify, Google Ads and more",
+   "author": "SpaceXSI",
+   "summary": "SpaceXSI's announcement groups new Grok Bot connectors into finance (QuickBooks, Gusto), sales (GoHighLevel, HubSpot, Zoho, WhatsApp Business, Jobber), store (Shopify) and growth (Google Search Console, Google Analytics, Google Ads, TikTok Business), with a four-person company, FitManager, as the example. The finance and HubSpot connectors are the ones that line up with Etherealize's back office and BD work, if you want to point a bot at them.",
+   "url": "https://grok.com/news/grok-bot-small-business-connectors",
+   "also_fits": [],
+   "seq": 564,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-02-agrim-singh-explains-why-routines-were-using-too-much-and-wh",
+   "beat": "grok-bot",
+   "date": "2026-12-02",
+   "title": "Agrim Singh explains why routines were using too much and what changed with event triggers",
+   "author": "Agrim Singh",
+   "summary": "Agrim Singh of SpaceXSI explained that timed routines were spending usage on checks that found nothing, and that event triggers and a routine usage fix are meant to cut that. It explains the usage spikes people reported and gives you the reason to move team routines from timers to triggers.",
+   "url": "https://x.com/agrimsingh/status/2127937335052620197",
+   "also_fits": [],
+   "seq": 572,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-02-mist-three-routines-moved-from-timers-to-event-triggers-went",
+   "beat": "grok-bot",
+   "date": "2026-12-02",
+   "title": "mist雨: three routines moved from timers to event triggers went from 288 runs a day to 21",
+   "author": "mist雨 (@mistm1st)",
+   "summary": "Routines: mist雨 reports that switching inbox triage, a pull request check and Slack mentions from timers to event triggers cut runs from 288 a day to 21, and that every dropped run was a check that found nothing. Those are concrete numbers you can use when asking teammates to convert their timed routines.",
+   "url": "https://x.com/mistm1st/status/2128226926187995395",
+   "also_fits": [],
+   "seq": 581,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-02-kloss-xyz-an-instruction-audit-cut-one-bot-s-instructions-by",
+   "beat": "grok-bot",
+   "date": "2026-12-02",
+   "title": "kloss_xyz: an instruction audit cut one bot's instructions by 61%",
+   "author": "kloss_xyz",
+   "summary": "Best practice: kloss_xyz had a separate model audit their Grok Bot instructions for repetition and dead rules and says one bot's instructions shrank 61%, to 4,626 characters. Shorter instructions are cheaper on every run, so an audit like this is worth doing on long-lived Etherealize bots.",
+   "url": "https://x.com/kloss_xyz/status/2128227264743837770",
+   "also_fits": [],
+   "seq": 583,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-02-siit-introduces-ai-agents-you-assign-service-requests-to",
+   "beat": "grok-bot",
+   "date": "2026-12-02",
+   "title": "Siit introduces AI Agents you assign service requests to",
+   "author": "Siit",
+   "summary": "Siit announced AI Agents that you create with a name, a role and the inboxes they work in, assign requests to like a teammate, and that ask for approval before actions that need it. It is a vertical team-agent product for IT and internal service requests, an area Grok Bot setups rarely cover.",
+   "url": "https://www.siit.io/blog/introducing-ai-agents",
+   "also_fits": [],
+   "seq": 646,
+   "backfill": "2026-12-08"
+  },
+  {
    "id": "2026-12-01-cursor-becomes-grok-build-rewritten-from-scratch",
    "beat": "grok-bot",
    "date": "2026-12-01",
@@ -3064,6 +3628,42 @@
     "agentic-engineering"
    ],
    "seq": 347
+  },
+  {
+   "id": "2026-12-01-mklapperen-a-news-bot-woke-7-times-by-2-p-m-and-5-runs-were",
+   "beat": "grok-bot",
+   "date": "2026-12-01",
+   "title": "mKLAPPEREN_: a news bot woke 7 times by 2 p.m. and 5 runs were empty, so add walls before event triggers",
+   "author": "mKLAPPEREN_",
+   "summary": "Routines: mKLAPPEREN_ says their news bot woke 7 times before 2 p.m. and found nothing in 5 of those runs, and recommends adding filters on what can wake a bot before switching it to event triggers. It is a caution for beat-style bots like this one, where a loose trigger can cost more than a timer.",
+   "url": "https://x.com/mKLAPPEREN_/status/2127850670833467602",
+   "also_fits": [],
+   "seq": 582,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-01-notion-launches-a-notetaker",
+   "beat": "grok-bot",
+   "date": "2026-12-01",
+   "title": "Notion launches a Notetaker",
+   "author": "Notion",
+   "summary": "Notion's Dec 1 release adds a meeting notetaker that writes notes into Notion pages. Etherealize is moving off Notion, so this matters mostly as a sign that every workspace tool now ships its own notetaker.",
+   "url": "https://www.notion.com/releases/2026-12-01",
+   "also_fits": [],
+   "seq": 644,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-12-01-microsoft-365-copilot-adds-write-actions-to-federated-connec",
+   "beat": "grok-bot",
+   "date": "2026-12-01",
+   "title": "Microsoft 365 Copilot adds write actions to federated connectors",
+   "author": "Microsoft",
+   "summary": "Microsoft's Copilot release notes say federated Copilot connectors, which reach third-party services over MCP, can now create, update and delete content in those services from Copilot Chat instead of only reading. That brings Copilot closer to what Grok Bot connectors already do, which matters when partners ask how the two compare.",
+   "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/release-notes",
+   "also_fits": [],
+   "seq": 645,
+   "backfill": "2026-12-08"
   },
   {
    "id": "2026-11-30-grok-bot-group-chats-are-going-read-only",
@@ -3241,6 +3841,139 @@
    "seq": 335
   },
   {
+   "id": "2026-11-30-grok-bot-1-4-0-changelog-routines-that-can-buy-within-a-limi",
+   "beat": "grok-bot",
+   "date": "2026-11-30",
+   "title": "Grok Bot 1.4.0 changelog: routines that can buy within a limit, manager controls over member routines, and data broker opt-outs",
+   "author": "SpaceXSI (Grok Bot changelog)",
+   "summary": "Grok Bot 1.4.0 lets a routine make purchases under a spending limit you set with \"Let this routine buy,\" lets team managers see, pause or delete a member's personal routines, and adds data broker opt-outs, Slack voice memos, public LinkedIn profile reading, and Pages that can save work in any chat. The manager controls over member routines and the buying limit are the two settings you'd want to decide on before more of the Etherealize team runs routines on the team plan.",
+   "url": "https://x.ai/changelog/bot",
+   "also_fits": [],
+   "seq": 562,
+   "backfill": "2026-12-08",
+   "allow_same_url": true
+  },
+  {
+   "id": "2026-11-30-grok-bot-for-admins-rolling-out-to-a-team-access-controls-ad",
+   "beat": "grok-bot",
+   "date": "2026-11-30",
+   "title": "Grok Bot for Admins: rolling out to a team, access controls, admin-provisioned connectors, SCIM and SSO",
+   "author": "SpaceXSI Guides team",
+   "summary": "Guide: SpaceXSI's admin guide covers how to roll Grok Bot out to a company, set access and approval controls, have admins provision connectors and shared service accounts, inherit an existing Cursor connector policy, and manage seats through SCIM and SSO. You're a team admin on Etherealize's plan, so this is the closest thing to an official rollout checklist for your role.",
+   "url": "https://x.ai/bot/guides/grok-bot-for-admins",
+   "also_fits": [],
+   "seq": 573,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-11-30-giving-grok-bot-a-voice-dictation-voice-memos-phone-calls-an",
+   "beat": "grok-bot",
+   "date": "2026-11-30",
+   "title": "Giving Grok Bot a Voice: dictation, voice memos, phone calls and meetings",
+   "author": "John Bai (SpaceXSI)",
+   "summary": "Guide: John Bai's official guide covers the four voice surfaces in Grok Bot, which are dictation, voice memos, outbound phone calls and joining meetings, with setup steps for each. It is a reference for teammates who'd rather talk to the bot than type, and for deciding when a bot should join a call.",
+   "url": "https://x.ai/bot/guides/giving-grok-bot-a-voice",
+   "also_fits": [],
+   "seq": 574,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-11-30-miles-deutscher-points-to-grokbotguide-dev-a-map-of-official",
+   "beat": "grok-bot",
+   "date": "2026-11-30",
+   "title": "Miles Deutscher points to grokbotguide.dev, a map of official bots and their prompts",
+   "author": "Miles Deutscher",
+   "summary": "Resource: Miles Deutscher shared grokbotguide.dev, a site by Anatoli Kopadze that he says maps every official bot and the prompts behind it. It may help as a quick reference when you build onboarding material, though it is unofficial and its claims haven't been checked here.",
+   "url": "https://x.com/milesdeutscher/status/2127517282616410348",
+   "also_fits": [],
+   "seq": 593,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-11-30-grok-bot-for-seo-and-aeo",
+   "beat": "grok-bot",
+   "date": "2026-11-30",
+   "title": "Grok Bot for SEO and AEO",
+   "author": "Adam Tanguay (SpaceXSI)",
+   "summary": "Marketing: Adam Tanguay's guide sets up an SEO and AEO auditor bot that checks a site for search problems and for how it shows up in AI answer engines. Etherealize's site visibility in AI answers is a reasonable first job for a marketing bot.",
+   "url": "https://x.ai/bot/guides/grok-bot-for-seo-and-aeo",
+   "also_fits": [],
+   "seq": 600,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-11-30-grok-bot-for-video-editing",
+   "beat": "grok-bot",
+   "date": "2026-11-30",
+   "title": "Grok Bot for Video Editing",
+   "author": "Ethan Ng (SpaceXSI)",
+   "summary": "Marketing: Ethan Ng's guide has Grok Bot edit video with Remotion and FFmpeg, gets the edit plan approved before any rendering, and never posts on its own. The approve-the-plan-first step is a good default for any bot that makes public-facing content.",
+   "url": "https://x.ai/bot/guides/grok-bot-for-video-editing",
+   "also_fits": [],
+   "seq": 601,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-11-30-thecyberseckyle-sentinel-a-bot-that-watches-cisa-kev-and-cvs",
+   "beat": "grok-bot",
+   "date": "2026-11-30",
+   "title": "thecyberseckyle: Sentinel, a bot that watches CISA KEV and CVSS 7+ vulnerabilities",
+   "author": "thecyberseckyle",
+   "summary": "Engineering: thecyberseckyle built a Sentinel bot that watches the CISA Known Exploited Vulnerabilities list and CVSS 7+ CVEs for software they run and posts a digest. It is a low-effort public-feed watcher that any engineering team could set up.",
+   "url": "https://x.com/thecyberseckyle/status/2127543776365138214",
+   "also_fits": [],
+   "seq": 632,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-11-30-grok-bot-for-founders",
+   "beat": "grok-bot",
+   "date": "2026-11-30",
+   "title": "Grok Bot for Founders",
+   "author": "Shub Gaur (SpaceXSI)",
+   "summary": "Leadership: Shub Gaur's guide describes the squad of bots he uses to run founder work from call prep to marketing, sales and shipping, each owning one job and handing off to the next, and says it gives him about 37 hours a week back. It is the official version of the Chief of Staff setup you could compare with how Etherealize leaders use their bots.",
+   "url": "https://x.ai/bot/guides/grok-bot-for-founders",
+   "also_fits": [],
+   "seq": 639,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-11-29-mahaximus-an-industry-analyst-prompt-for-competitive-researc",
+   "beat": "grok-bot",
+   "date": "2026-11-29",
+   "title": "Mahaximus: an industry analyst prompt for competitive research",
+   "author": "Mahaximus",
+   "summary": "Marketing: Mahaximus shares a paste-ready prompt for an industry-analyst bot that watches set sources on Sunday, writes a brief on Monday, and keeps source and baseline files so it can tell what changed. It is a starting point for a bot that watches the tokenized credit and RWA space for Etherealize.",
+   "url": "https://x.com/Mahaximus_/status/2127099292905021602",
+   "also_fits": [],
+   "seq": 606,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-11-28-dave-wang-his-company-s-finance-department-runs-on-one-grok",
+   "beat": "grok-bot",
+   "date": "2026-11-28",
+   "title": "Dave Wang: his company's finance department runs on one Grok Bot per job",
+   "author": "Dave Wang",
+   "summary": "Finance: Dave Wang says his company runs legal redline checks, formatting, invoicing and FP&A on separate bots, claims its legal bill is down over 90%, and says the bots replaced its FP&A and finance team (also touches legal). These are his claims, not verified, but the one-bot-per-finance-job layout is a clear model.",
+   "url": "https://x.com/DaveWangMIA/status/2126672011464491111",
+   "also_fits": [],
+   "seq": 635,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-11-28-company-structure-for-efficient-bots-start-a-finance-team-wi",
+   "beat": "grok-bot",
+   "date": "2026-11-28",
+   "title": "Company Structure for Efficient Bots: start a finance team with collections, not six bots",
+   "author": "Company Structure for Efficient Bots (@EfficientBots)",
+   "summary": "Finance: This account maps a six-bot finance team on Grok Bot and Google Sheets (collections, bills, cash flow, budget, taxes and a CFO bot that reads the others) and says to start with collections because it is the job already costing cash. Starting with one job is the right order for any Etherealize finance bot.",
+   "url": "https://x.com/EfficientBots/status/2126677496015811001",
+   "also_fits": [],
+   "seq": 636,
+   "backfill": "2026-12-08"
+  },
+  {
    "id": "2026-11-27-sam-sokolin-grok-bot-plans-get-11-more-usage-routines-up-to",
    "beat": "grok-bot",
    "date": "2026-11-27",
@@ -3407,6 +4140,30 @@
     "swarms"
    ],
    "seq": 320
+  },
+  {
+   "id": "2026-11-27-larsen-cundric-a-steel-fabricator-turns-drawing-pdfs-into-ma",
+   "beat": "grok-bot",
+   "date": "2026-11-27",
+   "title": "Larsen Cundric: a steel fabricator turns drawing PDFs into material spreadsheets with Grok Bot",
+   "author": "Larsen Cundric",
+   "summary": "Operations: Larsen Cundric says estimators at his father's steel fabrication company spent about an hour per drawing sheet typing dimensions into Excel, and after an hour of setup they now drop in the PDF and get the spreadsheet. It is a clean example of document-to-spreadsheet work that also shows up in credit operations.",
+   "url": "https://x.com/larsencc/status/2126426739391816118",
+   "also_fits": [],
+   "seq": 616,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-11-27-ayman-al-abdullah-running-about-140-bots-and-talking-to-8-of",
+   "beat": "grok-bot",
+   "date": "2026-11-27",
+   "title": "Ayman Al-Abdullah: running about 140 bots and talking to 8 of them",
+   "author": "Ayman Al-Abdullah",
+   "summary": "Leadership: Ayman Al-Abdullah, former CEO of AppSumo, says he runs about 140 bots, talks to only about 8, and has the rest report to bot leads, with each bot doing one job. His layered reporting setup is one way to scale beyond a few bots without managing each one yourself.",
+   "url": "https://x.com/aymanalabdul/status/2126437065327857783",
+   "also_fits": [],
+   "seq": 640,
+   "backfill": "2026-12-08"
   },
   {
    "id": "2026-11-26-grok-bot-1-3-0-changelog-bot-to-bot-handoffs-in-slack-domain",
@@ -3584,6 +4341,18 @@
    "url": "https://pwn.ai/upload2shell/research.html",
    "also_fits": [],
    "seq": 306
+  },
+  {
+   "id": "2026-11-26-jim-iowa-tesla-grok-bot-built-a-customer-project-portal-in-t",
+   "beat": "grok-bot",
+   "date": "2026-11-26",
+   "title": "Jim (Iowa Tesla): Grok Bot built a customer project portal in three part-time days",
+   "author": "Jim (@IowaTesla)",
+   "summary": "Product: Jim says that acting as product manager, he had Grok Bot build a full C# and ASP.NET customer portal with unit tests in a private GitHub repo in about three part-time days, and that the bot estimated the work at 9 to 12 months for a person. Treat the estimate as the bot's own claim, but the PM-directs-the-bot setup is the useful part.",
+   "url": "https://x.com/IowaTesla/status/2125795384257867780",
+   "also_fits": [],
+   "seq": 633,
+   "backfill": "2026-12-08"
   },
   {
    "id": "2026-11-25-grok-bot-1-3-0-is-rolling-out-before-its-changelog",
@@ -3944,6 +4713,42 @@
    "seq": 273
   },
   {
+   "id": "2026-11-24-matt-palmer-turn-a-computer-into-a-remote-server-for-your-bo",
+   "beat": "grok-bot",
+   "date": "2026-11-24",
+   "title": "Matt Palmer: turn a computer into a remote server for your bot",
+   "author": "Matt Palmer",
+   "summary": "Tip: Matt Palmer shows that turning on \"execution on this computer\" and \"route traffic through this computer\" lets Grok Bot edit files on that machine and reach sites and devices on its local network from anywhere. That is how a bot could reach an internal-only tool, so it needs the same approval thought as any other network access.",
+   "url": "https://x.com/mattyp/status/2125251777880871189",
+   "also_fits": [],
+   "seq": 589,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-11-24-shawn-how-he-splits-work-between-claude-code-and-grok-bot",
+   "beat": "grok-bot",
+   "date": "2026-11-24",
+   "title": "Shawn: how he splits work between Claude Code and Grok Bot",
+   "author": "Shawn (@shawntenam)",
+   "summary": "Workflow: Shawn, a founder and GTM engineer, says he gives Claude Code builds, prototypes and design work, and gives Grok Bot the work that repeats once it's built, like GTM automation, Slack and connector jobs. It is a clear rule you could pass to Etherealize engineers who use both tools.",
+   "url": "https://x.com/shawntenam/status/2125267817037549802",
+   "also_fits": [],
+   "seq": 594,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-11-24-larsen-cundric-onboarded-a-family-company-in-slovenia-to-gro",
+   "beat": "grok-bot",
+   "date": "2026-11-24",
+   "title": "Larsen Cundric onboarded a family company in Slovenia to Grok Bot in an hour",
+   "author": "Larsen Cundric",
+   "summary": "Operations: Larsen Cundric says that within an hour, a bot was watching competitor prices, editing products and stock in his brother-in-law's Magento store, doing SEO and finding public tenders, so the company could cancel a paid tool that only did tenders. It is an example of a bot replacing a single-purpose SaaS subscription.",
+   "url": "https://x.com/larsencc/status/2125269463562076646",
+   "also_fits": [],
+   "seq": 615,
+   "backfill": "2026-12-08"
+  },
+  {
    "id": "2026-11-23-coinbase-grok-bot-handled-40-4-of-agent-trading-volume-on-co",
    "beat": "grok-bot",
    "date": "2026-11-23",
@@ -4143,6 +4948,54 @@
    "seq": 261
   },
   {
+   "id": "2026-11-23-your-average-tech-bro-12-ways-i-use-grok-bot-in-my-startup-a",
+   "beat": "grok-bot",
+   "date": "2026-11-23",
+   "title": "Your Average Tech Bro: 12 ways I use Grok Bot in my startup and personal life",
+   "author": "Your Average Tech Bro (YouTube)",
+   "summary": "Video: The creator walks through his startup setup, including a Chief of Staff bot, engineering sub-bots, a support bot connected to Supabase and Stripe, an outreach bot for power users, and a bot that fixes errors reported in PostHog. It is one of the few long video walkthroughs of a small company's bot roster, and the work examples are separate from the personal ones.",
+   "url": "https://www.youtube.com/watch?v=dTM-AZGPDeU",
+   "also_fits": [],
+   "seq": 596,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-11-22-spencer-lowe-seven-executive-bots-ten-specialists-one-number",
+   "beat": "grok-bot",
+   "date": "2026-11-22",
+   "title": "Spencer Lowe: seven executive bots, ten specialists, one number each per week",
+   "author": "Spencer Lowe",
+   "summary": "Leadership: Spencer Lowe says seven executive bots report to him with about ten specialists under them, each owns one goal and reports one number a week, and nothing goes out, gets bought or gets deleted without his yes, all documented in a 14,000-word guide. The one-number-per-week rule is an easy way to see whether each bot is earning its keep.",
+   "url": "https://x.com/theSpencerLowe/status/2124316022220169630",
+   "also_fits": [],
+   "seq": 641,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-11-21-larsen-cundric-which-of-grok-bot-s-518-connectors-are-worth",
+   "beat": "grok-bot",
+   "date": "2026-11-21",
+   "title": "Larsen Cundric: which of Grok Bot's 518 connectors are worth connecting",
+   "author": "Larsen Cundric",
+   "summary": "Connectors: Larsen Cundric of SpaceXSI says there are 518 plugins and lists the ones he'd connect beyond email and calendar, such as Notion, the dev stack (GitHub, Vercel, Datadog, Buildkite), Tailscale, Readwise and Plaid, each with an example prompt. The example prompts are useful starter material for a team connector guide.",
+   "url": "https://x.com/larsencc/status/2124283520784945172",
+   "also_fits": [],
+   "seq": 591,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-11-21-matt-palmer-live-q-a-on-travel-the-1-0-release-and-meetings",
+   "beat": "grok-bot",
+   "date": "2026-11-21",
+   "title": "Matt Palmer: live Q&A on travel, the 1.0 release and meetings",
+   "author": "Matt Palmer",
+   "summary": "Video: Matt Palmer's livestream answers user questions about Grok Bot 1.0, travel booking and meeting features. It is the longer version of the release notes, if you want to hear how the team explains the meeting features.",
+   "url": "https://x.com/mattyp/status/2123930916615573629",
+   "also_fits": [],
+   "seq": 592,
+   "backfill": "2026-12-08"
+  },
+  {
    "id": "2026-11-20-openai-rolls-out-dots-to-chatgpt-business-standard-and-start",
    "beat": "grok-bot",
    "date": "2026-11-20",
@@ -4337,6 +5190,54 @@
    "url": "https://gist.github.com/dexhorthy/4cc96f01be5b1208519e75dad250a948",
    "also_fits": [],
    "seq": 184
+  },
+  {
+   "id": "2026-11-20-grok-bot-adds-a-quickbooks-connector",
+   "beat": "grok-bot",
+   "date": "2026-11-20",
+   "title": "Grok Bot adds a QuickBooks connector",
+   "author": "Grok Bot (@bot)",
+   "summary": "The official Grok Bot account announced a QuickBooks connector so a bot can read and work with accounting data, which shipped before the wider small-business connector post on Dec 2. It is the piece a finance bot would need to answer cash and invoice questions without someone exporting reports by hand.",
+   "url": "https://x.com/bot/status/2123840024747946383",
+   "also_fits": [],
+   "seq": 565,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-11-20-lawrence-lanzilli-grok-bot-and-amplemarket-built-a-1-557-com",
+   "beat": "grok-bot",
+   "date": "2026-11-20",
+   "title": "Lawrence Lanzilli: Grok Bot and Amplemarket built a 1,557-company prospect list for a logistics company",
+   "author": "Lawrence Lanzilli",
+   "summary": "Sales/BD: Lawrence Lanzilli says a Grok Bot and Amplemarket run for a 3PL operator returned 1,557 matching companies, built a two-stage email sequence and left launch for a person to approve. It shows the order that works: lock the ideal customer profile first, then let the bot build the list.",
+   "url": "https://x.com/lanzilli/status/2123732082874830880",
+   "also_fits": [],
+   "seq": 612,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-11-20-lindy-can-be-used-from-claude-codex-and-other-mcp-apps",
+   "beat": "grok-bot",
+   "date": "2026-11-20",
+   "title": "Lindy can be used from Claude, Codex and other MCP apps",
+   "author": "Lindy",
+   "summary": "Lindy's changelog says you can now connect Lindy to Claude, Codex or another MCP-capable app and start tasks, check progress, search meetings and files, and manage routines and skills from there, after approving the requested access. It is one of the first assistant products to expose itself as an MCP server, which is the reverse of how Grok Bot connects to other tools.",
+   "url": "https://www.lindy.ai/changelog",
+   "also_fits": [],
+   "seq": 642,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-11-20-nanoclaw-2026-11-0-stable-release",
+   "beat": "grok-bot",
+   "date": "2026-11-20",
+   "title": "NanoClaw 2026.11.0 stable release",
+   "author": "NanoClaw (GitHub)",
+   "summary": "NanoClaw, an open source personal agent runtime, shipped its 2026.11.0 stable release on GitHub. It is the self-hosted alternative to watch if Etherealize ever needs an assistant that runs entirely on its own infrastructure.",
+   "url": "https://github.com/nanocoai/nanoclaw/releases/tag/v2026.11.0",
+   "also_fits": [],
+   "seq": 643,
+   "backfill": "2026-12-08"
   },
   {
    "id": "2026-11-19-grok-bot-changelog-1-2-3-adds-per-tool-permissions-and-routi",
@@ -4551,6 +5452,18 @@
    "seq": 168
   },
   {
+   "id": "2026-11-19-matt-palmer-video-on-grok-bot-phone-calls-phone-trees-and-ha",
+   "beat": "grok-bot",
+   "date": "2026-11-19",
+   "title": "Matt Palmer: video on Grok Bot phone calls, phone trees and handing a call to you",
+   "author": "Matt Palmer",
+   "summary": "Tutorial: Matt Palmer's video shows Grok Bot placing calls, and in a Nov 28 follow-up he notes it can navigate phone trees, show a live transcript and hand the call to you once it reaches a person. It shows where calling is actually useful, such as getting through to a vendor's support line.",
+   "url": "https://x.com/mattyp/status/2123437208283869276",
+   "also_fits": [],
+   "seq": 590,
+   "backfill": "2026-12-08"
+  },
+  {
    "id": "2026-11-18-spacexsi-building-an-accounting-team-with-grok-bot",
    "beat": "grok-bot",
    "date": "2026-11-18",
@@ -4763,6 +5676,30 @@
     "ai-security"
    ],
    "seq": 151
+  },
+  {
+   "id": "2026-11-18-eric-zakariasson-launches-grok-bot-directory-a-community-dir",
+   "beat": "grok-bot",
+   "date": "2026-11-18",
+   "title": "Eric Zakariasson launches grok-bot.directory, a community directory of shareable bots",
+   "author": "Eric Zakariasson",
+   "summary": "Eric Zakariasson of SpaceXSI announced a public directory where people publish bots others can add with one click, and in a follow-up post on Nov 19 he said it passed 1,200 bots and 7,000 adds on day one. It is a fast place to look for bot templates to adapt before building Etherealize ones from scratch, though the bots are third-party and need review before anyone adds them.",
+   "url": "https://x.com/ericzakariasson/status/2123102642704675241",
+   "also_fits": [],
+   "seq": 567,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-11-18-greg-isenberg-build-a-1-person-media-machine-with-grok-bot",
+   "beat": "grok-bot",
+   "date": "2026-11-18",
+   "title": "Greg Isenberg: Build a 1 Person Media Machine With Grok Bot",
+   "author": "Greg Isenberg (YouTube)",
+   "summary": "Marketing: Greg Isenberg's video builds a content team from bots that research topics, draft posts and repurpose material across channels. It shows how much of a content calendar one person can run with bots, which is relevant if Etherealize marketing asks for help.",
+   "url": "https://www.youtube.com/watch?v=vKobP6DkC1E",
+   "also_fits": [],
+   "seq": 603,
+   "backfill": "2026-12-08"
   },
   {
    "id": "2026-11-17-netrovert-running-11-grok-bot-agents-on-one-shared-setup",
@@ -5145,6 +6082,20 @@
    "seq": 122
   },
   {
+   "id": "2026-11-14-lauren-tan-at-ai-engineer-all-code-is-slop-except-mine",
+   "beat": "grok-bot",
+   "date": "2026-11-14",
+   "title": "Lauren Tan at AI Engineer: All Code Is Slop (Except Mine)",
+   "author": "Lauren Tan (SpaceXSI)",
+   "summary": "Engineering: Lauren Tan's AI Engineer talk covers how her SpaceXSI team uses agents for code review and code quality at a pace of about 11,000 pull requests in a month. It is the best public account of how the Grok Bot team runs agentic engineering internally (also fits the Agentic Engineering beat).",
+   "url": "https://www.youtube.com/watch?v=O_zcc6Xl12g",
+   "also_fits": [
+    "agentic-engineering"
+   ],
+   "seq": 623,
+   "backfill": "2026-12-08"
+  },
+  {
    "id": "2026-11-13-all-code-is-slop-except-mine",
    "beat": "agentic-engineering",
    "date": "2026-11-13",
@@ -5485,6 +6436,31 @@
    "seq": 244
   },
   {
+   "id": "2026-11-13-grok-bot-1-1-0-changelog-team-bot-connectors-can-use-each-pe",
+   "beat": "grok-bot",
+   "date": "2026-11-13",
+   "title": "Grok Bot 1.1.0 changelog: Team Bot connectors can use each person's account, the sharer's account, or the Bot's own",
+   "author": "SpaceXSI (Grok Bot changelog)",
+   "summary": "Grok Bot 1.1.0 lets each connector on a Team Bot run on the individual user's account, the account of the person who shared the Bot, or the Bot's own account, and it also adds X drafts, listen-only meeting joins for large or external calls, full Google Drive editing, and 1Password in the @ menu. Per-connector account choice decides whose Gmail, Drive or Slack identity a shared Etherealize bot acts as, so it is the first thing to settle when you set up a shared bot.",
+   "url": "https://x.ai/changelog/bot",
+   "also_fits": [],
+   "seq": 563,
+   "backfill": "2026-12-08",
+   "allow_same_url": true
+  },
+  {
+   "id": "2026-11-13-grok-bot-docs-now-answer-questions-in-place",
+   "beat": "grok-bot",
+   "date": "2026-11-13",
+   "title": "Grok Bot docs now answer questions in place",
+   "author": "Eric Zakariasson",
+   "summary": "Eric Zakariasson announced that you can ask questions directly inside the Grok Bot docs and get answers drawn from them. It gives teammates you onboard a self-serve way to get setup questions answered before they bring them to you.",
+   "url": "https://x.com/ericzakariasson/status/2121294195843629360",
+   "also_fits": [],
+   "seq": 568,
+   "backfill": "2026-12-08"
+  },
+  {
    "id": "2026-11-12-introducing-grok-bot-1-0",
    "beat": "grok-bot",
    "date": "2026-11-12",
@@ -5608,6 +6584,18 @@
     "agentic-engineering"
    ],
    "seq": 84
+  },
+  {
+   "id": "2026-11-12-grok-bot-supports-links-that-open-a-chat-with-a-message-alre",
+   "beat": "grok-bot",
+   "date": "2026-11-12",
+   "title": "Grok Bot supports links that open a chat with a message already filled in",
+   "author": "Eric Zakariasson",
+   "summary": "Eric Zakariasson announced prefilled message links, which open Grok Bot with a prompt already typed so the reader only has to send it. You could put these links in onboarding docs or Slack posts so people start from a tested prompt instead of a blank box.",
+   "url": "https://x.com/ericzakariasson/status/2120959534537871653",
+   "also_fits": [],
+   "seq": 569,
+   "backfill": "2026-12-08"
   },
   {
    "id": "2026-11-11-configuration-based-sandbox-escape-cbse-in-ai-coding-tools",
@@ -5809,6 +6797,30 @@
    "url": "https://docs.x.ai/x-subscription/grok-bot",
    "also_fits": [],
    "seq": 73
+  },
+  {
+   "id": "2026-11-11-michael-fenech-five-instructions-to-give-your-chief-of-staff",
+   "beat": "grok-bot",
+   "date": "2026-11-11",
+   "title": "Michael Fenech: five instructions to give your Chief of Staff bot",
+   "author": "Michael Fenech",
+   "summary": "Tips: Michael Fenech shares five copy-paste instructions for a Chief of Staff bot, starting with having it find five recurring jobs that could start from an event trigger and turning finished work into reusable skills, each ending with \"don't activate anything without my approval.\" The prompts are a ready-made onboarding exercise for teammates who have one bot and don't know what to do next.",
+   "url": "https://x.com/Michael_Fenech_/status/2120544832254837202",
+   "also_fits": [],
+   "seq": 576,
+   "backfill": "2026-12-08"
+  },
+  {
+   "id": "2026-11-11-gojiberry-open-sources-a-13-agent-sales-team-that-runs-insid",
+   "beat": "grok-bot",
+   "date": "2026-11-11",
+   "title": "Gojiberry open-sources a 13-agent sales team that runs inside Grok Bot",
+   "author": "Dylan Txa (Gojiberry)",
+   "summary": "Sales/BD: Dylan Txa says Gojiberry open-sourced 13 sales agents running in Grok Bot through its MCP server, from a signal hunter and ICP analyst to reply, follow-up and meeting-qualifier agents. The role breakdown is a useful reference for splitting a BD pipeline into bots, though it is also a vendor pitch.",
+   "url": "https://x.com/Dylan_txa_/status/2120536558226837984",
+   "also_fits": [],
+   "seq": 613,
+   "backfill": "2026-12-08"
   },
   {
    "id": "2026-11-10-introducing-alphaproof-code-verifying-complex-software-at-de",
@@ -6162,6 +7174,18 @@
    "url": "https://openclaw.ai/blog/shattering-silos-with-openclaw-multiplayer",
    "also_fits": [],
    "seq": 43
+  },
+  {
+   "id": "2026-11-09-larsen-cundric-grok-bot-as-a-personal-brand-manager-that-ana",
+   "beat": "grok-bot",
+   "date": "2026-11-09",
+   "title": "Larsen Cundric: Grok Bot as a personal brand manager that analyzed 16,694 followers",
+   "author": "Larsen Cundric",
+   "summary": "Marketing: Larsen Cundric says his brand bot analyzed 16,694 followers and 470 past posts and found his newest 1,000 followers include fewer founders (12% vs 18%) and developers (11% vs 15%), while he still writes and publishes everything himself. The same analysis could run on Etherealize's company X account to check whether new followers are the institutional audience you want.",
+   "url": "https://x.com/larsencc/status/2119604029148025279",
+   "also_fits": [],
+   "seq": 604,
+   "backfill": "2026-12-08"
   },
   {
    "id": "2026-11-06-to-innovate-faster-bny-upskills-100-of-staff-on-eliza-powere",
