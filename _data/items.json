@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-07T16:26:18-06:00",
+ "updated": "2026-12-08T07:38:48-06:00",
  "issues": [
+  {
+   "beat": "grok-bot",
+   "date": "2026-12-08",
+   "summary": "Grok Build agents became multiplayer by default on December 7, so a team can tag @Build in Slack, Teams, Linear, Jira or GitHub and steer one agent together, each person using their own permissions. The same day the Grok Bot account announced that Pages can be edited by leaving comments and can pull live data from connected apps, features that shipped in the 1.7.0 changelog but had not been announced until now. Also in this issue: Notion, OpenAI, Microsoft and NVIDIA started the Interoperable Context working group to make skills, plugins, instructions and knowledge bases portable between agents, and WhatsApp's help center now documents a Settings > Agents menu that connects up to five of your own agents by API key."
+  },
   {
    "beat": "grok-bot",
    "date": "2026-12-07",
@@ -393,6 +398,55 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-08-grok-build-agents-are-now-multiplayer-by-default",
+   "beat": "grok-bot",
+   "date": "2026-12-08",
+   "title": "Grok Build agents are now multiplayer by default",
+   "author": "Grok Build (SpaceXAI), with Matt Palmer and Lauren Tan",
+   "summary": "Grok Build announced on December 7 that you can tag @Build in Slack, Microsoft Teams, Linear, Jira or GitHub and teammates can steer the same running agent, which posts live progress and asks the right person for sign-ins and approvals in the thread. Matt Palmer says the agent now runs as a service account instead of on the requester's personal account, and that a teammate who jumps in steers it with their own permissions, MCPs, billing and PR credit; Lauren Tan says SpaceXAI rewrote all of Cursor in one multiplayer project with 28 people in one chat over 69 days. The service-account change and per-person permissions are the details to check before you let more of the Etherealize team call a coding agent from Slack, and Tan's 28-person project is the first public number on how big a shared agent thread can get (this also fits the Swarms and AI-Assisted Engineering beats).",
+   "url": "https://x.com/build/status/2130018821020987417",
+   "also_fits": [
+    "swarms",
+    "ai-assisted-engineering"
+   ],
+   "seq": 551
+  },
+  {
+   "id": "2026-12-08-grok-bot-pages-can-now-be-edited-from-comments-and-pull-live",
+   "beat": "grok-bot",
+   "date": "2026-12-08",
+   "title": "Grok Bot Pages can now be edited from comments and pull live data",
+   "author": "Grok Bot (SpaceXAI)",
+   "summary": "The Grok Bot account announced on December 7 that you can comment on any part of a report, memo or dashboard Page and the Bot changes that spot, and that Pages pull live data from connected apps each time they open; the 1.7.0 changelog adds that each viewer sees their own data from their own apps, that Page buttons can run a Bot's routines or take a confirmed action in a connected app, that a Page asks once per app the first time it reads or acts, and that Pages are now on Enterprise teams. A single shared Page that shows each person their own numbers and has buttons that kick off routines is a team dashboard you could build once for Etherealize instead of one per person.",
+   "url": "https://x.com/bot/status/2130059351486570836",
+   "also_fits": [],
+   "seq": 552
+  },
+  {
+   "id": "2026-12-08-notion-openai-microsoft-and-nvidia-start-the-interoperable-c",
+   "beat": "grok-bot",
+   "date": "2026-12-08",
+   "title": "Notion, OpenAI, Microsoft and NVIDIA start the Interoperable Context working group",
+   "author": "Interoperable Context working group (Notion, OpenAI, Microsoft, NVIDIA)",
+   "summary": "In a public letter dated December 7, the four companies commit to adopting and extending standards such as MCP, AGENTS.md, Agent Skills and Agent Plugins so that knowledge bases, skills, plugins, instructions and agent-made documents can move between agents, while saying chat histories, memories and personalization can stay private to each platform; Notion's Ivan Zhao says the group is open to anyone building in AI. SpaceXAI, Anthropic and Google are not listed as collaborators on the site, and there is no new spec or date yet, but if it produces anything, the skills and instructions you write for Grok Bot are the part most likely to become portable (this also fits the Agents beat).",
+   "url": "https://interoperable-context.org/en/letter",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 553
+  },
+  {
+   "id": "2026-12-08-whatsapp-documents-a-settings-agents-menu-for-connecting-you",
+   "beat": "grok-bot",
+   "date": "2026-12-08",
+   "title": "WhatsApp documents a Settings > Agents menu for connecting your own agents",
+   "author": "WhatsApp (Meta)",
+   "summary": "WhatsApp's help center describes adding up to five third-party agents from Settings > Agents, each getting an API key you paste into the service that runs the agent; the agent only sees its own one-to-one chat, can't join groups, and WhatsApp says these chats are not end-to-end encrypted because a Meta service handles them, with the feature still limited to some countries. Grok Bot users have started bridging their Bots into WhatsApp with these keys, so if anyone at Etherealize asks to do that, the help page is where to point them on the encryption and key-handling tradeoffs.",
+   "url": "https://faq.whatsapp.com/1022679690578731",
+   "also_fits": [],
+   "seq": 554
+  },
   {
    "id": "2026-12-07-spacexsi-opens-grok-university-in-beta",
    "beat": "grok-bot",
