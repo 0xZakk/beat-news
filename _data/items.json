@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-08T07:38:48-06:00",
+ "updated": "2026-12-08T09:32:52-06:00",
  "issues": [
   {
    "beat": "grok-bot",
    "date": "2026-12-08",
    "summary": "Grok Build agents became multiplayer by default on December 7, so a team can tag @Build in Slack, Teams, Linear, Jira or GitHub and steer one agent together, each person using their own permissions. The same day the Grok Bot account announced that Pages can be edited by leaving comments and can pull live data from connected apps, features that shipped in the 1.7.0 changelog but had not been announced until now. Also in this issue: Notion, OpenAI, Microsoft and NVIDIA started the Interoperable Context working group to make skills, plugins, instructions and knowledge bases portable between agents, and WhatsApp's help center now documents a Settings > Agents menu that connects up to five of your own agents by API key."
+  },
+  {
+   "beat": "formal-verification",
+   "date": "2026-12-08",
+   "summary": "This week's formal verification issue has two Lean projects that prove things about real code rather than a model of it: Tacit Research's agent that rewrites hot Arm64 functions and proves each rewrite equivalent, and José Valim's Lynx for Erlang and Elixir. It also covers TanStack Oracles, a property- and model-based testing framework for checking agent-written code; Daniel Kang's Confine, which formally verifies that an LLM inference service keeps no user data; Christoph Treude's argument for reviewing the checks instead of the code; SkillCFI, which compiles agent skills into enforceable contracts; and warpspec, a GPU TLA+ model checker."
   },
   {
    "beat": "grok-bot",
@@ -446,6 +451,91 @@
    "url": "https://faq.whatsapp.com/1022679690578731",
    "also_fits": [],
    "seq": 554
+  },
+  {
+   "id": "2026-12-08-optimizing-beyond-the-compiler-with-kernel-checked-equivalen",
+   "beat": "formal-verification",
+   "date": "2026-12-08",
+   "title": "Optimizing beyond the compiler with kernel-checked equivalence proofs",
+   "author": "Tacit Research",
+   "summary": "Tacit Research built an agent that rewrites the hottest functions in a compiled program and proves in Lean that the new Arm64 machine code behaves the same as the original, with Lean's kernel, a byte check, and a proved constant-time checker accepting the patch automatically; Tacit reports a 1.33x average speedup on unzip, ICU, and libsignal. It is a working example of letting an agent change code however it wants as long as a fixed, human-approved statement is proved.",
+   "url": "https://tacitresearch.com/blog/proved-faster-machine-code/",
+   "also_fits": [],
+   "seq": 555
+  },
+  {
+   "id": "2026-12-08-formally-verifying-erlang-elixir-programs-with-embedded-lean",
+   "beat": "formal-verification",
+   "date": "2026-12-08",
+   "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs (Lynx)",
+   "author": "José Valim, Dashbit",
+   "summary": "Lynx lets you write laws in plain Erlang or Elixir, translates the code they cover into a Lean model of the Erlang runtime, and has Lean's kernel check proofs about the actual program; Valim recommends humans review the laws and agents write the proofs, and Lynx rejects sorry, native_decide, and extra axioms. It is a clear split of who does what when agents write proofs, and Valim is direct that a vacuous law can still pass.",
+   "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
+   "also_fits": [],
+   "seq": 556
+  },
+  {
+   "id": "2026-12-08-introducing-tanstack-oracles",
+   "beat": "formal-verification",
+   "date": "2026-12-08",
+   "title": "Introducing TanStack Oracles",
+   "author": "Kyle Mathews, TanStack",
+   "summary": "TanStack Oracles is an early-preview open-source framework that combines property-based testing, model-based testing, fuzzing, and mutation testing so coding agents can check implementations against laws you write; Mathews says he ran it on more than 100 repositories and it found bugs in every one. It is the most practical way this week to give agents a behavioral oracle in TypeScript without a proof assistant.",
+   "url": "https://tanstack.com/blog/introducing-tanstack-oracles",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 557
+  },
+  {
+   "id": "2026-12-08-formally-verified-zdr-ai-inference-confine",
+   "beat": "formal-verification",
+   "date": "2026-12-08",
+   "title": "Formally Verified ZDR AI Inference (Confine)",
+   "author": "Daniel Kang, with Intrinsic Technologies",
+   "summary": "Kang's Confine framework pairs formal verification with trusted execution environments to prove that an LLM inference service only accepts and returns user data through approved channels and serves a specific model; prototypes cover Qwen3-0.6B inference and an unmodified llama2.c that cannot create, modify, or delete files. It is a concrete route to proving zero-data-retention claims instead of taking a vendor's contract on trust.",
+   "url": "https://ddkang.substack.com/p/formally-verified-zdr-ai-inference",
+   "also_fits": [
+    "ai-security"
+   ],
+   "seq": 558
+  },
+  {
+   "id": "2026-12-08-software-engineering-after-human-comprehension-review-the-ch",
+   "beat": "formal-verification",
+   "date": "2026-12-08",
+   "title": "Software Engineering After Human Comprehension? Review the Checks Instead of Code",
+   "author": "Christoph Treude",
+   "summary": "Treude argues that agent-written code should be accepted on independently established verification criteria, with humans reviewing only changes to specifications and verification mechanisms or changes outside pre-authorized classes, which he calls review by exception. It gives a name and a structure to the review policy question that comes up whenever agents write more code than people can read.",
+   "url": "https://arxiv.org/abs/2612.01434",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 559
+  },
+  {
+   "id": "2026-12-08-control-flow-integrity-for-agent-skills-skillcfi",
+   "beat": "formal-verification",
+   "date": "2026-12-08",
+   "title": "Control-Flow Integrity for Agent Skills (SkillCFI)",
+   "author": "Bonan Ruan, Yuhao Sun, Jiahao Liu, Qixiao Lin, Jian Mao, Zhenkai Liang",
+   "summary": "SkillCFI compiles a procedural agent skill into agent instructions plus an executable contract, and a deterministic runtime enforcer admits tool calls only on trusted evidence; the authors report it blocked all 240 injected violations across 770 sessions at about 2% of task time, and accepted none of 53 public skills as written. It shows how to make a skill's required steps enforceable rather than advisory.",
+   "url": "https://arxiv.org/abs/2611.24185",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 560
+  },
+  {
+   "id": "2026-12-08-tla-model-checking-4-600x-faster-on-a-gpu-warpspec",
+   "beat": "formal-verification",
+   "date": "2026-12-08",
+   "title": "TLA+ model checking 4,600x faster on a GPU (warpspec)",
+   "author": "Praveen Perera",
+   "summary": "Perera's open-source warpspec compiles a TLA+ spec and config into a bit-packed Rust state machine and searches it on an NVIDIA GPU or all CPU cores, matching TLC's state counts and checking PaxosCommit in 3.65 seconds versus TLC's 4 hours 40 minutes on his benchmark; GPU mode is safety-only for now. Faster checking makes it realistic to run TLA+ checks inside an agent's loop.",
+   "url": "https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/",
+   "also_fits": [],
+   "seq": 561
   },
   {
    "id": "2026-12-07-spacexsi-opens-grok-university-in-beta",
