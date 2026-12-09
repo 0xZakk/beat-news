@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:33:58-06:00",
+ "updated": "2026-12-09T09:31:37-06:00",
  "issues": [
   {
    "beat": "grok-bot",
@@ -10,6 +10,11 @@
    "beat": "ai-enablement",
    "date": "2026-12-09",
    "summary": "Three finance rollouts and three surveys. Woori Bank put all of its AI risk review into one governance system ahead of launching 127 agent tasks this month; OCBC published training numbers that separate self-reported hours saved from projected ones; and Bank Indonesia described running a 300-person internal AI community. PwC, EY and Gartner each released December research on where AI spend turns into results, why senior leaders now trade speed for control, and why a third of companies are still stuck at pilots."
+  },
+  {
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-09",
+   "summary": "This issue covers Anthropic's write-up on how the Claude Code team decides which pull requests need a human (Claude Approvals, in beta), GitHub's Copilot Fusion going generally available with per-turn model routing, Google doubling Gemini 4 Carbon prices with Argon requests moving to Carbon on Dec 15 and Flash doubling on Jan 1, the MergeReady-Bench preprint showing most test-passing agent patches aren't merge-ready, Codacy's account of rebuilding its AI reviewer against its own missed bugs, Codex CLI 0.173 letting PreToolUse hooks block tool calls, and Langfuse's open beta for scoring whole agent traces."
   },
   {
    "beat": "grok-bot",
@@ -735,6 +740,89 @@
    "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-08-gartner-says-35-percent-of-organizations-remain-locked-in-the-ai-pilot-phase",
    "also_fits": [],
    "seq": 673
+  },
+  {
+   "id": "2026-12-09-anthropic-explains-how-the-claude-code-team-decides-which-pu",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-09",
+   "title": "Anthropic explains how the Claude Code team decides which pull requests need a human reviewer",
+   "author": "Anthropic (Mohamed Hegazy, claude.dev blog)",
+   "summary": "Hegazy writes that as PRs for Claude Code and the Claude apps doubled about every 45 days, the team built Claude Approvals (now in beta), a deterministic policy layer that uses change classifiers and Code Review signals to route low-risk changes to one human or none, and tuned Code Review against an eval built from a year of incidents, reverts, fix-forwards and failed canaries until it caught close to 80% of real incidents. The useful part for you is the method, not the product: build your review eval from production outcomes instead of review comments, keep billing, credentials and user-data paths on mandatory human review, and test any auto-approve classifier on last year's PRs before turning it on.",
+   "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+   "also_fits": [
+    "agentic-engineering"
+   ],
+   "seq": 674
+  },
+  {
+   "id": "2026-12-09-github-makes-copilot-fusion-generally-available-routing-each",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-09",
+   "title": "GitHub makes Copilot Fusion generally available, routing each agent turn to different models and workflows",
+   "author": "GitHub",
+   "summary": "GitHub says Copilot Fusion, which grew out of the Project HydraFusion preview, picks a plan for every turn (a single model, a cascade where a cheap model drafts and a judge escalates scores below 3 of 5, or a draft reviewed by up to three critics from another model family), and that Fusion Max ranks first on the Artificial Analysis Coding Agent Index at about a third of the cost per task of Claude Code with Opus 5.5 (max). It is available on all Copilot plans with Standard, High and Max effort levels, so it is a direct cost comparison point for whatever coding agent seats you pay for, and the cascade and critique patterns are worth copying in our own routines.",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "also_fits": [
+    "swarms"
+   ],
+   "seq": 675
+  },
+  {
+   "id": "2026-12-09-google-doubles-gemini-4-carbon-and-argon-api-prices-moves-ar",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-09",
+   "title": "Google doubles Gemini 4 Carbon and Argon API prices, moves Argon traffic to Carbon on Dec 15, and doubles Flash on Jan 1",
+   "author": "Google (Gemini API pricing page); reported by The Register",
+   "summary": "Google's pricing page now lists Gemini 4 Carbon at $4 input and $20 output per million tokens, which The Register reports is double the introductory $2 and $10 that ended Dec 1, says requests to gemini-4-argon will route to Carbon at Carbon rates from Dec 15, and lists Gemini 3.8 Flash going from $0.75 and $3.75 to $1.50 and $7.50 on Jan 1, 2027. If any of our tools or routines call Gemini, the Flash change is the one to budget for, and anything pinned to Argon will quietly switch models next week.",
+   "url": "https://ai.google.dev/gemini-api/docs/pricing",
+   "also_fits": [],
+   "seq": 676
+  },
+  {
+   "id": "2026-12-09-mergeready-bench-finds-most-coding-agent-patches-that-pass-t",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-09",
+   "title": "MergeReady-Bench finds most coding agent patches that pass tests still aren't ready to merge",
+   "author": "RELAI.ai (arXiv 2612.02506)",
+   "summary": "The authors graded six agents (three models each in Claude Code and Codex) on 50 tasks from real pull requests and report that of 900 attempts, 400 passed the tests but only 172 also passed the repo's checks and a review judge, that a 13-fold spread in cost per attempt didn't change merge-ready rates much (11% to 26%), and that adding a bug-fixing workflow file and a read-only reviewer subagent raised Claude Code with Opus 5.5 from 23% to 49% merge-ready on seven Vue tasks. It gives you numbers for the argument that a reviewer subagent and repo-specific workflow files matter more than paying for the most expensive model.",
+   "url": "https://arxiv.org/abs/2612.02506",
+   "also_fits": [],
+   "seq": 677
+  },
+  {
+   "id": "2026-12-09-codacy-rebuilds-its-ai-reviewer-after-it-caught-none-of-24-b",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-09",
+   "title": "Codacy rebuilds its AI reviewer after it caught none of 24 bugs its engineers had found",
+   "author": "Codacy (Alejandro Rizzo)",
+   "summary": "Codacy says its AI Reviewer missed all 24 real problems that engineers had caught in 30 of its own pull requests, so it changed the reviewer to read the linked Jira or Linear ticket, AGENTS.md and CLAUDE.md, past review comments and related code outside the diff, and reports about 70% better precision and 15% better recall on its test bench. It is a clear, small-scale recipe for testing any AI reviewer you adopt: take merged PRs where a human caught a real bug and see whether the tool finds the same bug.",
+   "url": "https://blog.codacy.com/our-ai-reviewer-was-missing-bugs-that-mattered-so-we-rebuilt-it",
+   "also_fits": [],
+   "seq": 678
+  },
+  {
+   "id": "2026-12-09-codex-cli-0-173-lets-a-failed-pretooluse-hook-block-the-tool",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-09",
+   "title": "Codex CLI 0.173 lets a failed PreToolUse hook block the tool call",
+   "author": "OpenAI (openai/codex release rust-v0.173.0)",
+   "summary": "The Dec 2 release notes say synchronous command and MCP tool hooks can now set onFailure to block, so a failed PreToolUse check stops the tool from running, and running threads pick up updated approval requirements and Guardian policies when configuration reloads. Since you have Codex admin access, this is the setting that makes a hook an actual guardrail rather than a warning, and it brings Codex closer to how Claude Code hooks already work.",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+   "also_fits": [],
+   "seq": 679
+  },
+  {
+   "id": "2026-12-09-langfuse-opens-a-beta-for-scoring-whole-agent-traces",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-09",
+   "title": "Langfuse opens a beta for scoring whole agent traces",
+   "author": "Langfuse",
+   "summary": "Langfuse's Dec 4 changelog says LLM-as-a-judge, decision-model and code evaluators can now read every message in a trace, including tool calls and results, to score whether the agent solved the task, check that a required step happened, or label how the trace ended (answered, escalated, refused). That is the shape of eval you need for multi-step agents and routines, where judging only the final reply misses the step that went wrong.",
+   "url": "https://langfuse.com/changelog/2026-12-04-trace-evaluations-beta",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 680
   },
   {
    "id": "2026-12-08-grok-build-agents-are-now-multiplayer-by-default",
