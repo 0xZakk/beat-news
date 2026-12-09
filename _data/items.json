@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-09T07:50:14-06:00",
+ "updated": "2026-12-09T08:33:58-06:00",
  "issues": [
   {
    "beat": "grok-bot",
    "date": "2026-12-09",
    "summary": "News: Grok Bot 1.9.0 (in-chat cart, Team Bot-to-Team Bot replies capped at 20 messages, trusted CA certificates) and Grok Build's Post-Quantum Upgrade Project. Using Grok Bot well: a beginner's guide from Kiara at SpaceXSI, a verified warning about Team Bots that share the builder's own logins, four YouTube walkthroughs (Sabrina Ramonov, Alex Finn, RoboNuggets, Brock Mesarich), the official guides page now sorted by team, a five-bot chief-of-staff build, a failure log from a bot persona that runs on Grok Bot, and a Team Bot that scans decks for secrets before sending. By function: sales and BD (SpaceXSI's Account Intel, Quote and Deal Team Bots; the Clay guide), customer support (IncidentWatch and IncidentSweep), product (the Linear guide), leadership (a Friday status-update bot) and marketing (Matt Palmer's 3D video workflow saved as a skill). Competing assistants: Hermes Agent 1.0, Notion Custom Blocks, and Microsoft's guidance on building and sharing Copilot Cowork skills."
+  },
+  {
+   "beat": "ai-enablement",
+   "date": "2026-12-09",
+   "summary": "Three finance rollouts and three surveys. Woori Bank put all of its AI risk review into one governance system ahead of launching 127 agent tasks this month; OCBC published training numbers that separate self-reported hours saved from projected ones; and Bank Indonesia described running a 300-person internal AI community. PwC, EY and Gartner each released December research on where AI spend turns into results, why senior leaders now trade speed for control, and why a third of companies are still stuck at pilots."
   },
   {
    "beat": "grok-bot",
@@ -660,6 +665,76 @@
     "ai-enablement"
    ],
    "seq": 667
+  },
+  {
+   "id": "2026-12-09-woori-bank-builds-one-ai-governance-system-before-launching",
+   "beat": "ai-enablement",
+   "date": "2026-12-09",
+   "title": "Woori Bank builds one AI governance system before launching 127 AI agent tasks this month",
+   "author": "Smart Today (Lee Tae-yun), reporting Woori Bank's Dec 8 announcement",
+   "summary": "Woori Bank said on Dec 8 it moved AI risk assessment, validation and approval, and in-production checks, which each department used to handle separately, into a single integrated AI governance system, and that its December agent launch grew from 97 to 127 tasks as use cases were broken down during design. It is a concrete example of a bank building the review process before the agents ship, which is the order Zakk would want for agent rollouts in a regulated credit business.",
+   "url": "https://www.smarttoday.co.kr/ko-kr/articles/114410",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 668
+  },
+  {
+   "id": "2026-12-09-ocbc-reports-copilot-training-results-and-aims-for-ai-litera",
+   "beat": "ai-enablement",
+   "date": "2026-12-09",
+   "title": "OCBC reports Copilot training results and aims for AI literacy for all Singapore staff by 2028",
+   "author": "OCBC, in a CNA Brand Studio piece with NTUC LearningHub",
+   "summary": "OCBC says more than 600 employees went through its use-case-based Microsoft Copilot Chat Applied sessions and reported more than 47,200 hours saved, while an agentic workflow course produced 21 implementation plans projecting 3,200 hours a year, which OCBC labels as projections rather than realized gains. The bank's point that staff already had Copilot but did not know where to use it, and its habit of keeping reported and projected savings separate, is a good model for how Zakk runs and reports Etherealize's tool sessions; note this is a sponsored piece.",
+   "url": "https://www.channelnewsasia.com/advertorial/building-skills-and-confidence-ai-enabled-workplace-6457426",
+   "also_fits": [],
+   "seq": 669
+  },
+  {
+   "id": "2026-12-09-bank-indonesia-on-prioritizing-100-ai-use-case-requests-and",
+   "beat": "ai-enablement",
+   "date": "2026-12-09",
+   "title": "Bank Indonesia on prioritizing 100+ AI use case requests and running a 300-person internal AI community",
+   "author": "AIBP ASEAN B2B Growth Podcast, with Irfan Sampe (Bank Indonesia) and Alexander Firdaus (Dell)",
+   "summary": "In this Dec 8 episode, Irfan Sampe of Bank Indonesia's Data Innovation and Digitalization Department describes the central bank's five-year AI roadmap, risk-based governance for AI use cases, how it ranked more than 100 requested use cases, and its internal AI community of more than 300 staff across head and regional offices. It shows how a conservative financial institution spreads AI building out of a central team through a champions network, which is the structure Zakk is trying to set up at a much smaller scale.",
+   "url": "https://aseanb2bgrowthpodcast.buzzsprout.com/1814652/episodes/20240386-bank-indonesia-s-defence-offence-playbook-building-an-ai-ready-data-foundation-for-trusted-scalable-ai",
+   "also_fits": [],
+   "seq": 670
+  },
+  {
+   "id": "2026-12-09-pwc-2027-ai-benchmarking-report-more-learning-budget-on-ai-s",
+   "beat": "ai-enablement",
+   "date": "2026-12-09",
+   "title": "PwC 2027 AI Benchmarking Report: more learning budget on AI skills tied to fewer failed AI projects",
+   "author": "PwC",
+   "summary": "PwC's Dec 3 benchmarking of S&P 500 companies plus a survey of 180 leaders found that companies spending 30% instead of 20% of their learning budget on AI skills saw initiatives derailed by skills gaps fall from 31.8% to 13.5%, and that finance was the function where AI unlocked the most capacity (35% at the median company). PwC says these are associations, not causation, but it gives Zakk an outside number for the case that training spend, not just licenses, is what makes AI projects stick.",
+   "url": "https://www.pwc.com/us/en/services/ai/ai-predictions/ai-benchmarking-2027.html",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 671
+  },
+  {
+   "id": "2026-12-09-ey-ai-pulse-survey-wave-6-senior-leaders-choose-security-dat",
+   "beat": "ai-enablement",
+   "date": "2026-12-09",
+   "title": "EY AI Pulse Survey wave 6: senior leaders choose security, data control and auditability over speed",
+   "author": "EY US",
+   "summary": "EY's Dec 8 survey of 504 US SVP-and-above decision-makers, financial services included, found 69% put security and compliance ahead of time-to-market and 85% see reliance on a single model vendor as a significant risk, while only 24% actually spent a quarter or more of their budget on AI against 48% who planned to. It is useful context when Zakk pitches tool choices to leadership, since peers are explicitly accepting slower rollouts in exchange for auditability and vendor options.",
+   "url": "https://www.ey.com/en_us/newsroom/2026/12/ey-survey-c-suites-prioritize-ai-trust-and-data-control-over-deployment-speed",
+   "also_fits": [],
+   "seq": 672
+  },
+  {
+   "id": "2026-12-09-gartner-survey-35-of-organizations-still-keep-ai-to-a-few-pr",
+   "beat": "ai-enablement",
+   "date": "2026-12-09",
+   "title": "Gartner survey: 35% of organizations still keep AI to a few production areas",
+   "author": "Gartner (Mark Margevicius)",
+   "summary": "Gartner's Dec 8 survey of 298 infrastructure and operations leaders found 35% restrict AI to a few production areas and 31% name the inability to show measurable value or ROI as the main barrier; Margevicius argues companies are scaling agents with processes designed for people. His recommendation to define decision rights for agents and measure decision speed and resilience, not only ROI, is a usable frame for how Zakk reports AI wins.",
+   "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-08-gartner-says-35-percent-of-organizations-remain-locked-in-the-ai-pilot-phase",
+   "also_fits": [],
+   "seq": 673
   },
   {
    "id": "2026-12-08-grok-build-agents-are-now-multiplayer-by-default",
