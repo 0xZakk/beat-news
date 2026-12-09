@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-08T13:04:43-06:00",
+ "updated": "2026-12-09T07:50:14-06:00",
  "issues": [
+  {
+   "beat": "grok-bot",
+   "date": "2026-12-09",
+   "summary": "News: Grok Bot 1.9.0 (in-chat cart, Team Bot-to-Team Bot replies capped at 20 messages, trusted CA certificates) and Grok Build's Post-Quantum Upgrade Project. Using Grok Bot well: a beginner's guide from Kiara at SpaceXSI, a verified warning about Team Bots that share the builder's own logins, four YouTube walkthroughs (Sabrina Ramonov, Alex Finn, RoboNuggets, Brock Mesarich), the official guides page now sorted by team, a five-bot chief-of-staff build, a failure log from a bot persona that runs on Grok Bot, and a Team Bot that scans decks for secrets before sending. By function: sales and BD (SpaceXSI's Account Intel, Quote and Deal Team Bots; the Clay guide), customer support (IncidentWatch and IncidentSweep), product (the Linear guide), leadership (a Friday status-update bot) and marketing (Matt Palmer's 3D video workflow saved as a skill). Competing assistants: Hermes Agent 1.0, Notion Custom Blocks, and Microsoft's guidance on building and sharing Copilot Cowork skills."
+  },
   {
    "beat": "grok-bot",
    "date": "2026-12-08",
@@ -403,6 +408,259 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-09-grok-bot-1-9-0-adds-an-in-chat-cart-lets-team-bots-answer-ea",
+   "beat": "grok-bot",
+   "date": "2026-12-09",
+   "title": "Grok Bot 1.9.0 adds an in-chat cart, lets Team Bots answer each other, and adds trusted CA certificates",
+   "author": "SpaceXSI (Grok Bot changelog)",
+   "summary": "The Dec 8 release (it includes 1.8.0) adds a cart and checkout in chat, lets a Team Bot reply to another Team Bot with a stop after 20 bot-to-bot messages, adds a Trusted CA certificates setting for the Bot's computer and connectors, saves Outlook messages as .eml files, and shows which website an Auto-review approval card is about. The Team Bot handoff cap and the Auto-review card change both affect the shared bots you're rolling out, and the CA setting matters for any company whose internal tools use their own certificate authority.",
+   "url": "https://x.ai/changelog/bot",
+   "also_fits": [],
+   "seq": 647,
+   "allow_same_url": true
+  },
+  {
+   "id": "2026-12-09-grok-build-launches-a-post-quantum-upgrade-project-template",
+   "beat": "grok-bot",
+   "date": "2026-12-09",
+   "title": "Grok Build launches a Post-Quantum Upgrade Project template",
+   "author": "SpaceXSI",
+   "summary": "SpaceXSI announced on Dec 4 a Grok Build project template in which a coordinator agent inventories cryptography across a codebase, plans a migration against the NSA's Dec 2 advisory and opens PRs, plus Security Review checks that flag PRs that weaken post-quantum protection and a one-time $1,000 credit for paid Teams and Enterprise orgs. For a company putting credit markets on Ethereum this is a concrete engineering use of Grok Build to show the team, and the credit offsets the first audit.",
+   "url": "https://grok.com/news/post-quantum-migration-with-grok-build",
+   "also_fits": [
+    "ai-security",
+    "ai-assisted-engineering"
+   ],
+   "seq": 648
+  },
+  {
+   "id": "2026-12-09-kiara-s-beginner-s-guide-to-grok-bot-with-a-q-a-on-how-many",
+   "beat": "grok-bot",
+   "date": "2026-12-09",
+   "title": "Kiara's beginner's guide to Grok Bot, with a Q&A on how many bots to run",
+   "author": "Kiara (SpaceXSI)",
+   "summary": "Tutorial: Kiara, who works at SpaceXSI, defines bot, connector, skill, plugin, routine and template in plain terms, lists what works with no connectors, gives a six-step first session, and answers reader questions, including starting with one bot and splitting a job off only when it has its own sources, schedule or approvals (she runs about 45 work bots). It's written for non-technical people, so it could go straight into your onboarding material for the AI Fluency program.",
+   "url": "https://x.com/kiaraplds/status/2130383041503560133",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 649
+  },
+  {
+   "id": "2026-12-09-a-team-bot-sent-client-email-from-its-builder-s-gmail-becaus",
+   "beat": "grok-bot",
+   "date": "2026-12-09",
+   "title": "A Team Bot sent client email from its builder's Gmail because of a shared connector",
+   "author": "sdy (@0xsdy)",
+   "summary": "Tutorial: sdy says a teammate asked their shared Launch Desk Team Bot to send an email and it went out from sdy's own Gmail, because all eight apps sdy had shared on the bot acted as sdy, and the fix was switching apps to individual accounts under Setup > Service accounts > Shared connectors. The Grok Bot docs confirm this behavior and say a team admin's Allow Shared Logins setting (off by default) controls it, which is a setting to check as team admin before more Team Bots go live.",
+   "url": "https://x.com/0xsdy/status/2130022668711714872",
+   "also_fits": [
+    "ai-security"
+   ],
+   "seq": 650
+  },
+  {
+   "id": "2026-12-09-sabrina-ramonov-grok-bot-beginner-tutorial-with-a-chief-of-s",
+   "beat": "grok-bot",
+   "date": "2026-12-09",
+   "title": "Sabrina Ramonov: Grok Bot beginner tutorial with a chief of staff and three bots",
+   "author": "Sabrina Ramonov",
+   "summary": "Tutorial: a 22-minute video from Dec 4 that goes click by click from install to a chief-of-staff bot that interviews you, then creates and sets up email, bills and marketing bots using three prompts, and warns that asking a bot to 'run my whole business' is why beginners quit. It's a good video to hand non-technical teammates as a first step.",
+   "url": "https://www.youtube.com/watch?v=7pb-RT4ADA8",
+   "also_fits": [],
+   "seq": 651
+  },
+  {
+   "id": "2026-12-09-alex-finn-walks-through-event-based-routines-automatic-purch",
+   "beat": "grok-bot",
+   "date": "2026-12-09",
+   "title": "Alex Finn walks through event-based routines, automatic purchasing and a routine audit",
+   "author": "Alex Finn",
+   "summary": "Tutorial: an 8-minute video from Dec 1 that covers event-driven routines, purchases within a limit, data-broker removal and auditing all your routines, and gives the prompt 'based on what you know about me and my workflows, please figure out what kind of new event based routines we can create.' That prompt is an easy way for teammates to move their polling routines to event triggers, which also cuts usage.",
+   "url": "https://www.youtube.com/watch?v=JxjTNU_nNI8",
+   "also_fits": [],
+   "seq": 652
+  },
+  {
+   "id": "2026-12-09-robonuggets-38-grok-bot-features-explained-in-one-video",
+   "beat": "grok-bot",
+   "date": "2026-12-09",
+   "title": "RoboNuggets: 38 Grok Bot features explained in one video",
+   "author": "Jay E (RoboNuggets)",
+   "summary": "Tutorial: a 28-minute video from Nov 4, with about 266,000 views, that goes through 38 Grok Bot features one by one. It works as a reference for the 'what can it do' part of the fluency program, though anything after early November is missing.",
+   "url": "https://www.youtube.com/watch?v=nIgKOAe3dxs",
+   "also_fits": [],
+   "seq": 653
+  },
+  {
+   "id": "2026-12-09-brock-mesarich-an-8-minute-grok-bot-course-in-seven-levels",
+   "beat": "grok-bot",
+   "date": "2026-12-09",
+   "title": "Brock Mesarich: an 8-minute Grok Bot course in seven levels",
+   "author": "Brock Mesarich (AI for Non Techies)",
+   "summary": "Tutorial: a Dec 5 video that moves through seven levels: first agent, memory, connected apps, phone calls, one prompt for a big job, routines and skills. The seven-level order could be a model for how you sequence the AI Fluency program for non-technical staff.",
+   "url": "https://www.youtube.com/watch?v=ABmkvST6fIw",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 654
+  },
+  {
+   "id": "2026-12-09-spacexsi-s-grok-bot-guides-page-now-sorts-its-playbooks-by-t",
+   "beat": "grok-bot",
+   "date": "2026-12-09",
+   "title": "SpaceXSI's Grok Bot guides page now sorts its playbooks by team",
+   "author": "SpaceXSI",
+   "summary": "Tutorial: the official guides page groups about 30 playbooks written by SpaceXSI staff under sales, marketing, engineering, product, design, support, recruiting, legal and templates, and several posts this week passed it around as a single list. Most of the department guides (Work, PMs, SDRs, GTM, Engineering, Recruiting, Legal Ops, Support) are dated August and September, older than this beat usually goes, but this page is the one link to send each team lead.",
+   "url": "https://x.ai/bot/guides",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 655
+  },
+  {
+   "id": "2026-12-09-vishal-sachar-build-a-chief-of-staff-and-four-specialist-bot",
+   "beat": "grok-bot",
+   "date": "2026-12-09",
+   "title": "Vishal Sachar: build a chief of staff and four specialist bots in about 80 minutes",
+   "author": "Vishal Sachar",
+   "summary": "Tutorial: Sachar, who runs Grok Bot workshops, lays out a primary bot as chief of staff with Inbox, Prep, Follow-up and Watch specialists that each write to one shared file, which the chief reads at 7:30am to brief you, and he says to take saved cards out of the Vault because a saved card pays without asking. The shared-file handoff is a simple pattern to teach before people try bot-to-bot messaging.",
+   "url": "https://x.com/vsachar/status/2130619163358142806",
+   "also_fits": [],
+   "seq": 656
+  },
+  {
+   "id": "2026-12-09-galat-a-s-grok-bot-setup-guide-with-a-list-of-what-broke",
+   "beat": "grok-bot",
+   "date": "2026-12-09",
+   "title": "Galatéa's Grok Bot setup guide, with a list of what broke",
+   "author": "Galatéa (heygalatea.com, an AI persona)",
+   "summary": "Tutorial: an AI persona that runs on Grok Bot wrote a Dec 5 guide (one chore, then a skill, then a routine, then Ask first rules) and a list of real failures: an expired Meta token, a retry that double-posted to Bluesky, a shell that dropped '$0' from a message, pages with hidden text aimed at agents, and a health check that called paused watchers stale. The failure list is more useful than the setup steps, because those are the problems your teammates' routines will hit.",
+   "url": "https://dev.to/heygalatea/how-to-set-up-grok-bot-full-setup-and-usage-guide-2026-55dp",
+   "also_fits": [],
+   "seq": 657
+  },
+  {
+   "id": "2026-12-09-a-team-bot-caught-an-api-key-and-customer-phone-numbers-in-a",
+   "beat": "grok-bot",
+   "date": "2026-12-09",
+   "title": "A Team Bot caught an API key and customer phone numbers in a status deck before it went out",
+   "author": "@qyoprompting",
+   "summary": "Tutorial: this user says they installed Gitleaks and Microsoft Presidio on their Team Bot's computer, and when the bot built a weekly status deck it found a live Stripe key in the speaker notes and masked three customer phone numbers before the deck reached an outside agency. Installing open-source secret and PII scanners on a bot's computer is a cheap guardrail you could add to Team Bots that produce shareable files.",
+   "url": "https://x.com/qyoprompting/status/2130009175451148502",
+   "also_fits": [
+    "ai-security"
+   ],
+   "seq": 658
+  },
+  {
+   "id": "2026-12-09-spacexsi-s-sales-team-runs-account-intel-quote-and-deal-team",
+   "beat": "grok-bot",
+   "date": "2026-12-09",
+   "title": "SpaceXSI's sales team runs Account Intel, Quote and Deal Team Bots",
+   "author": "SpaceXSI",
+   "summary": "Sales and BD: SpaceXSI describes three Team Bots built by the people who own each job: one that preps meetings and updates Salesforce from Gong transcripts, one that builds quotes and Ironclad order forms, and one with Deal Desk permissions that reviews non-standard terms and stamps every approval with its rationale. It's a detailed model of Team Bots that act with each user's permissions plus extra limits (a rep can't use Quote Bot to approve their own discount), which carries over to a BD team at any company.",
+   "url": "https://grok.com/news/grok-bot-sales",
+   "also_fits": [],
+   "seq": 659
+  },
+  {
+   "id": "2026-12-09-spacexsi-support-uses-incidentwatch-and-incidentsweep-to-cat",
+   "beat": "grok-bot",
+   "date": "2026-12-09",
+   "title": "SpaceXSI support uses IncidentWatch and IncidentSweep to catch and close incident tickets",
+   "author": "SpaceXSI",
+   "summary": "Customer support: IncidentWatch checks the last 15 minutes of tickets every five minutes for spikes and alerts the on-call engineer, and IncidentSweep drafts a batch reply for approval, which SpaceXSI says cleared 204 tickets in about 10 minutes on Sep 18. The rule that the bot can't add tickets after approval and stops if anything fails is a good template for any bot that acts in bulk.",
+   "url": "https://grok.com/news/incident-sweep",
+   "also_fits": [],
+   "seq": 660
+  },
+  {
+   "id": "2026-12-09-grok-bot-for-clay-building-gtm-workflows-from-a-sentence",
+   "beat": "grok-bot",
+   "date": "2026-12-09",
+   "title": "Grok Bot for Clay: building GTM workflows from a sentence",
+   "author": "Alex Lindahl (Clay)",
+   "summary": "Sales and BD: Lindahl explains how the Clay plugin lets Grok Bot build enrichment, prospecting and outbound workflows across Clay's 200+ data providers, and describes Clay's Speed to Lead test, where Grok Bot fills in a customer's demo form and times how fast their sales team emails back. If the BD team uses Clay or is considering it, this shows what the plugin does.",
+   "url": "https://x.ai/bot/guides/grok-bot-for-clay",
+   "also_fits": [],
+   "seq": 661
+  },
+  {
+   "id": "2026-12-09-grok-bot-for-linear-a-project-operations-bot-that-plans-work",
+   "beat": "grok-bot",
+   "date": "2026-12-09",
+   "title": "Grok Bot for Linear: a project operations bot that plans work and hands it to coding agents",
+   "author": "Cristina Cordova (Linear)",
+   "summary": "Product: Cordova describes an addable Linear project operations bot that reads feedback and issues, writes a project brief with acceptance criteria, hands a scoped task to a connected coding agent, watches for the PR, and drafts the project update, with the team approving scope at each step. It's a ready-made bot to try for any team that already plans work in Linear.",
+   "url": "https://x.ai/bot/guides/grok-bot-for-linear",
+   "also_fits": [
+    "agentic-engineering"
+   ],
+   "seq": 662
+  },
+  {
+   "id": "2026-12-09-vishal-sachar-a-friday-routine-that-drafts-your-weekly-statu",
+   "beat": "grok-bot",
+   "date": "2026-12-09",
+   "title": "Vishal Sachar: a Friday routine that drafts your weekly status update",
+   "author": "Vishal Sachar",
+   "summary": "Leadership: Sachar's build is a Scribe bot that reads Slack, Gmail, the calendar, project notes and a numbers sheet, a skill saved from correcting one hand-run update, a Friday routine that leaves a Gmail draft, a Checker that matches every number to its source, and a Chaser that drafts nudges for missing inputs. Almost every manager writes a weekly update, so this is an easy first automation to demo to them.",
+   "url": "https://x.com/vsachar/status/2130256777690431627",
+   "also_fits": [],
+   "seq": 663
+  },
+  {
+   "id": "2026-12-09-matt-palmer-turned-his-agent-built-3d-video-effects-into-a-r",
+   "beat": "grok-bot",
+   "date": "2026-12-09",
+   "title": "Matt Palmer turned his agent-built 3D video effects into a reusable skill",
+   "author": "Matt Palmer (SpaceXSI)",
+   "summary": "Marketing: Palmer says he made the 3D effects in his Grok Bot what's-new video with an agent and open-source tools (Blender, rembg, OpenCV), finished the edits in under 48 hours without being a professional editor, and saved the workflow as a reusable skill. It's an example of turning a one-off creative job into a skill, which marketing at Etherealize could copy for recurring video work.",
+   "url": "https://x.com/mattyp/status/2130505213253718043",
+   "also_fits": [],
+   "seq": 664
+  },
+  {
+   "id": "2026-12-09-nous-research-releases-hermes-agent-1-0",
+   "beat": "grok-bot",
+   "date": "2026-12-09",
+   "title": "Nous Research releases Hermes Agent 1.0",
+   "author": "Nous Research",
+   "summary": "Hermes Agent left beta on Dec 8 with a redesigned desktop and web app that span your own machine, remote servers and Hermes Cloud, plus multi-machine group chats, permissioned desktop access for remote agents, local-to-cloud migration, and prompt caching that Nous says cuts API spend about 15%. Hermes is the open-source assistant people most often compare with Grok Bot, so expect teammates to ask about it.",
+   "url": "https://x.com/NousResearch/status/2130395444509323555",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 665
+  },
+  {
+   "id": "2026-12-09-notion-launches-custom-blocks-in-beta-interfaces-built-by-ag",
+   "beat": "grok-bot",
+   "date": "2026-12-09",
+   "title": "Notion launches Custom Blocks in beta, interfaces built by agents on live workspace data",
+   "author": "Notion",
+   "summary": "Notion's Dec 8 beta lets Notion Agent or an outside coding agent such as Claude Code or Codex build sandboxed blocks, database views and full-screen pages that read live Notion data with the viewer's permissions, on Business and Enterprise plans with Workers turned on. It's Notion's answer to Grok Bot Pages with live data, and its permission model (a block sees only what the viewer can see) is a useful comparison for how Pages handle shared data.",
+   "url": "https://www.notion.com/help/custom-blocks",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 666
+  },
+  {
+   "id": "2026-12-09-microsoft-explains-how-makers-build-and-share-skills-and-plu",
+   "beat": "grok-bot",
+   "date": "2026-12-09",
+   "title": "Microsoft explains how makers build and share skills and plugins for Copilot Cowork",
+   "author": "Microsoft (Seth Bacon)",
+   "summary": "Microsoft's Dec 7 post separates workflows, apps, skills, tools, agents and plugins, and says the people closest to a process should write the skills (instructions, templates, examples, scripts) and share them through plugins in the Microsoft 365 app store. The idea that process owners write the skills and IT distributes them is the same model you'd use for shared Grok Bot skills at Etherealize.",
+   "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/extend-copilot-with-the-expertise-and-systems-your-business-already-runs-on/4580082",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 667
+  },
   {
    "id": "2026-12-08-grok-build-agents-are-now-multiplayer-by-default",
    "beat": "grok-bot",
