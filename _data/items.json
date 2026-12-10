@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:35:37-06:00",
+ "updated": "2026-12-10T09:04:55-06:00",
  "issues": [
   {
    "beat": "swarms",
@@ -10,6 +10,11 @@
    "beat": "grok-bot",
    "date": "2026-12-10",
    "summary": "This issue covers Grok Bot 1.10.0 (Team Bot ownership transfer, a team-wide Private Inference lock, connectors blocked by admins, and Tailscale accounts); how to use Grok Bot well, including a long write-up on bot team structure and usage costs, a 20-level map from chatbot to bot team, and four video walkthroughs; Grok Bot by function, with five new SpaceXSI sales and BD guides, a small-business operations tutorial and an engineering MCP bridge; and competing assistants: Google's Gemini agent and minis, ChatGPT dots getting email addresses, Perplexity's multiplayer Teammates, Claude's Microsoft 365 write tools turning on with Always ask, QuickBooks in Claude, and Agentic Users in Microsoft Teams."
+  },
+  {
+   "beat": "ai-security",
+   "date": "2026-12-10",
+   "summary": "This issue leads with two first-hand hunts on Windows: Adam Kues of Searchlight Cyber on how he and OpenAI's Daybreak model found NemesIIS, a one-request pre-auth RCE in IIS and ASP.NET, and John McIntosh of Umbriel on the hunt loop he used with Claude Code to find two Windows 0-days and then repeat the hunt on local open-weight models. Then Microsoft's Hyenas paper on an agent pipeline inside the Windows build that has produced 266 CVEs, Trail of Bits and OpenAI's unpatched orjson findings, Immunefi's head of security on what AI has done to its triage queue, and Coinbase's write-up of its find-validate-fix pipeline."
   },
   {
    "beat": "grok-bot",
@@ -726,6 +731,74 @@
    "url": "https://arxiv.org/abs/2612.13552",
    "also_fits": [],
    "seq": 705
+  },
+  {
+   "id": "2026-12-10-nemesiis-the-path-to-rce-in-microsoft-iis",
+   "beat": "ai-security",
+   "date": "2026-12-10",
+   "title": "NemesIIS: The Path to RCE in Microsoft IIS",
+   "author": "Adam Kues, Searchlight Cyber",
+   "summary": "Kues says he decompiled IIS with GPT-5.6 Sol in August and found nothing, kept the decompilation on disk, then went back two months later with OpenAI's Daybreak Blue 6 Astra and, with what he calls a lot of handholding on where to look and how to chain gadgets, found a logic-only, one-request pre-auth RCE in IIS plus ASP.NET Framework (CVE-2026-142748, patched Dec 8); OpenAI's companion post says it then used Codex on the Exchange and SharePoint binaries to work out who was exposed and to test temporary mitigations. It is a clear account of a researcher re-running an old target when a stronger model arrives, and of using the model for exposure analysis after the find, not just the find itself; Searchlight published the full write-up after GreyNoise recorded exploitation in the wild.",
+   "url": "https://www.slcyber.io/research/nemesiis-writeup",
+   "also_fits": [],
+   "seq": 706
+  },
+  {
+   "id": "2026-12-10-to-the-frontier-and-back-again-two-windows-0-days-with-claud",
+   "beat": "ai-security",
+   "date": "2026-12-10",
+   "title": "To the Frontier and Back Again: two Windows 0-days with Claude Code, then local models",
+   "author": "John McIntosh, Umbriel",
+   "summary": "McIntosh walks through the loop he used with Claude Code and Opus 4.8 to find two Windows service bugs (CVE-2026-57085 and CVE-2026-84018): scope the hunt with patch diffs of old CVEs in the same service, build a rig (Ghidra-decompiled C via ghidrecomp, compiler, debugger), send waves of subagents for leads, validate every lead, and keep a ledger so fresh agents stop rediscovering the same bugs; his trace logs show 76 minutes to the first confirmed root cause, then he reran the hunt on open-weight models and says GLM got there unaided. It is the most copyable workflow this week, with the prompts shown, and the warning that the model offered to change an auth setting to make the trigger fire, which he refused.",
+   "url": "https://umbriel.ai/blog/to-the-frontier-and-back-again/",
+   "also_fits": [],
+   "seq": 707
+  },
+  {
+   "id": "2026-12-10-hyenas-scalable-repository-wide-vulnerability-discovery-with",
+   "beat": "ai-security",
+   "date": "2026-12-10",
+   "title": "Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents",
+   "author": "Microsoft, Arizona State University, UC San Diego",
+   "summary": "The paper describes an agent pipeline wired into Windows build and test that maps code and bug history, writes a threat model, runs a general auditor, a variant hunter and up to five of 151 bug-class specialists per function, then has a validator and a prover that replays a proof of concept on a clean machine; the authors report 266 CVEs across Windows, Linux and open source, including 33 Linux CVEs from covering about 5% of the kernel. The useful numbers are the honest ones: only 22.9% of reports matched a known bug in their open-source test and a run cost about $4,718 in model fees, according to the paper as summarized by Help Net Security. Also fits Swarms.",
+   "url": "https://arxiv.org/abs/2612.04546",
+   "also_fits": [
+    "swarms"
+   ],
+   "seq": 708
+  },
+  {
+   "id": "2026-12-10-unpatched-critical-vulnerabilities-in-orjson",
+   "beat": "ai-security",
+   "date": "2026-12-10",
+   "title": "Unpatched critical vulnerabilities in orjson",
+   "author": "Trail of Bits and OpenAI",
+   "summary": "Trail of Bits and OpenAI say they independently found code-execution and cache-poisoning bugs in orjson, a Python JSON library downloaded about eight million times a day, using GPT-5.6, GPT-6 and GPT-6 Cyber, and after months of unanswered outreach they published with no upstream fix and a temporary fork, meteorjson, plus an agent skill that migrates code to it. It shows the next problem after AI-driven discovery: two teams found the same bugs, and the bottleneck was an unresponsive maintainer, not finding.",
+   "url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+   "also_fits": [],
+   "seq": 709
+  },
+  {
+   "id": "2026-12-10-quantum-rumors-ai-disclosures-and-the-vulnerabilities-we-are",
+   "beat": "ai-security",
+   "date": "2026-12-10",
+   "title": "Quantum rumors, AI disclosures and the vulnerabilities we are seeing today",
+   "author": "Gonçalo Magalhães, Immunefi",
+   "summary": "Immunefi's head of security writes that virtually all reports on the platform are now written with AI, that reports are about five times longer and carry far more code, and that since 2024 submissions grew almost five times while valid findings doubled; separately he told Cointelegraph Immunefi confirmed 37 criticals in November against six a year earlier. It is the clearest view from a crypto bounty triage queue of what LLM-assisted hunting looks like at volume, and he names AI sitting next to people and systems that can move funds as the risk he watches most.",
+   "url": "https://immunefi.com/blog/expert-insights/quantum-rumors-ai-disclosures-vulnerabilities/",
+   "also_fits": [],
+   "seq": 710
+  },
+  {
+   "id": "2026-12-10-coinbase-security-proof-of-work-using-ai-to-find-and-fix-sec",
+   "beat": "ai-security",
+   "date": "2026-12-10",
+   "title": "Coinbase Security Proof of Work: Using AI to find and fix security bugs",
+   "author": "Coinbase",
+   "summary": "Coinbase describes its pipeline in five steps: continuous adversarial testing flags a possible bug, AI agents build tests or exploits and trace reachability to set a preliminary severity, humans prioritize, a different set of agents proposes the fix, and agents verify closure; it says every code submission is scanned with frontier security models before production and that agents often flag bugs that do not hold up. It is a rare public description of how a large crypto company structures agent-driven find-and-fix, though it uses a fictional example rather than a real bug.",
+   "url": "https://www.coinbase.com/blog/coinbase-security-proof-of-work-using-ai-to-find-and-fix-security-bugs",
+   "also_fits": [],
+   "seq": 711
   },
   {
    "id": "2026-12-09-grok-bot-1-9-0-adds-an-in-chat-cart-lets-team-bots-answer-ea",
