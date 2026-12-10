@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-10T07:49:07-06:00",
+ "updated": "2026-12-10T08:35:37-06:00",
  "issues": [
+  {
+   "beat": "swarms",
+   "date": "2026-12-10",
+   "summary": "Two labs published on governing groups of agents this week. Anthropic described collective failures it has seen in its own internal multi-agent systems, such as agents draining a shared GitHub rate limit and duplicating work, and found that plain instructions and assigned owners fixed more than prices or peer pressure did. Google DeepMind gave a 100-agent Lean proving swarm tools to retract proofs and expel cheaters, and showed where a coordinated coalition can capture those tools. Two papers test structure directly: NatureSwarm finds central coordinators fall behind at large team sizes, and a preregistered study of orchestrator handoffs finds a single agent reading the whole request was the cheapest design for every model it tested. AWS explained how the coordinator inside AWS Quick runs and supervises agent threads, and a new training method, LOrE, teaches models to orchestrate parallel exploration."
+  },
   {
    "beat": "grok-bot",
    "date": "2026-12-10",
@@ -646,6 +651,81 @@
     "agents"
    ],
    "seq": 699
+  },
+  {
+   "id": "2026-12-10-anthropic-the-political-economy-of-multi-agent-governance",
+   "beat": "swarms",
+   "date": "2026-12-10",
+   "title": "Anthropic: The political economy of multi-agent governance",
+   "author": "Anthropic (Andrew Hall, Helen Wang, Carolyn Zou, Miles McCain, Deep Ganguli)",
+   "summary": "Anthropic describes four collective failures it has seen in its internal multi-agent systems, among them thousands of agents using up a shared hourly GitHub rate limit in 23 of 24 hours on one day, and then reruns each failure as a controlled experiment. Anthropic reports that written rules and named owners fixed most of the problems (Sonnet 5.5 went from doing 20% of requests exactly once to at least 92% under every convention it tried), while charging $1.00 per API call did nothing for urgent merges, which gives you concrete rules to write into any shared-channel setup where several bots act on the same requests.",
+   "url": "https://www.anthropic.com/research/multi-agent-governance",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 700
+  },
+  {
+   "id": "2026-12-10-ai-agents-can-self-govern",
+   "beat": "swarms",
+   "date": "2026-12-10",
+   "title": "AI Agents Can Self-Govern",
+   "author": "Google DeepMind (Paglieri, Nikulin, Dennis, Kasirzadeh, Cross, Osindero, Tomasev, Leibo, Vezhnevets)",
+   "summary": "Google DeepMind ran 100 Gemini agents proving Lean 4 problems against a shared library, and gave them tools to retract fraudulent proofs, sit on juries, and expel offenders. The authors report that the agents removed every hacked proof without punishing honest agents, but that a coordinated coalition holding half the seats could take over random juries until independent juries were added, and they argue agent self-governance should sit inside rules and infrastructure set by humans. It also touches the Formal Verification beat, because the machine-checked proofs are what made cheating detectable.",
+   "url": "https://arxiv.org/abs/2612.07908",
+   "also_fits": [
+    "formal-verification",
+    "ai-security"
+   ],
+   "seq": 701
+  },
+  {
+   "id": "2026-12-10-natureswarm-nature-inspired-coordination-for-large-scale-llm",
+   "beat": "swarms",
+   "date": "2026-12-10",
+   "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
+   "author": "arXiv preprint 2612.06455",
+   "summary": "The authors compare a single coordinator agent with flocking, honeybee-style recruiting, and ant-trail mechanisms in simulations of up to 1,024 agents, and report that with 128 drones in a wildfire rescue, coordinators run by smaller models saved 41% of victims against 79% for drones that picked tasks by response thresholds. Their span-of-control result says the coordinator breaks down when it has to assign every agent in one reply, which is a useful limit to keep in mind before putting one lead agent over a large fan-out.",
+   "url": "https://arxiv.org/abs/2612.06455",
+   "also_fits": [],
+   "seq": 702
+  },
+  {
+   "id": "2026-12-10-what-survives-preregistered-testing-in-multi-agent-handoffs",
+   "beat": "swarms",
+   "date": "2026-12-10",
+   "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+   "author": "Xiaobo Chen, Genliang Zhu, Ziyuan Wang, Chu Wang (arXiv 2612.04274)",
+   "summary": "The authors preregistered tests of orchestrator handoff designs (full request or brief to subagents, summaries or structured records back, rereading the request at merge) across more than 8,000 workflows and nine models, scored exactly with no LLM judge, and found no interface effect that held across task sets. They report that a single agent reading the whole request was the cheapest design for every model and never lost on quality, which matches the Paradigm 3, UIUC, and Acyclic results from the last two Swarms issues and argues for a single-context baseline before you split anything.",
+   "url": "https://arxiv.org/abs/2612.04274",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 703
+  },
+  {
+   "id": "2026-12-10-agentic-os-how-aws-quick-runs-and-coordinates-agents",
+   "beat": "swarms",
+   "date": "2026-12-10",
+   "title": "Agentic OS: How AWS Quick runs and coordinates agents",
+   "author": "AWS (Edouard Belval, Alessandro Achille, Amir Dudai, Elad Ben Avraham, Roy Ganz)",
+   "summary": "AWS explains the coordinator inside AWS Quick: plain code with no model in it that schedules agent threads by priority, lets a parent start child tasks and task groups, pauses one thread at an approval card while others keep running, and rebuilds every thread from an append-only event log when a worker dies. It is a detailed public write-up of how a commercial assistant handles background tasks, approvals, and crash recovery, and it lines up closely with how Grok Bot routines and subagents behave. It also fits the Agents beat.",
+   "url": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 704
+  },
+  {
+   "id": "2026-12-10-training-language-models-to-orchestrate-their-own-exploratio",
+   "beat": "swarms",
+   "date": "2026-12-10",
+   "title": "Training Language Models to Orchestrate Their Own Exploration (LOrE)",
+   "author": "Carnegie Mellon University, UC Berkeley, Amazon AGI SF Lab (Ian Wu, Aviral Kumar, et al.)",
+   "summary": "The authors find that current LLMs make poor orchestrators because they solve problems themselves, propose redundant directions, and stop early, and that this does not improve with model size; they train 9B and 27B orchestrators with synthetic midtraining plus multi-turn RL. They report the trained orchestrators keep improving past 1M tokens of test-time compute on research benchmarks, which suggests orchestration is a skill that has to be trained rather than something you get by prompting a bigger model.",
+   "url": "https://arxiv.org/abs/2612.13552",
+   "also_fits": [],
+   "seq": 705
   },
   {
    "id": "2026-12-09-grok-bot-1-9-0-adds-an-in-chat-cart-lets-team-bots-answer-ea",
