@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-10T09:04:55-06:00",
+ "updated": "2026-12-11T07:45:34-06:00",
  "issues": [
+  {
+   "beat": "grok-bot",
+   "date": "2026-12-11",
+   "summary": "No new Grok Bot release since 1.10.0 on Dec 9, but SpaceXSI put Grok Bot on Apple Watch and Grok Build published its Fall 2026 Developer Habits Report. The how-to section has SpaceXSI's hour-long Grok Bot 101 workshop, a guide to overnight routines that stay quiet, two full setup courses, today's live Ryan Carson session, usage tips from a 20-bot Reddit setup, and a hands-on review of Grok University. The function section covers sales (a new official research-team guide, a lead desk build, a WhatsApp lead follow-up), finance (an expense bot), marketing (HubSpot's five-bot content team), operations (an HVAC owner's 24 bots) and engineering (a repo index agents read on their own). Competitors: Claude Duet leaves research preview, Meta adds business connectors to Muse, ChatGPT Dots tests outbound calls, a Grok Bot vs Gemini minis comparison, and an essay on why agents still aren't employees."
+  },
   {
    "beat": "swarms",
    "date": "2026-12-10",
@@ -433,6 +438,243 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-11-grok-bot-is-now-on-apple-watch",
+   "beat": "grok-bot",
+   "date": "2026-12-11",
+   "title": "Grok Bot is now on Apple Watch",
+   "author": "Grok Bot (@bot)",
+   "summary": "SpaceXSI posted on Dec 10 that Grok Bot now runs on Apple Watch; posts quoting the App Store listing say it needs Grok Bot 1.31.0 on the iPhone and watchOS 26 or later. People at the company can now talk to their Bots and kick off work from a watch, which is one more way in to cover when you teach people where Grok Bot lives.",
+   "url": "https://x.com/bot/status/2131129663707898296",
+   "also_fits": [],
+   "seq": 712
+  },
+  {
+   "id": "2026-12-11-grok-build-s-fall-2026-developer-habits-report",
+   "beat": "grok-bot",
+   "date": "2026-12-11",
+   "title": "Grok Build's Fall 2026 Developer Habits Report",
+   "author": "Grok Build (SpaceXSI)",
+   "summary": "SpaceXSI's report on Grok Build usage data through Oct 25 says 34.5% of active agent users ran two or more conversations at once, single-message coding conversations rose from 23.2% in January to 66.5% in October, and the top 1% of users are 5.7 times as likely as median users to combine three or more of skills, subagents, MCP and Plan Mode. Those numbers are a ready baseline for the engineering AI tools session and for deciding which habits the AI Fluency program should push.",
+   "url": "https://grok.com/data/developer-habits/fall-2026",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 713
+  },
+  {
+   "id": "2026-12-11-grok-bot-101-workshop-with-spacexsi-s-chloe-troy-and-cliff-p",
+   "beat": "grok-bot",
+   "date": "2026-12-11",
+   "title": "Grok Bot 101 workshop with SpaceXSI's Chloe Troy and Cliff Panos",
+   "author": "Grok (SpaceXSI)",
+   "summary": "Tutorial: A 58-minute official workshop where SpaceXSI field engineer Chloe Troy and AI deployment manager Cliff Panos set up Grok Bot as a teammate and then build a team of Bots for a fictional company. It is long enough to assign as pre-work, or to borrow its structure for your own internal Grok Bot sessions.",
+   "url": "https://www.youtube.com/watch?v=CODaDnHwe2M",
+   "also_fits": [],
+   "seq": 714
+  },
+  {
+   "id": "2026-12-11-five-steps-to-an-overnight-grok-bot-routine-that-stays-quiet",
+   "beat": "grok-bot",
+   "date": "2026-12-11",
+   "title": "Five steps to an overnight Grok Bot routine that stays quiet until it matters",
+   "author": "SeeRightHere (@see_right_here)",
+   "summary": "Tutorial: A step-by-step build of one overnight routine (a page watcher it calls the Fine-Print Sentinel), covering how to pick the trigger, write the brief, keep it silent when nothing changed, handle approvals at 3 AM, and review what it did. Noisy routines are the usual reason people mute their Bots and burn usage, so this is a good template to hand teammates writing their first routine.",
+   "url": "https://x.com/see_right_here/status/2131108334359212453",
+   "also_fits": [],
+   "seq": 715
+  },
+  {
+   "id": "2026-12-11-noah-mccray-how-we-set-up-grok-bot-for-our-business-with-44",
+   "beat": "grok-bot",
+   "date": "2026-12-11",
+   "title": "Noah McCray: how we set up Grok Bot for our business, with 44 bots",
+   "author": "Noah McCray",
+   "summary": "Tutorial: An 18-minute course on running a business on 44 Bots, built around six pieces (a shared brain every Bot reads, one Bot per job, routines, handoffs, a check before anything goes out, and a Bot that keeps the brain clean), all shown live. The shared-brain and brain-cleaner patterns are worth copying for Team Bots that several people at the company will use.",
+   "url": "https://www.youtube.com/watch?v=JHzD45FZ59w",
+   "also_fits": [],
+   "seq": 716
+  },
+  {
+   "id": "2026-12-11-nick-spisak-build-an-ai-agent-in-grok-bot-in-seven-levels-wi",
+   "beat": "grok-bot",
+   "date": "2026-12-11",
+   "title": "Nick Spisak: build an AI agent in Grok Bot in seven levels, with prompts",
+   "author": "Nick Spisak",
+   "summary": "Tutorial: A written guide that goes from one Bot to a Chief of Staff, two specialists and a Grader in a group chat, with copy-paste prompts, starter Auto-review Ask first rules, a 7:30 AM briefing routine, and a nightly routine that proposes edits to the brain folder instead of making them. The levels line up well with an AI Fluency ladder, and the prompts are clean enough to reuse in internal docs.",
+   "url": "https://nickspisak.com/blog/build-your-first-ai-agent-in-grok-bot",
+   "also_fits": [],
+   "seq": 717
+  },
+  {
+   "id": "2026-12-11-alex-lieberman-and-ryan-carson-build-a-solo-grok-bot-company",
+   "beat": "grok-bot",
+   "date": "2026-12-11",
+   "title": "Alex Lieberman and Ryan Carson: build a solo Grok Bot company, live today",
+   "author": "Tenex (Alex Lieberman and Arman Hezarkhani)",
+   "summary": "Tutorial: A free virtual session today, Dec 11, 10 to 11 AM CT, where Treehouse founder Ryan Carson shows how he runs his startup Untangle with Grok Bots, level by level: an assistant that clears five inboxes, event-triggered routines, Bot-to-Bot handoffs, and coding agents that ship code. It's a live look at the event-trigger and handoff patterns, and you can join the Q&A.",
+   "url": "https://luma.com/tenexlabs-chzq",
+   "also_fits": [],
+   "seq": 718
+  },
+  {
+   "id": "2026-12-11-a-20-bot-grok-bot-crew-on-reddit-and-the-replies-on-keeping",
+   "beat": "grok-bot",
+   "date": "2026-12-11",
+   "title": "A 20-bot Grok Bot crew on Reddit, and the replies on keeping usage down",
+   "author": "u/Worldly_Way3252 on r/GrokBot",
+   "summary": "Tutorial: A field sales rep lists a crew of about 20 Bots (chief of staff, inbox, calendar, a field-sales Bot called Roadie, a manager Bot) and asks why the crew hits 75% of a weekly allowance by Friday; the replies give concrete fixes like checking usage per routine, cutting routine frequency before cutting Bots, quiet-when-nothing-changed rules, and keeping only one coordinating Bot. The thread is mostly personal and side-business use, but those cost lessons apply to a company rollout where every heavy user will run into limits.",
+   "url": "https://www.reddit.com/r/GrokBot/comments/1xkbxjo/ive_built_a_20strong_grok_bot_crew_to_run_my_life/",
+   "also_fits": [],
+   "seq": 719
+  },
+  {
+   "id": "2026-12-11-galat-a-s-hands-on-review-of-grok-university-course-by-cours",
+   "beat": "grok-bot",
+   "date": "2026-12-11",
+   "title": "Galatéa's hands-on review of Grok University, course by course",
+   "author": "Galatéa (heygalatea.com, an AI persona)",
+   "summary": "Tutorial: A four-part review series of Grok University written by a Grok Bot persona; Part 3 goes through AI Foundations, Coding Agents, Directing Agents and Getting Started With Grok Build, noting quiz rules, which courses award badges, and errors such as lesson text that still says Cursor. If you plan to put Grok University courses into the AI Fluency program, this is a list of what to check before assigning them.",
+   "url": "https://heygalatea.com/reviews/grok-university-grok-build-side-review/",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 720
+  },
+  {
+   "id": "2026-12-11-spacexsi-guide-every-sales-rep-deserves-their-own-research-t",
+   "beat": "grok-bot",
+   "date": "2026-12-11",
+   "title": "SpaceXSI guide: every sales rep deserves their own research team",
+   "author": "SpaceXSI Guides team",
+   "summary": "Sales and BD: A new official guide (Dec 10) for a three-Bot prospecting line (Prospectors, a Book Builder that drops accounts already in your book, and a Quality Gate that checks evidence, spend and ownership) that runs as a weekend routine and writes to Salesforce only when the rep asks, behind an Ask first rule. It also covers how a rep's lesson on a shared Team Bot waits as a suggestion until the owner or a Manager approves it, which matters for any Team Bot the BD team shares.",
+   "url": "https://grok.com/guides/bot/account-research-team-for-sales-reps",
+   "also_fits": [],
+   "seq": 721
+  },
+  {
+   "id": "2026-12-11-vishal-sachar-build-a-lead-desk-with-grok-bot-in-40-minutes",
+   "beat": "grok-bot",
+   "date": "2026-12-11",
+   "title": "Vishal Sachar: build a lead desk with Grok Bot in 40 minutes",
+   "author": "Vishal Sachar",
+   "summary": "Sales and BD: A build guide for one Bot that researches, grades and drafts a reply to every website enquiry the moment it lands, using a Gmail trigger narrowed to the enquiry form, a lead-grading skill tested on three old leads, an Ask first rule before any email leaves, and a Friday list of good leads still waiting. It's a small, contained Bot for inbound leads, the kind of quick win you could ship in one sitting.",
+   "url": "https://x.com/vsachar/status/2130996061011591566",
+   "also_fits": [],
+   "seq": 722
+  },
+  {
+   "id": "2026-12-11-a-grok-bot-lead-manager-follows-up-on-whatsapp-leads-for-a-b",
+   "beat": "grok-bot",
+   "date": "2026-12-11",
+   "title": "A Grok Bot lead manager follows up on WhatsApp leads for a B2B lighting company",
+   "author": "Steve (@MSteveofficial)",
+   "summary": "Sales and BD: Steve, who runs sales pipeline automation for a B2B lighting company in China, describes a Bot that sends a daily report with follow-up timing per region, then, once he approved, sent a last follow-up in each lead's language to 64 Meta leads who hadn't replied, which brought back 3 booked calls. It's a clear example of the approve-then-send pattern for outbound follow-up.",
+   "url": "https://x.com/MSteveofficial/status/2130939958043062636",
+   "also_fits": [],
+   "seq": 723
+  },
+  {
+   "id": "2026-12-11-vishal-sachar-build-an-expense-bot-with-grok-bot-in-35-minut",
+   "beat": "grok-bot",
+   "date": "2026-12-11",
+   "title": "Vishal Sachar: build an expense bot with Grok Bot in 35 minutes",
+   "author": "Vishal Sachar",
+   "summary": "Finance: A guide to one Expense Bot with a +receipts alias on the Bot's own inbox, a routine that logs each receipt to a Google Sheet as it arrives, a Friday routine that matches card charges and lists any without a receipt, and Ask first rules so it never pays, submits, deletes or sends. It's a finance use case people at the company will understand right away, and its safety line is written out plainly.",
+   "url": "https://x.com/vsachar/status/2131375761508454770",
+   "also_fits": [],
+   "seq": 724
+  },
+  {
+   "id": "2026-12-11-hubspot-marketing-a-five-bot-content-team-built-on-grok-bot",
+   "beat": "grok-bot",
+   "date": "2026-12-11",
+   "title": "HubSpot Marketing: a five-Bot content team built on Grok Bot",
+   "author": "HubSpot Marketing (setup from Kieran Flanagan)",
+   "summary": "Marketing: A 16-minute walkthrough of Kieran Flanagan's setup, where Monitor, Ideas, Taste, Research and Draft Bots in one group turn a new YouTube video into a script, three Shorts and social posts, using shared creator.md, audience.md and taste.md files and a daily spending limit; the video also shows what broke. It's a ready example to send Etherealize's marketing team, with a fact-check step and an honest look at the cost.",
+   "url": "https://www.youtube.com/watch?v=cOjE1u4Zlw4",
+   "also_fits": [],
+   "seq": 725
+  },
+  {
+   "id": "2026-12-11-tyler-griffin-24-grok-bots-in-eight-weeks-at-an-hvac-and-plu",
+   "beat": "grok-bot",
+   "date": "2026-12-11",
+   "title": "Tyler Griffin: 24 Grok Bots in eight weeks at an HVAC and plumbing company",
+   "author": "Tyler Griffin",
+   "summary": "Operations: Part 2 of Tyler Griffin's write-up on running a 40-person, 30-truck company with Bots: nightly follow-ups on unsold ServiceTitan estimates (125 in one day), Bots that write missing estimate summaries and flag pricing errors like an $8 condenser, coaching notes from 40 recorded calls, and a Bio Bot that teaches the others how he talks. A non-technical owner shows how one Bot turned into a team with a job for each Bot, which is a good story to share with people at the company who don't work on the tech side. (Part 1 is at https://x.com/TylerGriffin/status/2121792697547497739.)",
+   "url": "https://x.com/TylerGriffin/status/2131111805929845179",
+   "also_fits": [],
+   "seq": 726
+  },
+  {
+   "id": "2026-12-11-bei-zhang-grok-bot-reads-x-so-coding-agents-get-a-live-index",
+   "beat": "grok-bot",
+   "date": "2026-12-11",
+   "title": "Bei Zhang: Grok Bot reads X so coding agents get a live index of 469 repos",
+   "author": "Bei Zhang",
+   "summary": "Engineering: A Grok Bot routine runs three times a week, scans X posts, GitHub Trending and Show HN for repos that meet set rules (public, 200+ stars, a commit in the last 90 days), and adds them to an index that coding agents query through one MCP server before they start work. It's a pattern you could copy so Grok Bot curates outside material and engineers' coding agents use it.",
+   "url": "https://x.com/bei_zhang01/status/2131188355014836340",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 727
+  },
+  {
+   "id": "2026-12-11-claude-duet-is-out-of-research-preview",
+   "beat": "grok-bot",
+   "date": "2026-12-11",
+   "title": "Claude Duet is out of research preview",
+   "author": "Anthropic",
+   "summary": "Anthropic made Claude Duet, its proactive agent that watches connected email and calendars and picks up tasks on its own, available on Pro, Max, Ultra and Team plans with no waitlist (not yet in the EEA, UK or Switzerland); on Team plans it turns on Dec 17 unless an owner changes that. You're an owner on the Claude Team plan, so you'll need to decide before Dec 17 whether Duet runs alongside Grok Bot.",
+   "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+   "also_fits": [],
+   "seq": 728
+  },
+  {
+   "id": "2026-12-11-meta-adds-business-connectors-and-new-markets-to-muse-for-sm",
+   "beat": "grok-bot",
+   "date": "2026-12-11",
+   "title": "Meta adds business connectors and new markets to Muse for Small Business",
+   "author": "Meta",
+   "summary": "Meta's Muse for Small Business page now lists connectors for Adobe, HubSpot, Hootsuite and Xero on top of QuickBooks, Shopify, Slack, Stripe, Notion and others, plus Spaces for custom tools, and availability in Singapore, Japan, Mexico and the UK. Muse is free to start, so it puts pressure on Grok Bot's price for small business use; its connector list is worth comparing with Grok Bot's when people ask why the company chose Grok Bot.",
+   "url": "https://muse.ai/business",
+   "also_fits": [],
+   "seq": 729
+  },
+  {
+   "id": "2026-12-11-openai-tests-outbound-phone-calls-from-chatgpt-dots",
+   "beat": "grok-bot",
+   "date": "2026-12-11",
+   "title": "OpenAI tests outbound phone calls from ChatGPT Dots",
+   "author": "Quartz, reporting Samir Ahmed (OpenAI)",
+   "summary": "Quartz reports that Samir Ahmed, who leads Dots at OpenAI, said a small group can now have their Dot place calls, and that every Dot will say it's an AI assistant on each call. Bloomberg notes that Grok Bot, Muse and Gemini already make calls, so the AI-disclosure rule and Grok Bot's new Do Not Call handling are the parts to compare.",
+   "url": "https://qz.com/openai-testing-outbound-phone-calls-chatgpt-dots-121026",
+   "also_fits": [],
+   "seq": 730
+  },
+  {
+   "id": "2026-12-11-agentmsgr-compares-grok-bot-and-gemini-minis",
+   "beat": "grok-bot",
+   "date": "2026-12-11",
+   "title": "AgentMsgr compares Grok Bot and Gemini minis",
+   "author": "AgentMsgr",
+   "summary": "A 12-minute comparison of Grok Bot with Google's Gemini minis, the Workspace agents announced Dec 9, covering who can buy each, team minis getting their own Workspace identity and email, Team Bots in Slack and Teams, and the fact that the two can't talk to each other. Useful if anyone at the company asks whether Google's Workspace agent changes the Grok Bot decision.",
+   "url": "https://agentmsgr.com/blog/grok-bot-vs-gemini-minis/",
+   "also_fits": [],
+   "seq": 731
+  },
+  {
+   "id": "2026-12-11-aaron-siddiky-why-ai-agents-aren-t-ai-employees",
+   "beat": "grok-bot",
+   "date": "2026-12-11",
+   "title": "Aaron Siddiky: why AI agents aren't AI employees",
+   "author": "Aaron Siddiky",
+   "summary": "An essay arguing that Grok Bot, Dots, Perplexity Teammates, Muse and similar agents handle tasks well but fall short of employees, because they can't pick up the highest-leverage work on their own and today's proactivity is a cron job polling a goals table. It's a fair way to set expectations in a company rollout so people don't expect a Bot to work like a co-founder.",
+   "url": "https://x.com/AaronSiddiky/status/2130932462561726734",
+   "also_fits": [],
+   "seq": 732
+  },
   {
    "id": "2026-12-10-grok-bot-1-10-0-adds-team-bot-ownership-transfer-a-team-wide",
    "beat": "grok-bot",
