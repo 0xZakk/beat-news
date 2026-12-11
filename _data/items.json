@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:33:30-06:00",
+ "updated": "2026-12-11T09:04:05-06:00",
  "issues": [
   {
    "beat": "grok-bot",
@@ -10,6 +10,11 @@
    "beat": "ai-enablement",
    "date": "2026-12-11",
    "summary": "Four finance rollouts, one accounting firm and one hedge fund deal. BDO USA's CEO laid out how 190 AI Champions, 30 minutes a day of learning time and a dashboard of employee-built agents got the firm to more than 3,000 builders in 90 days; Groupe BPCE published adoption and results numbers from its branch network and Natixis; Capital One described a month-long agent-building competition for more than 200 associates; Westpac's AI chief said almost 97% of staff used AI tools almost every day last month; MBANK in Kyrgyzstan started with OpenAI by training 500 leaders and staff; and OpenAI announced Millennium is widening ChatGPT and Codex access across the firm."
+  },
+  {
+   "beat": "agentic-engineering",
+   "date": "2026-12-11",
+   "summary": "This week several teams published real numbers on running agent pipelines. Slack explained Speck, its internal coding agent that now merges over half the PRs in its main repos, and Photoroom's head of backend wrote up a year of its agent pipeline, including the incident it caused. Lauren Tan posted a seven-layer list of techniques for moving agent judgment into deterministic checks, and Kent C. Dodds's AI Engineer talk shows how he lets agents merge most changes to a 1.5-million-line codebase. Warp's Ben Holmes described grading agent runs with scorers and having a scheduled agent open PRs to fix the setup, and Uber described Vibe, its internal app platform that agents build and maintain."
   },
   {
    "beat": "swarms",
@@ -749,6 +754,82 @@
    "url": "https://openai.com/index/millennium-expands-openai-access/",
    "also_fits": [],
    "seq": 738
+  },
+  {
+   "id": "2026-12-11-slack-speck-our-internal-coding-agent-built-on-slack-code",
+   "beat": "agentic-engineering",
+   "date": "2026-12-11",
+   "title": "Slack: Speck, our internal coding agent built on Slack Code",
+   "author": "Slack Engineering (Aldo Polanco and Dan Murphy)",
+   "summary": "Slack says its internal agent Speck merged over 5,000 PRs in the first week of December and more than half of all PRs in its main repos; each task gets its own code channel, Speck commits as the person who asked using that person's GitHub and MCP access, and CI failures, reviews, and merge conflicts come back to it as webhooks so it keeps working the PR after it is opened. The run-as-the-requester access model and the always-open 'factory' channels (an hourly flaky-test fixer, a triage agent on the feedback channel, an incident agent) are patterns Zakk could copy with the Slack and agent tools Etherealize already has, and Slack says working in public channels lets everyone see how the most fluent people steer agents.",
+   "url": "https://slack.engineering/speck-we-moved-the-agent-not-the-work/",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 739
+  },
+  {
+   "id": "2026-12-11-photoroom-the-good-the-bad-and-the-ugly-of-our-agentic-codin",
+   "beat": "agentic-engineering",
+   "date": "2026-12-11",
+   "title": "Photoroom: The good, the bad, and the ugly of our agentic coding factory",
+   "author": "Photoroom (Marek Zaremba-Pike, Head of Backend)",
+   "summary": "Marek Zaremba-Pike reports that a three-person backend team merged 6.9 times last year's PRs per weekday in November, that 64% of more than 3,000 agent-written PRs merged without a submitted human review, that fewer than 2% were reverted within 30 days, and that median model cost was about $25 per ticket; he also names what went wrong, including an October outage where a spec line about failing open never made it into code, and far more tests than he can tell are useful. It is a rare write-up with both sides of the ledger, and his choices (dropping second-engineer approval for code owners, enforcing import boundaries with Import Linter, keeping schema and API contract changes as the main things humans review) are concrete policies to weigh. Also fits the AI-Assisted Engineering beat on cost.",
+   "url": "https://www.photoroom.com/inside-photoroom/the-good-the-bad-and-the-ugly-of-our-agentic-coding-factory",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 740
+  },
+  {
+   "id": "2026-12-11-lauren-tan-s-list-of-techniques-that-move-agent-judgment-int",
+   "beat": "agentic-engineering",
+   "date": "2026-12-11",
+   "title": "Lauren Tan's list of techniques that move agent judgment into deterministic checks",
+   "author": "Lauren Tan (@poteto)",
+   "summary": "In a December 7 X post drawn from her AI Engineer talk (covered earlier), Lauren Tan lists seven layers for improving agent results, from codebase shape and static analysis through testing, formal methods, runtime checks, and CI feedback loops, with rules, skills, prompts, and code review last and only for things no tool can decide; she says those prose layers need evals to show they help. It works as a checklist for auditing a repo's agent setup, and in a December 9 post she adds that the programming language you choose is itself a form of agent harness.",
+   "url": "https://x.com/poteto/status/2130046873268334977",
+   "also_fits": [
+    "formal-verification"
+   ],
+   "seq": 741
+  },
+  {
+   "id": "2026-12-11-kent-c-dodds-closing-the-agentic-loop-ai-engineer-talk",
+   "beat": "agentic-engineering",
+   "date": "2026-12-11",
+   "title": "Kent C. Dodds: Closing the Agentic Loop (AI Engineer talk)",
+   "author": "Kent C. Dodds (AI Engineer)",
+   "summary": "Kent C. Dodds walks through how he lets agents merge most changes to Kody, a 1.5-million-line codebase he runs alone: a catalog of reusable primitives with linked ADRs, a short AGENTS.md, a PR template that makes agents check reversibility, cleanup, verification, and reuse, a ship script that reads PR state and returns the next action, and friction reports agents file even when a task succeeds. The step-by-step way he hands over responsibility (keep an approval step until you always say yes, then let it go) and the friction-report habit are both small enough for Zakk to try this month; the official talk page has a full transcript.",
+   "url": "https://www.youtube.com/watch?v=Zo4hSRXD1Ww",
+   "also_fits": [],
+   "seq": 742
+  },
+  {
+   "id": "2026-12-11-warp-how-to-build-a-software-factory-that-self-improves",
+   "beat": "agentic-engineering",
+   "date": "2026-12-11",
+   "title": "Warp: How to build a software factory that self-improves",
+   "author": "Ben Holmes (Warp)",
+   "summary": "Ben Holmes describes Warp's loop for improving a shared agent setup: track cost per merged PR, run LLM-judge 'scorers' (efficiency and test quality, with rubrics published on GitHub) after every agent run, and have a scheduled agent gather failing runs every few hours and open PRs that change skills, environment, or harness config once enough failures share a cause. The day after, Warp published the Open Factory Spec, an MIT-licensed factory.yaml format for agents, workflows, permissions, and evals. A shared, versioned config with scored runs is a concrete way for Zakk to measure whether a new skill or model actually helps instead of guessing.",
+   "url": "https://x.com/BHolmesDev/status/2130735556640362575",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 743
+  },
+  {
+   "id": "2026-12-11-uber-the-platform-behind-30-000-ai-built-apps",
+   "beat": "agentic-engineering",
+   "date": "2026-12-11",
+   "title": "Uber: The platform behind 30,000 AI-built apps",
+   "author": "Uber Engineering",
+   "summary": "Uber says more than 25,000 employees, mostly outside engineering, have built over 30,000 internal apps on Vibe, an MCP server plus skills that handles auth, permissions, data access, staging slots, and headless-browser end-to-end tests before any publish, and that all changes to Vibe itself are triaged, implemented, reviewed, and verified by agents using an agents.md, verification skills, and staging deploys. It shows one way to let non-engineers build safely (agents work through one governed MCP gateway, any publish can be rolled back, apps graduate to git-based releases when they matter), which ties to Zakk's enablement work. Also fits the AI Enablement beat.",
+   "url": "https://www.uber.com/us/en/blog/ai-vibe-coding/",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 744
   },
   {
    "id": "2026-12-10-grok-bot-1-10-0-adds-team-bot-ownership-transfer-a-team-wide",
