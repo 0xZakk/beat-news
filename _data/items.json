@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-14T07:45:15-06:00",
+ "updated": "2026-12-14T08:34:01-06:00",
  "issues": [
   {
    "beat": "grok-bot",
    "date": "2026-12-14",
    "summary": "SpaceXSI published a customer story on Engine's company-wide Grok Bot rollout (81% weekly use, more agents than employees in four days, per-agent identities and spend limits) and shipped Grok Bot 1.11.1 with Point and Chat on macOS and audit-log entries when a guardrail or hook blocks an agent. iMessage linking is rolling out, and SpaceXSI and Exa run a deep-research webinar on Tuesday. The how-to section covers the official 56-template page, a separate checker bot, switching timer routines to event triggers, cutting credit burn, a routines cost Page, a blind-test audit for bot rules, when to make a new bot versus a skill, nightly bot backups, the nine-stage docs path, sending a bot team through Grok University, and two setup videos. The function section has six new official guides for sales (lead scoring, call coaching, pipeline hygiene) and marketing (battlecards, ads and outbound, video edits), plus marketing, finance, operations, and sales and BD examples. Competitors: ChatGPT dots get their own email addresses, Microsoft's December Copilot Studio update, a Grok Bot vs Muse comparison from a daily user, and a Grok Bot plus Claude Duet supervisor setup."
+  },
+  {
+   "beat": "agents",
+   "date": "2026-12-14",
+   "summary": "This week's Agents issue is mostly about harness design. Anthropic published a list of harness patterns it now considers anti-patterns, Ramp showed how it turned browser automation into code that other agents optimize offline, and AWS's Strands team explained the context engine behind its harness. On memory, Concept described how its company agents learn shared skills from Slack, and a December arXiv paper argues for a simpler, cheaper memory structure. LangChain's persistent-agents white paper and Managed Agents launch round it out."
   },
   {
    "beat": "grok-bot",
@@ -861,6 +866,78 @@
     "swarms"
    ],
    "seq": 780
+  },
+  {
+   "id": "2026-12-14-unhobbling-agent-harnesses",
+   "beat": "agents",
+   "date": "2026-12-14",
+   "title": "Unhobbling agent harnesses",
+   "author": "Lance Martin, Anthropic",
+   "summary": "Anthropic lists harness structure it now calls anti-patterns for current Claude models, such as verification rituals, per-step reviewers, think tools and fixed workflows, and reports that a reviewer checking every tool call raised cost per ticket about 89% on its support-desk benchmark with no accuracy gain; it also ships harness-audit and prompt-audit commands in the claude-api skill. If you build custom harnesses, this gives you a concrete checklist and a tool for deciding which of your guardrails to cut and which to keep, like tests, permission gates and completion checks.",
+   "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 781
+  },
+  {
+   "id": "2026-12-14-browser-automation-as-a-code-optimization-problem",
+   "beat": "agents",
+   "date": "2026-12-14",
+   "title": "Browser Automation as a Code Optimization Problem",
+   "author": "Arun Patro, Jalen Xing and Junho Choi, Ramp",
+   "summary": "Ramp replaced 13 click tools with one RunCode tool where the agent writes Playwright-style TypeScript, then had agents optimize reusable per-site functions offline with repeated baseline-vs-candidate evals; Ramp says a cart task went from about five minutes and 75 cents to about a minute and 9 cents, and on 19 of 39 sites median latency fell 41% and model cost 65%. It shows how to design a tool surface around code and how to tell real harness improvements from noise, which Ramp says once let its own optimizer promote a change that halved the pass rate.",
+   "url": "https://engineering.ramp.com/post/browser-automation-as-a-code-optimization-problem",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 782
+  },
+  {
+   "id": "2026-12-14-dropped-never-forgotten-the-context-engine-behind-the-strand",
+   "beat": "agents",
+   "date": "2026-12-14",
+   "title": "Dropped, never forgotten: the context engine behind the Strands harness",
+   "author": "Liz Radway and Thomas Oosterhuis, Strands Agents (AWS)",
+   "summary": "The Strands team explains its tiered context management: compress tool output and history by rule (for example truncate blocks over 1,500 tokens, summarize at 85% window use), keep a lossless archive outside the window, and let the agent pull full blocks back when needed; they credit this for much of the 34% lower cost they report versus other harnesses. It's a working design, with code, for the compaction and retrieval layer you'd otherwise build by hand in a custom harness.",
+   "url": "https://strandsagents.com/blog/jit-context-retrieval/",
+   "also_fits": [],
+   "seq": 783
+  },
+  {
+   "id": "2026-12-14-multiplayer-memory-for-company-agents",
+   "beat": "agents",
+   "date": "2026-12-14",
+   "title": "Multiplayer memory for company agents",
+   "author": "Joshua Qin and Phil Chen, Concept",
+   "summary": "Concept describes how its Operator agents build memory from the Slack channels and DMs they sit in, filter out about five in six messages, and write the rest as source-linked skills scoped as task, person-specific, profile or per-Operator, with nightly merges; across 1,488 entries, only 6% were specific to one person. This is one of the few production write-ups on shared memory for team agents, including how to keep conflicting instructions from different people scoped instead of overwriting each other.",
+   "url": "https://concept.dev/blog/multiplayer-memory",
+   "also_fits": [],
+   "seq": 784
+  },
+  {
+   "id": "2026-12-14-building-persistent-agents-and-langsmith-managed-agents",
+   "beat": "agents",
+   "date": "2026-12-14",
+   "title": "Building Persistent Agents, and LangSmith Managed Agents",
+   "author": "Sydney Runkle, Victor Moreira, Harrison Chase and Nathan Drezner, LangChain",
+   "summary": "LangChain's Dec 8 white paper defines persistent agents as goal-driven, always-on, self-improving and multiplayer, and breaks building them into designed, observed and governed behavior; the next day it launched LangSmith Managed Agents, which it pitches as a runtime for that kind of agent and names Muse and Grok Bot as examples. The white paper is a useful vocabulary for how team-agent harnesses split into runtime, evals and deterministic permissions; the launch is mostly product, so read it for the architecture.",
+   "url": "https://www.langchain.com/blog/building-persistent-agents",
+   "also_fits": [
+    "grok-bot"
+   ],
+   "seq": 785
+  },
+  {
+   "id": "2026-12-14-multi-granular-tree-memory-preserving-temporal-locality-for",
+   "beat": "agents",
+   "date": "2026-12-14",
+   "title": "Multi-Granular Tree Memory: Preserving Temporal Locality for Long-Term Conversational Agents",
+   "author": "Qixuan Sun et al. (arXiv 2612.14626)",
+   "summary": "The authors split the conversation into adjacent chunks, write each once as a parent summary plus atomic child facts, and at query time pull in all child facts when a summary matches; they report leading LLM-judge scores while using at most 22.3% of the write-stage tokens of comparably accurate baselines. It's evidence that a simple two-level memory can beat elaborate graph and OS-style memory on cost, and the code is public.",
+   "url": "https://arxiv.org/abs/2612.14626",
+   "also_fits": [],
+   "seq": 786
   },
   {
    "id": "2026-12-11-grok-bot-is-now-on-apple-watch",
