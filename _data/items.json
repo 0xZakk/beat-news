@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-14T08:34:01-06:00",
+ "updated": "2026-12-14T08:36:54-06:00",
  "issues": [
   {
    "beat": "grok-bot",
    "date": "2026-12-14",
    "summary": "SpaceXSI published a customer story on Engine's company-wide Grok Bot rollout (81% weekly use, more agents than employees in four days, per-agent identities and spend limits) and shipped Grok Bot 1.11.1 with Point and Chat on macOS and audit-log entries when a guardrail or hook blocks an agent. iMessage linking is rolling out, and SpaceXSI and Exa run a deep-research webinar on Tuesday. The how-to section covers the official 56-template page, a separate checker bot, switching timer routines to event triggers, cutting credit burn, a routines cost Page, a blind-test audit for bot rules, when to make a new bot versus a skill, nightly bot backups, the nine-stage docs path, sending a bot team through Grok University, and two setup videos. The function section has six new official guides for sales (lead scoring, call coaching, pipeline hygiene) and marketing (battlecards, ads and outbound, video edits), plus marketing, finance, operations, and sales and BD examples. Competitors: ChatGPT dots get their own email addresses, Microsoft's December Copilot Studio update, a Grok Bot vs Muse comparison from a daily user, and a Grok Bot plus Claude Duet supervisor setup."
+  },
+  {
+   "beat": "ai-enablement",
+   "date": "2026-12-14",
+   "summary": "This issue has two banks putting numbers on agent rollouts: DBS says it has built more than 40,000 internal agents, about 10,000 of them in regular use, and Emirates NBD says 95% of its 2,500 engineers use its AI developer platform daily as it adds Claude Code. Manulife Japan published a full employee program with champions, training completion, and usage rates. Mimecast explained how it grades AI use in performance reviews without counting time saved, and S&P Global Market Intelligence laid out how banks are starting to report AI returns."
   },
   {
    "beat": "agents",
@@ -938,6 +943,65 @@
    "url": "https://arxiv.org/abs/2612.14626",
    "also_fits": [],
    "seq": 786
+  },
+  {
+   "id": "2026-12-14-dbs-says-it-has-built-more-than-40-000-internal-ai-agents-wi",
+   "beat": "ai-enablement",
+   "date": "2026-12-14",
+   "title": "DBS says it has built more than 40,000 internal AI agents, with over 10,000 in regular use",
+   "author": "DBS Group (CEO Tan Su Shan), reported by Mirror Media (鏡週刊)",
+   "summary": "At a Taipei media event on Dec 11, DBS said it has built more than 40,000 internal AI agents, more than 10,000 of them used regularly, and that token use keeps rising while total token cost falls because of caching, a router that sends each task to a suitable model, and an evaluation process for agents. It is a rare bank figure that separates agents built from agents actually used, and the cost method (routing plus agent evals) is one Etherealize could copy at small scale; the cost angle also fits the AI-Assisted Engineering, Evals, and Cost beat.",
+   "url": "https://www.mnews.tw/story/mm-20261211-178fin-172756",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 787
+  },
+  {
+   "id": "2026-12-14-emirates-nbd-adds-claude-code-to-its-developer-platform-repo",
+   "beat": "ai-enablement",
+   "date": "2026-12-14",
+   "title": "Emirates NBD adds Claude Code to its developer platform, reporting about 95% daily use across 2,500 engineers",
+   "author": "Emirates NBD and Anthropic",
+   "summary": "Emirates NBD announced on Dec 11 that it is putting Anthropic's Claude models and Claude Code into its in-house Developer Hub, which the bank says serves more than 2,500 engineers and architects in 200+ squads with about 95% daily adoption and delivery up to three times faster. It shows a bank routing a coding agent through its own governed internal platform instead of handing out seats, which is a useful pattern for the engineering AI tools session; it also fits the AI-Assisted Engineering beat.",
+   "url": "https://www.emiratesnbd.com/en/media-center/emirates-nbd-accelerates-ai-native-software-engineering-with-anthropic",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 788
+  },
+  {
+   "id": "2026-12-14-manulife-japan-launches-ai-for-all-with-31-ai-champions-buil",
+   "beat": "ai-enablement",
+   "date": "2026-12-14",
+   "title": "Manulife Japan launches \"AI for All\" with 31 AI champions building agents, 94% monthly and 56% daily Copilot use",
+   "author": "Manulife Life Insurance Company (Japan)",
+   "summary": "Manulife Japan's Dec 4 press release describes a program of e-learning for all staff, leadership workshops, and a bootcamp for 31 AI champions who build agents for their own teams' problems, such as a certificate-reissue agent for about 600 requests a year; it reports 100% completion of basic AI training and, as of October 2026, 94% of employees using generative AI at least monthly and 56% daily. It is a complete, recent template from a regulated financial firm, with the champion projects tied to specific workflow problems and with usage numbers to compare against (the release is in Japanese).",
+   "url": "https://www.manulife.co.jp/content/dam/insurance/jp/documents/press/2026/1204.pdf",
+   "also_fits": [],
+   "seq": 789
+  },
+  {
+   "id": "2026-12-14-mimecast-grades-ai-in-performance-reviews-but-does-not-count",
+   "beat": "ai-enablement",
+   "date": "2026-12-14",
+   "title": "Mimecast grades AI in performance reviews but does not count time saved",
+   "author": "Fortune (Kristin Stoller), quoting Mimecast VP of AI acceleration Tim Seamans",
+   "summary": "Fortune reported on Dec 7 that Mimecast now factors AI into reviews, that about half of employees set AI growth goals like a fluency certification or building a team of agents, and that higher certifications unlock bigger token allowances, while Seamans says the company does not reward usage volume or time saved. It is a concrete answer to how to tie AI to reviews and incentives without encouraging tokenmaxxing, a decision Etherealize will face as adoption grows.",
+   "url": "https://fortune.com/2026/12/07/first-companies-paid-workers-more-for-using-ai-now-its-showing-up-in-performance-reviews/",
+   "also_fits": [],
+   "seq": 790
+  },
+  {
+   "id": "2026-12-14-s-p-global-market-intelligence-banks-shift-from-ai-pilots-to",
+   "beat": "ai-enablement",
+   "date": "2026-12-14",
+   "title": "S&P Global Market Intelligence: banks shift from AI pilots to reporting returns",
+   "author": "S&P Global Market Intelligence (Vanya Damyanova)",
+   "summary": "A Dec 7 summary of S&P's Big Picture Outlook 2027 report lists banks now disclosing AI returns, including JPMorgan Chase saying its roughly $2 billion AI investment was matched by $2 billion in benefits, and cites an S&P Global Ratings survey of 179 financial institutions expecting median AI cost reductions to rise from up to 4% in 2026 to 6–8% by 2028. It gives Zakk outside benchmarks for how financial firms are starting to measure AI value, useful when explaining results to Etherealize leadership.",
+   "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/12/banks-ai-adoption-roi-cybersecurity-workforce-transformation-2027",
+   "also_fits": [],
+   "seq": 791
   },
   {
    "id": "2026-12-11-grok-bot-is-now-on-apple-watch",
