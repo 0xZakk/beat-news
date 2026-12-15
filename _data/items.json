@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-15T07:42:20-06:00",
+ "updated": "2026-12-15T09:28:27-06:00",
  "issues": [
   {
    "beat": "grok-bot",
    "date": "2026-12-15",
    "summary": "This issue covers news (Grok Bot can now build and publish apps, plus the 1.11.3 and 1.11.2 releases), using Grok Bot well (a complete feature guide through 1.11.3, a memory pattern that keeps facts in files, nine habits for saving usage, the official voice guide, and a Task Master template), Grok Bot by startup function (operations: the official Admins rollout guide; leadership: the Founders guide; engineering: Eric Zakariasson's SDLC prompt), and competing agent assistants (OpenAI folding ChatGPT Work into regular chat, Google's new Gemini agent, and Anthropic retiring Dispatch as Claude Cowork moves to the cloud)."
+  },
+  {
+   "beat": "formal-verification",
+   "date": "2026-12-15",
+   "summary": "This week Meta Superintelligence Labs published its Lean-based code-proof work and released an agent skill for it, MIT and NYU used AI agents to prove linearizability of etcd's Raft library from test-like workloads, an OpenTeams engineer described auditing a mostly agent-written Rust codebase with Lean, TLA+ and Kani, UC San Diego researchers had agents verify unsafe Rust crates, TLA+ tools 1.8.0 shipped as a final release, and Antithesis applied generative testing to UI components."
   },
   {
    "beat": "grok-bot",
@@ -630,6 +635,80 @@
    "url": "https://claude.com/changelog/dispatch-is-now-retired",
    "also_fits": [],
    "seq": 805
+  },
+  {
+   "id": "2026-12-15-meta-releases-code-proof-a-lean-skill-for-proving-properties",
+   "beat": "formal-verification",
+   "date": "2026-12-15",
+   "title": "Meta releases code-proof, a Lean skill for proving properties of real code",
+   "author": "Meta Superintelligence Labs (Peter O'Hearn, Mark Harman and others)",
+   "summary": "Meta describes Leanified Hoare Logic, a small embedding of Hoare logic in Lean, and its three methods (Cert, Flight and Breeze) for proving properties of C and C++ code, including a proof that Apache 2.4.51's path-traversal patch blocks dot segments for every request in scope; it is releasing code-proof as an open agent skill. It is the clearest example yet of a big lab packaging code proofs as a skill a coding agent can run, which is close to how you would want to try this on AI-written code (github.com/facebookresearch/code-proof).",
+   "url": "https://research.meta.ai/blog/code-proof-for-everybody",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 806
+  },
+  {
+   "id": "2026-12-15-holt-ai-agents-prove-distributed-systems-correct-from-self-c",
+   "beat": "formal-verification",
+   "date": "2026-12-15",
+   "title": "Holt: AI agents prove distributed systems correct from self-checking workloads",
+   "author": "Upamanyu Sharma, Joseph Tassarotti, M. Frans Kaashoek, Nickolai Zeldovich (MIT CSAIL, NYU)",
+   "summary": "The paper proposes writing correctness theorems as self-checking workloads, executable programs that look like end-to-end tests and assert properties such as linearizability, then has agents build machine-checked proofs that the workload never fails; the authors say they verified nine Go systems, including linearizability of etcd's production Raft library. The authors' point is that LLMs can now write the proofs and the hard part is stating the right theorem, and a test-shaped spec is a format an engineering team could actually write and review.",
+   "url": "https://arxiv.org/abs/2612.15270",
+   "also_fits": [],
+   "seq": 807
+  },
+  {
+   "id": "2026-12-15-checking-agent-written-rust-with-lean-tla-and-kani-at-artifa",
+   "beat": "formal-verification",
+   "date": "2026-12-15",
+   "title": "Checking agent-written Rust with Lean, TLA+ and Kani at Artifact Keeper",
+   "author": "Brandon Geraci (OpenTeams)",
+   "summary": "Geraci maintains Artifact Keeper, a registry with over 300,000 lines of mostly agent-written Rust, and reports that Lean found one security bug, while a TLA+ audit with Claude Code produced 39 models, 98 findings and 25 tracked problems, including a race where a trash purge deletes a file an upload is reusing. It is a first-hand account of where each tool paid off on a real agent-built codebase, and his finding that writing the rules down mattered more than the proofs is a practical lesson for a team adopting this.",
+   "url": "https://openteams.com/engineering-blog/taming-artifact-keeper-with-proofs/",
+   "also_fits": [
+    "agentic-engineering"
+   ],
+   "seq": 808
+  },
+  {
+   "id": "2026-12-15-centrifuge-agents-annotate-and-verify-unsafe-rust-with-refin",
+   "beat": "formal-verification",
+   "date": "2026-12-15",
+   "title": "Centrifuge: agents annotate and verify unsafe Rust with refinement types",
+   "author": "Stefan Weigl-Bosker, Ranjit Jhala, Evan Johnson and others",
+   "summary": "Centrifuge writes refinement-type contracts for Rust's core and alloc raw-pointer APIs, then uses an agent to infer type invariants and lift contracts up the call graph until the Flux verifier passes; the authors report it verified 91.6% of 4,891 functions across 17 low-level crates and found twelve bugs. Unsafe Rust sits under most Rust code, including in crypto and Solana-adjacent stacks, and this shows agents taking over the annotation work that used to make that kind of verification too expensive.",
+   "url": "https://arxiv.org/abs/2612.20917",
+   "also_fits": [
+    "ai-security"
+   ],
+   "seq": 809
+  },
+  {
+   "id": "2026-12-15-tla-tools-1-8-0-the-clarke-release-is-out",
+   "beat": "formal-verification",
+   "date": "2026-12-15",
+   "title": "TLA+ tools 1.8.0, the Clarke release, is out",
+   "author": "TLA+ Foundation (Markus Kuppe)",
+   "summary": "The final 1.8.0 release of the TLA+ tools adds POSTCONDITION, TLCGet(\"generated\"), a way to stop simulation from inside a spec, trace statistics and action coverage in simulation mode, and prototypes of an interactive REPL and multiple modules in one file. We noted the pre-release last week; the final build is the one to put in a CI or agent loop, and the REPL and better exit codes help when an agent is driving TLC.",
+   "url": "https://github.com/tlaplus/tlaplus/releases/tag/v1.8.0",
+   "also_fits": [],
+   "seq": 810
+  },
+  {
+   "id": "2026-12-15-antithesis-applies-generative-testing-to-ui-components",
+   "beat": "formal-verification",
+   "date": "2026-12-15",
+   "title": "Antithesis applies generative testing to UI components",
+   "author": "Antithesis (Vehbi Karaagac, Vlad Korobov, Amy Gersema)",
+   "summary": "Antithesis built its own component library, anta.design, and tested it with Hegel-generated props and lifecycle scenarios plus Bombadil-driven interactions, finding configuration and race bugs such as a disabled dropdown that could still change value. Antithesis argues AI-generated interfaces are making UI reliability worse, and this is a concrete way to put property-style checks on front-end code that agents write.",
+   "url": "https://antithesis.com/blog/2026/reliable-ui/",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 811
   },
   {
    "id": "2026-12-14-how-engine-got-four-in-five-employees-using-grok-bot-every-w",
