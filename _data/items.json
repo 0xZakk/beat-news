@@ -518,7 +518,7 @@
    "beat": "grok-bot",
    "date": "2026-12-15",
    "title": "The Grok Bot memory mistake: keep facts in files, rules in memory",
-   "author": "Vikram Sachar (@vsachar)",
+   "author": "@vsachar",
    "summary": "Tutorial: @vsachar argues in an X Article that Bot memory is the wrong place for prices and dates, and lays out a Librarian Bot that reads one Drive folder per client fresh each time, keeps only rules in memory, and ends every draft with facts-with-links, assumptions, and what it couldn't find. This is a concrete pattern Zakk can teach to anyone at Etherealize whose Bot answers with numbers.",
    "url": "https://x.com/vsachar/status/2132798492720373914",
    "also_fits": [
