@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-14T08:36:54-06:00",
+ "updated": "2026-12-15T07:42:20-06:00",
  "issues": [
+  {
+   "beat": "grok-bot",
+   "date": "2026-12-15",
+   "summary": "This issue covers news (Grok Bot can now build and publish apps, plus the 1.11.3 and 1.11.2 releases), using Grok Bot well (a complete feature guide through 1.11.3, a memory pattern that keeps facts in files, nine habits for saving usage, the official voice guide, and a Task Master template), Grok Bot by startup function (operations: the official Admins rollout guide; leadership: the Founders guide; engineering: Eric Zakariasson's SDLC prompt), and competing agent assistants (OpenAI folding ChatGPT Work into regular chat, Google's new Gemini agent, and Anthropic retiring Dispatch as Claude Cowork moves to the cloud)."
+  },
   {
    "beat": "grok-bot",
    "date": "2026-12-14",
@@ -463,6 +468,169 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-15-grok-bot-can-now-build-and-deploy-apps",
+   "beat": "grok-bot",
+   "date": "2026-12-15",
+   "title": "Grok Bot can now build and deploy apps",
+   "author": "Grok Bot (@bot)",
+   "summary": "The official Grok Bot account said on Dec 14 that Bots can now build and deploy apps with hosting, a database, and user sign-in built in, and the 1.11.3 changelog adds a Publish card, an App secrets card, and an Apps section in the Library. This gives Zakk a new class of small wins to ship at Etherealize: internal tools people type into, not only Pages people read.",
+   "url": "https://x.com/bot/status/2132582066567123369",
+   "also_fits": [],
+   "seq": 792
+  },
+  {
+   "id": "2026-12-15-grok-bot-1-11-3-outlook-mail-routines-onenote-personal-skill",
+   "beat": "grok-bot",
+   "date": "2026-12-15",
+   "title": "Grok Bot 1.11.3: Outlook mail routines, OneNote, personal skills, X Premium access",
+   "author": "SpaceXAI (Grok Bot changelog)",
+   "summary": "The Dec 14 release lets routines start the moment new mail reaches a connected Outlook account, adds a OneNote connector, lets a personal Bot learn and keep its own skills without a team, and gives X Premium users a Bot computer with a weekly allowance. Event-triggered mail routines and personal skills change what Zakk can teach in the AI Fluency program, and the changelog says first-week users now get hourly check-ins during working hours.",
+   "url": "https://grok.com/product/bot/changelog",
+   "also_fits": [],
+   "seq": 793,
+   "allow_same_url": true
+  },
+  {
+   "id": "2026-12-15-grok-bot-1-11-2-say-yes-to-approve-greenhouse-attachments-te",
+   "beat": "grok-bot",
+   "date": "2026-12-15",
+   "title": "Grok Bot 1.11.2: say yes to approve, Greenhouse attachments, team invite controls",
+   "author": "Eric Zakariasson (SpaceXAI)",
+   "summary": "Eric Zakariasson posted that 1.11.2 lets you reply yes in chat to approve a card and lets Bots open attachments in Outlook and Greenhouse emails; the changelog adds that team admins can turn off invite links and that people with the View Grok Bots role can see the team's Overview and Spend insights. The invite-link switch and the spend view are admin controls Zakk can use directly as a team admin on Etherealize's plan.",
+   "url": "https://x.com/ericzakariasson/status/2132569761397735582",
+   "also_fits": [],
+   "seq": 794
+  },
+  {
+   "id": "2026-12-15-grok-bot-the-complete-guide-every-feature-one-team-all-the-p",
+   "beat": "grok-bot",
+   "date": "2026-12-15",
+   "title": "Grok Bot: The Complete Guide (every feature, one team, all the prompts)",
+   "author": "@0xWaunty",
+   "summary": "Tutorial: An X Article that walks through the nine Grok Bot releases from Nov 30 to Dec 14 in setup order (first Bot, skills, routines, a five-Bot team, Pages and apps, calls and meetings, safety rules, weekly budget) with 15 prompts to paste. Its short rules, such as starting routines from events instead of timers and putting every irreversible action behind an ask-first rule, are close to what Zakk would put in an onboarding handout.",
+   "url": "https://x.com/0xWaunty/status/2132815671847244125",
+   "also_fits": [],
+   "seq": 795
+  },
+  {
+   "id": "2026-12-15-the-grok-bot-memory-mistake-keep-facts-in-files-rules-in-mem",
+   "beat": "grok-bot",
+   "date": "2026-12-15",
+   "title": "The Grok Bot memory mistake: keep facts in files, rules in memory",
+   "author": "Vikram Sachar (@vsachar)",
+   "summary": "Tutorial: @vsachar argues in an X Article that Bot memory is the wrong place for prices and dates, and lays out a Librarian Bot that reads one Drive folder per client fresh each time, keeps only rules in memory, and ends every draft with facts-with-links, assumptions, and what it couldn't find. This is a concrete pattern Zakk can teach to anyone at Etherealize whose Bot answers with numbers.",
+   "url": "https://x.com/vsachar/status/2132798492720373914",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 796
+  },
+  {
+   "id": "2026-12-15-how-to-use-grok-bot-without-burning-your-usage-9-habits",
+   "beat": "grok-bot",
+   "date": "2026-12-15",
+   "title": "How to use Grok Bot without burning your usage: 9 habits",
+   "author": "@see_right_here",
+   "summary": "Tutorial: An X Article that starts from the Settings > Usage screen (usage split by Bot and by routine) and lists nine habits for cutting waste, mainly routines nobody reads and vague asks that send a Bot hunting. Useful for Zakk as the person fielding usage-limit questions during the company rollout.",
+   "url": "https://x.com/see_right_here/status/2132540613287624710",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 797
+  },
+  {
+   "id": "2026-12-15-giving-grok-bot-a-voice",
+   "beat": "grok-bot",
+   "date": "2026-12-15",
+   "title": "Giving Grok Bot a voice",
+   "author": "John Bai (SpaceXSI Grok Bot guides)",
+   "summary": "Tutorial: An official Nov 30 guide by Grok Bot designer John Bai covering voice from dictated messages to a Bot that makes calls and sits in on meetings. Voice is an easy first habit for less technical teammates, which makes this a good AI Fluency reading.",
+   "url": "https://grok.com/guides/bot/giving-grok-bot-a-voice",
+   "also_fits": [],
+   "seq": 798
+  },
+  {
+   "id": "2026-12-15-task-master-bot-template",
+   "beat": "grok-bot",
+   "date": "2026-12-15",
+   "title": "Task Master Bot template",
+   "author": "@DannyGrok",
+   "summary": "Template: A free, installable Grok Bot template that runs a to-do list, hands jobs to your other Bots, and sends a short morning brief, with a setup chat and no code. It is a ready-made coordinator Bot Zakk can point new users to before they build their own.",
+   "url": "https://x.ai/bot/CPKiimBBlAChD9imDpa-X",
+   "also_fits": [],
+   "seq": 799
+  },
+  {
+   "id": "2026-12-15-grok-bot-for-admins",
+   "beat": "grok-bot",
+   "date": "2026-12-15",
+   "title": "Grok Bot for Admins",
+   "author": "SpaceXSI Guides team",
+   "summary": "Operations: The official Nov 30 admin guide covers rolling Grok Bot out across an organization: provisioning connectors in the cloud console, per-person connected accounts versus shared service accounts, approval rules, Team Bots with a named owner, and how Cursor SSO, SCIM and connector policy carry over. This is the closest official match to Zakk's job of rolling Grok Bot out to a 34-person company.",
+   "url": "https://grok.com/guides/bot/grok-bot-for-admins",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 800
+  },
+  {
+   "id": "2026-12-15-grok-bot-for-founders",
+   "beat": "grok-bot",
+   "date": "2026-12-15",
+   "title": "Grok Bot for Founders",
+   "author": "Shub Gaur (SpaceXSI Grok Bot guides)",
+   "summary": "Leadership: Shub Gaur's Nov 30 guide describes the squad of Bots he uses for call prep, follow-ups, competitor watching, marketing and shipping, and says it gets him about 37 hours a week back. It gives Zakk specific Bots to suggest to Etherealize's founders and leadership.",
+   "url": "https://grok.com/guides/bot/grok-bot-for-founders",
+   "also_fits": [],
+   "seq": 801
+  },
+  {
+   "id": "2026-12-15-a-prompt-for-reinventing-a-repo-s-sdlc-around-coding-agents",
+   "beat": "grok-bot",
+   "date": "2026-12-15",
+   "title": "A prompt for reinventing a repo's SDLC around coding agents",
+   "author": "Eric Zakariasson (SpaceXAI)",
+   "summary": "Engineering: Eric Zakariasson shared a long prompt that asks an agent to redesign a repository's software development lifecycle so coding agents can ship without a human babysitting every attempt. Zakk could run it on an Etherealize repo as part of the engineering AI tools session; it also fits the AI-Assisted Engineering beat.",
+   "url": "https://x.com/ericzakariasson/status/2132605256504955043",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 802
+  },
+  {
+   "id": "2026-12-15-openai-folds-chatgpt-work-into-regular-chat",
+   "beat": "grok-bot",
+   "date": "2026-12-15",
+   "title": "OpenAI folds ChatGPT Work into regular chat",
+   "author": "OpenAI",
+   "summary": "OpenAI said on Dec 14 that the tools from the Work tab are now available in any ChatGPT conversation for Plus, Pro and Business, with Enterprise starting in beta and admins choosing which roles get access; Codex stays separate. Anthropic made the same move on Team plans in November, so both main competitors now pitch one conversation for chat and agent work, which is useful context when Etherealize staff compare tools.",
+   "url": "https://learn.chatgpt.com/docs/whats-new/chat-and-work",
+   "also_fits": [],
+   "seq": 803
+  },
+  {
+   "id": "2026-12-15-google-introduces-the-new-gemini-agent",
+   "beat": "grok-bot",
+   "date": "2026-12-15",
+   "title": "Google introduces the new Gemini agent",
+   "author": "Josh Woodward (Google)",
+   "summary": "Google's new free Gemini agent runs in one continuous conversation, flags urgent email, manages Google Calendar, and handles errands in the background, starting in the U.S., Canada, Australia and South Korea. Free inbox-and-calendar agents raise the bar for what Etherealize staff expect from a Grok Bot Chief of Staff setup.",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "also_fits": [],
+   "seq": 804
+  },
+  {
+   "id": "2026-12-15-dispatch-in-claude-cowork-is-retired-as-cowork-moves-to-the",
+   "beat": "grok-bot",
+   "date": "2026-12-15",
+   "title": "Dispatch in Claude Cowork is retired as Cowork moves to the cloud",
+   "author": "Anthropic",
+   "summary": "Anthropic said on Dec 11 that Dispatch is retired because Claude Cowork now runs in the cloud and can be started and checked from web, desktop or mobile, and that scheduled tasks created in Dispatch no longer run. Zakk holds Claude Team Owner access, so any Etherealize teammates who relied on Dispatch scheduled tasks will need to move them.",
+   "url": "https://claude.com/changelog/dispatch-is-now-retired",
+   "also_fits": [],
+   "seq": 805
+  },
   {
    "id": "2026-12-14-how-engine-got-four-in-five-employees-using-grok-bot-every-w",
    "beat": "grok-bot",
