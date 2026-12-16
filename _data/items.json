@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T08:36:24-06:00",
+ "updated": "2026-12-16T09:29:37-06:00",
  "issues": [
   {
    "beat": "grok-bot",
@@ -10,6 +10,11 @@
    "beat": "ai-enablement",
    "date": "2026-12-16",
    "summary": "This issue leads with Anthropic's report on how its own staff work with agent teams, including 43,000 agents running at once against about 5,300 employees and per-employee agent counts on research teams. It also covers Shinhan Bank's in-house AI development team and how it reinvested the freed capacity, Razorpay's champions, weekly show-and-tell and L1–L5 competency framework, Wipro's 1,241-leader AI Proof Research, and A Plus Asset's vibe-coding training for non-developer staff."
+  },
+  {
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-16",
+   "summary": "This week's issue covers Anthropic's new /eval-builder for testing Claude Code's /code-review against your own past bugs, Ramp's and Pinterest's write-ups on budgeting employee AI spend, Semgrep's Preflight AI reviewer in open beta, an Alibaba benchmark showing coding agents stop when their own tests pass rather than when the code is right, Sakana's open-source Sakana Code harness with Fugu Max v2 pricing, and AWS adding agent eval gates and cost tracking to CloudWatch Omni."
   },
   {
    "beat": "grok-bot",
@@ -723,6 +728,89 @@
    "url": "https://newsroom.stockplus.com/news/16669511",
    "also_fits": [],
    "seq": 832
+  },
+  {
+   "id": "2026-12-16-claude-code-adds-eval-builder-to-test-code-review-against-yo",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-16",
+   "title": "Claude Code adds /eval-builder to test /code-review against your repository's past bugs",
+   "author": "Anthropic",
+   "summary": "Anthropic's new /eval-builder command (public beta, Claude Code 2.1.346 or later, Claude subscription required) finds old pull requests that introduced bugs you later fixed, runs /code-review on each one as it was at merge, and shows which bugs it would have caught so you can add REVIEW.md rules and re-run to see if they help. It gives you a way to measure an AI reviewer's recall on your own code before trusting it, which is the same eval-on-your-own-history approach Codacy used last week, now built into the tool.",
+   "url": "https://code.claude.com/docs/en/eval-builder",
+   "also_fits": [],
+   "seq": 833
+  },
+  {
+   "id": "2026-12-16-ramp-says-soft-ai-budget-limits-with-real-time-alerts-saved",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-16",
+   "title": "Ramp says soft AI budget limits with real-time alerts saved about $100,000 in November",
+   "author": "Siddhi Surana, Ramp",
+   "summary": "Ramp gave employees monthly AI budgets with alerts as they approached the limit but no cutoff, and reports that the top 15% of alerted spenders drove 86% of the savings, that median spend fell 13% to 27% the week after an alert, and that employees who only got a budget email didn't change their spending. It's concrete evidence from a finance company on which spend controls change behavior without blocking work, useful if Etherealize needs per-person limits on Claude or Codex usage.",
+   "url": "https://ramp.com/blog/how-ramp-implemented-soft-limits",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 834
+  },
+  {
+   "id": "2026-12-16-pinterest-moves-ai-tool-budgets-from-per-engineer-limits-to",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-16",
+   "title": "Pinterest moves AI tool budgets from per-engineer limits to shared team pools",
+   "author": "Tan Wang, Pinterest Engineering",
+   "summary": "Pinterest describes going from daily request quotas in a network proxy, to a dollar budget per engineer, to shared team pools with one owner plus an individual cap, after finding per-person budgets left money unused while teammates ran out and created constant manager adjustments. It's a worked design for coding-agent spend governance at scale, including why request counts were a poor measure of cost and why a dedicated LLM proxy was needed.",
+   "url": "https://medium.com/pinterest-engineering/shared-pools-individual-limits-how-pinterest-budgets-ai-tools-d2d35f4390ae",
+   "also_fits": [],
+   "seq": 835
+  },
+  {
+   "id": "2026-12-16-semgrep-launches-preflight-an-ai-pull-request-reviewer-for-s",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-16",
+   "title": "Semgrep launches Preflight, an AI pull request reviewer for security and logic bugs, in open beta",
+   "author": "Semgrep",
+   "summary": "Semgrep's Preflight reviews pull and merge requests in two modes, a focused security review and a full security-plus-correctness review, and Semgrep says that in a replay of thousands of merged open-source PRs, 58% of its findings were issues maintainers later fixed. It's another AI reviewer that publishes a backtest-style number you can compare against Copilot code review and Claude's /code-review when choosing one.",
+   "url": "https://semgrep.dev/blog/2026/introducing-semgrep-preflight-ai-review/",
+   "also_fits": [],
+   "seq": 836
+  },
+  {
+   "id": "2026-12-16-spec2repo-benchmark-finds-coding-agents-stop-when-their-own",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-16",
+   "title": "Spec2Repo benchmark finds coding agents stop when their own tests pass, not when the code is correct",
+   "author": "Alibaba (AIDATA, Qwen, DAMO Academy)",
+   "summary": "Spec2Repo asks agents to build a whole repository from a behavioral spec across 150 tasks in five languages, and the authors report the best model passed 73.2% of capabilities but fully solved only 8.7% of tasks, with most failures at hand-offs between components where the agent's tests came from the same misreading as its code. It's a clear argument for independent checks, such as tests or properties written separately from the implementation, when agents write code from specs; it also fits the Formal Verification beat.",
+   "url": "https://arxiv.org/abs/2612.13254",
+   "also_fits": [
+    "formal-verification"
+   ],
+   "seq": 837
+  },
+  {
+   "id": "2026-12-16-sakana-ai-open-sources-the-sakana-code-agent-and-prices-fugu",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-16",
+   "title": "Sakana AI open-sources the Sakana Code agent and prices Fugu Max v2 at $1 and $4.50 per million tokens",
+   "author": "Sakana AI",
+   "summary": "Sakana released Sakana Code, the coding agent it uses internally, under Apache 2.0 as a CLI and macOS app, with its Fugu Max v2 orchestration model as the default at $1.00 input, $4.50 output and $0.10 cached per million tokens. It adds another open harness to compare with Claude Code and Codex on cost, and Sakana's stated plan is to improve the model and harness together; the orchestration side also fits the Swarms beat.",
+   "url": "https://sakana.ai/sakana-code-release/",
+   "also_fits": [
+    "swarms"
+   ],
+   "seq": 838
+  },
+  {
+   "id": "2026-12-16-amazon-cloudwatch-omni-adds-agent-experiments-agent-cost-est",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-16",
+   "title": "Amazon CloudWatch Omni adds agent experiments, agent cost estimates, and SLOs",
+   "author": "AWS",
+   "summary": "AWS added agent experiments that score a new agent version against your datasets and can fail a CI run on regressions, plus a preview of agent cost estimates broken down by agent, model, session or a custom attribute, with threshold alerts. It puts eval gating and per-agent spend in the same tool AWS shops already use for monitoring, which matters if internal agents end up running on Bedrock.",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudwatch-omni-agent-observability-v2/",
+   "also_fits": [],
+   "seq": 839
   },
   {
    "id": "2026-12-15-grok-bot-can-now-build-and-deploy-apps",
