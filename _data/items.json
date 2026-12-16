@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-16T07:39:06-06:00",
+ "updated": "2026-12-16T08:36:24-06:00",
  "issues": [
   {
    "beat": "grok-bot",
    "date": "2026-12-16",
    "summary": "This issue covers news (Grok Bot routines now run through code mode, which SpaceXAI says makes them twice as fast with 30% fewer tokens), using Grok Bot well (a catalogue of 182 community builds, Shub Gaur on picking a model through Grok Build, fixes for the six most common complaints, a usage audit with copyable prompts, Lauren Tan's Dr. Eggbot as one of Gary Chen's three favourite Bots, and an 11-minute chief of staff setup), Grok Bot by startup function (sales and BD: a sales-team Bot org chart and a HighLevel setup; marketing: Semrush's keyword research Bot; operations: five small-business back-office Bots and 37signals' Basecamp connector; customer support: a Retell AI voice receptionist built by a Bot), and competing agent assistants (Salesforce in Claude going GA for marketing, revenue and commerce, plus two side-by-side tests of Grok Bot against ChatGPT Dots, Claude Duet, Muse and others)."
+  },
+  {
+   "beat": "ai-enablement",
+   "date": "2026-12-16",
+   "summary": "This issue leads with Anthropic's report on how its own staff work with agent teams, including 43,000 agents running at once against about 5,300 employees and per-employee agent counts on research teams. It also covers Shinhan Bank's in-house AI development team and how it reinvested the freed capacity, Razorpay's champions, weekly show-and-tell and L1–L5 competency framework, Wipro's 1,241-leader AI Proof Research, and A Plus Asset's vibe-coding training for non-developer staff."
   },
   {
    "beat": "grok-bot",
@@ -659,6 +664,65 @@
    "url": "https://www.youtube.com/watch?v=RJV607Yr5fw",
    "also_fits": [],
    "seq": 827
+  },
+  {
+   "id": "2026-12-16-anthropic-reports-43-000-agents-running-at-once-against-abou",
+   "beat": "ai-enablement",
+   "date": "2026-12-16",
+   "title": "Anthropic reports 43,000 agents running at once against about 5,300 employees",
+   "author": "The Anthropic Institute",
+   "summary": "Anthropic's Dec 15 report says its most-used internal agent platform had about 43,000 agents running at any one time in October, that the median research employee peaked at about 10 concurrent agents a day (up from three in March), and that about three-quarters of agents now work in teams of 10 or more. It is the most detailed usage data any AI lab has published about its own workforce, and the per-employee concurrency numbers give Zakk a concrete adoption metric to compare against Etherealize's own usage; the team-scaling findings also fit the Swarms beat.",
+   "url": "https://www.anthropic.com/institute/scaling-agents",
+   "also_fits": [
+    "swarms"
+   ],
+   "seq": 828
+  },
+  {
+   "id": "2026-12-16-shinhan-bank-s-in-house-ai-development-team-cuts-a-project-s",
+   "beat": "ai-enablement",
+   "date": "2026-12-16",
+   "title": "Shinhan Bank's in-house AI development team cuts a project's workload 32.7% and moves the freed time to planning and design",
+   "author": "Seoul Economic Daily (Kim Jung-woo)",
+   "summary": "Seoul Economic Daily reported on Dec 15 that Shinhan Bank used its in-house AI development team, which runs inside a network-separated environment, to cut the workload on its Ttaenggyeoyo delivery app upgrade by 32.7%, and that the bank added planners and architects with the savings instead of cutting the project budget. It is a documented example of a regulated bank deciding up front what to do with AI productivity gains, which is a question Zakk will face when he reports results to leadership; it also fits the AI-Assisted Engineering beat.",
+   "url": "https://en.sedaily.com/finance/2026/12/15/shinhan-banks-in-house-ai-team-cuts-delivery-app-workload",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 829
+  },
+  {
+   "id": "2026-12-16-razorpay-s-ai-adoption-program-400-projects-in-a-3-day-hacka",
+   "beat": "ai-enablement",
+   "date": "2026-12-16",
+   "title": "Razorpay's AI adoption program: 400 projects in a 3-day hackathon, weekly show-and-tell, champions and an L1–L5 competency framework",
+   "author": "People Matters (interview with Razorpay Chief Culture Officer Chetty Arun)",
+   "summary": "Chetty Arun told People Matters that 1,500 Razorpay employees built more than 400 projects in a three-day hackathon, that the fintech runs weekly AI show-and-tell sessions and team-specific training, and that it kept AI feedback out of performance ratings at first before adding an L1–L5 competency framework whose scores go to employees first. Arun also said early builds lost adoption because they solved only part of a problem, which maps closely to the learn/teach/show rhythm and the small-wins cadence Zakk is running.",
+   "url": "https://www.peoplematters.in/article/ai-and-emerging-tech/1500-razorpay-employees-built-400-ai-projects-in-3-days-chetty-arun-on-companys-ai-adoption-53832",
+   "also_fits": [],
+   "seq": 830
+  },
+  {
+   "id": "2026-12-16-wipro-ai-proof-research-59-of-enterprises-have-deployed-ai-i",
+   "beat": "ai-enablement",
+   "date": "2026-12-16",
+   "title": "Wipro AI Proof Research: 59% of enterprises have deployed AI in at least one function, one in four have changed processes end to end",
+   "author": "Wipro",
+   "summary": "Wipro's Dec 15 survey of 1,241 enterprise leaders in nine markets says 59% have deployed AI in one or more functions, only one in four have achieved end-to-end transformation, 72% say ROI met or beat expectations, and 44% are redesigning roles and workflows. It is a fresh benchmark Zakk can cite when he frames where Etherealize sits on adoption versus actual process change, though it comes from a services firm that sells AI transformation work.",
+   "url": "https://www.wipro.com/newsroom/press-releases/2026/wipro-ai-proof-research-ai-moves-beyond-pilots-enterprise-transformation-remains-work-in-progress/",
+   "also_fits": [],
+   "seq": 831
+  },
+  {
+   "id": "2026-12-16-a-plus-asset-trains-non-developer-staff-to-build-work-tools",
+   "beat": "ai-enablement",
+   "date": "2026-12-16",
+   "title": "A Plus Asset trains non-developer staff to build work tools with vibe coding",
+   "author": "A Plus Asset (via Stockplus newsroom)",
+   "summary": "Korean insurance sales firm A Plus Asset said on Dec 15 that it ran four rounds of project-based AI training where staff with no coding background built a rules Q&A chatbot, document checklists, comparison-table generators and Excel automations, alongside training on customer data privacy, on top of its internal multi-model platform SIGMA. It is a small, copyable training format for getting non-engineers to ship their own tools, the kind of session Zakk could run for Etherealize's non-engineering teams.",
+   "url": "https://newsroom.stockplus.com/news/16669511",
+   "also_fits": [],
+   "seq": 832
   },
   {
    "id": "2026-12-15-grok-bot-can-now-build-and-deploy-apps",
