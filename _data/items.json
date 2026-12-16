@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-15T09:28:27-06:00",
+ "updated": "2026-12-16T07:39:06-06:00",
  "issues": [
+  {
+   "beat": "grok-bot",
+   "date": "2026-12-16",
+   "summary": "This issue covers news (Grok Bot routines now run through code mode, which SpaceXAI says makes them twice as fast with 30% fewer tokens), using Grok Bot well (a catalogue of 182 community builds, Shub Gaur on picking a model through Grok Build, fixes for the six most common complaints, a usage audit with copyable prompts, Lauren Tan's Dr. Eggbot as one of Gary Chen's three favourite Bots, and an 11-minute chief of staff setup), Grok Bot by startup function (sales and BD: a sales-team Bot org chart and a HighLevel setup; marketing: Semrush's keyword research Bot; operations: five small-business back-office Bots and 37signals' Basecamp connector; customer support: a Retell AI voice receptionist built by a Bot), and competing agent assistants (Salesforce in Claude going GA for marketing, revenue and commerce, plus two side-by-side tests of Grok Bot against ChatGPT Dots, Claude Duet, Muse and others)."
+  },
   {
    "beat": "grok-bot",
    "date": "2026-12-15",
@@ -473,6 +478,188 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-16-grok-bot-routines-now-run-as-scripts-through-code-mode",
+   "beat": "grok-bot",
+   "date": "2026-12-16",
+   "title": "Grok Bot routines now run as scripts through code mode",
+   "author": "Grok Bot (SpaceXAI)",
+   "summary": "The official Grok Bot account said on Dec 15 that code mode now turns routines into repeatable scripts, and that routines run twice as fast and use 30% fewer tokens on complex tasks, with nothing to switch on. Every beat routine and every routine your team sets up draws from the same weekly pool, so this changes how much automation a 34-person rollout can afford before people hit their limit.",
+   "url": "https://x.com/bot/status/2132945446033133958",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 812
+  },
+  {
+   "id": "2026-12-16-from-1-to-182-the-grok-bot-community-builds-catalogued-since",
+   "beat": "grok-bot",
+   "date": "2026-12-16",
+   "title": "From 1 to 182: the Grok Bot community builds catalogued since Nov 11",
+   "author": "@PaleWriter910",
+   "summary": "Tutorial: An X Article from someone who keeps a library of 371 Grok Bot builds, breaking the 182 community ones down by function and reviewing five standouts, including @inkbyteltd's 28 back-office Bots that each get one job, one Drive folder and a never-do list, and @PixelRainbowNFT's PR Foundry, where tests are hidden from the builder and it stops before merging. The author found only 82 of the 182 community builds state a human approval step, against 132 of 189 official entries, which is a useful line for the AI Fluency program on what a good team Bot looks like.",
+   "url": "https://x.com/PaleWriter910/status/2132890834966028414",
+   "also_fits": [],
+   "seq": 813
+  },
+  {
+   "id": "2026-12-16-ask-your-bot-to-use-a-specific-model-through-grok-build",
+   "beat": "grok-bot",
+   "date": "2026-12-16",
+   "title": "Ask your Bot to use a specific model through Grok Build",
+   "author": "Shub Gaur",
+   "summary": "Tutorial: Shub Gaur posted that if a Grok Bot task needs a particular model, you can ask your Bot to run it in Grok Build, and that Bots can orchestrate swarms of agents in Grok Build projects; Ethan Troy added that this is one of the most misunderstood parts of Grok Bot at community events. Grok Bot has no model picker, so this is the answer to give engineers who ask for a specific model (also fits the Swarms beat).",
+   "url": "https://x.com/shubgaur/status/2132936613068239355",
+   "also_fits": [
+    "swarms"
+   ],
+   "seq": 814
+  },
+  {
+   "id": "2026-12-16-6-things-people-hate-about-grok-bot-and-how-to-fix-them",
+   "beat": "grok-bot",
+   "date": "2026-12-16",
+   "title": "6 things people hate about Grok Bot and how to fix them",
+   "author": "Kacper Rutkiewicz (AI Made Simple)",
+   "summary": "Tutorial: A Dec 15 video in which Kacper Rutkiewicz goes through more than 1,100 comments, App Store reviews and X posts and tests a fix for each repeat complaint: usage running out, Bots forgetting, sites blocking the Bot, Bots acting without asking, routines that never run, and Bots claiming a job is done when it isn't. It reads like a ready-made FAQ for the questions coming into #ai-tool-grok-bot, with the settings and prompts he used for each fix.",
+   "url": "https://www.youtube.com/watch?v=gy_hdW-H6Ic",
+   "also_fits": [],
+   "seq": 815
+  },
+  {
+   "id": "2026-12-16-how-to-never-hit-your-grok-bot-limit-again",
+   "beat": "grok-bot",
+   "date": "2026-12-16",
+   "title": "How to never hit your Grok Bot limit again",
+   "author": "@0xMortyx",
+   "summary": "Tutorial: An X Article that walks through how the weekly pool works (shared with Grok Build, no model picker), six places usage leaks such as routines that check for nothing and Bots reading each other's messages, and six copyable prompts including a standing usage page split by Bot and source and a weekly audit the day before reset. The usage page and audit prompts are things you could hand to every new Etherealize user in their first week.",
+   "url": "https://x.com/0xMortyx/status/2132840554379559324",
+   "also_fits": [],
+   "seq": 816
+  },
+  {
+   "id": "2026-12-16-gary-chen-s-three-favourite-grok-bots-including-lauren-tan-s",
+   "beat": "grok-bot",
+   "date": "2026-12-16",
+   "title": "Gary Chen's three favourite Grok Bots, including Lauren Tan's Dr. Eggbot",
+   "author": "Gary Chen",
+   "summary": "Tutorial: A Dec 12 video (in Chinese) showing Lauren Tan's Dr. Eggbot v2, a Bot that builds other Bots by asking for the goal and the metrics first and then sets up weekly self-review routines, plus a product manager Bot that reads a product database every two days and hands approved fixes to Codex, Claude Code or Antigravity on the Bot's computer. Both are patterns you could copy for people who don't know how to write a Bot's instructions themselves.",
+   "url": "https://www.youtube.com/watch?v=E13hO2u29wA",
+   "also_fits": [],
+   "seq": 817
+  },
+  {
+   "id": "2026-12-16-build-your-first-grok-bot-chief-of-staff-in-11-minutes",
+   "beat": "grok-bot",
+   "date": "2026-12-16",
+   "title": "Build your first Grok Bot chief of staff in 11 minutes",
+   "author": "Dr. Travis Zigler",
+   "summary": "Tutorial: A Dec 9 walkthrough that sets up one chief of staff Bot with four jobs (one label per email, replies drafted in your voice from a write-like-me skill, calendar watch, one morning brief) and ends with a single setup prompt and the rule 'you draft, I approve'. It is short and concrete enough to use as the first-hour exercise in onboarding.",
+   "url": "https://www.youtube.com/watch?v=i7OlSefObkk",
+   "also_fits": [],
+   "seq": 818
+  },
+  {
+   "id": "2026-12-16-a-grok-bot-setup-for-a-sales-team-five-use-cases",
+   "beat": "grok-bot",
+   "date": "2026-12-16",
+   "title": "A Grok Bot setup for a sales team: five use cases",
+   "author": "Usman Kayani",
+   "summary": "Sales and BD: Usman Kayani, who builds call-based sales teams, lays out an org chart of Bots (chief of staff, sales director, sales ops, head of sales) and five use cases to install first: speed-to-lead briefs, show-rate rescue, post-call follow-up, grading every call, and reactivating lost deals grouped by why they didn't buy. Reps approve every message, which fits how Etherealize's BD team would need to work with Twenty and institutional counterparties.",
+   "url": "https://www.youtube.com/watch?v=wJWee2k16v4",
+   "also_fits": [],
+   "seq": 819
+  },
+  {
+   "id": "2026-12-16-connecting-highlevel-to-grok-bot-and-five-daily-crm-routines",
+   "beat": "grok-bot",
+   "date": "2026-12-16",
+   "title": "Connecting HighLevel to Grok Bot and five daily CRM routines",
+   "author": "Nuno Tavares (Automated Marketer)",
+   "summary": "Sales and BD: Nuno Tavares connects HighLevel through Connect apps, has the Bot draft a reply to a lead who waited 26 hours and send only after he taps allow, asks the Bot which CRM jobs the connector covers versus which need the browser, and outlines five routines: morning brief, new-lead drafts, who you forgot, stuck deals and no-shows. The connector-versus-browser question and the five routines carry over directly to a Twenty CRM setup.",
+   "url": "https://www.youtube.com/watch?v=Xc4fQn5cgeg",
+   "also_fits": [],
+   "seq": 820
+  },
+  {
+   "id": "2026-12-16-semrush-builds-a-keyword-research-bot-in-13-minutes",
+   "beat": "grok-bot",
+   "date": "2026-12-16",
+   "title": "Semrush builds a keyword research Bot in 13 minutes",
+   "author": "Semrush Insights",
+   "summary": "Marketing: On Semrush's own channel, an SEO lead creates a Bot, connects Semrush, gives it a brief that includes 'never guess a number', and gets back 38 bottom-of-funnel keywords in a Google Sheet where two named competitors don't rank, with the Bot asking before spending more credits. It is a clean example of a vendor-built connector plus a tight brief that a marketing teammate could copy.",
+   "url": "https://www.youtube.com/watch?v=qJyrI7q2CfM",
+   "also_fits": [],
+   "seq": 821
+  },
+  {
+   "id": "2026-12-16-how-small-business-owners-use-grok-bot-five-back-office-bots",
+   "beat": "grok-bot",
+   "date": "2026-12-16",
+   "title": "How small business owners use Grok Bot: five back-office Bots",
+   "author": "Kacper Rutkiewicz (AI Made Simple)",
+   "summary": "Operations: Kacper Rutkiewicz runs five Bots for form review, email triage, SEO fixes, meeting notes and bookkeeping, reviews each like a new hire, and reports they used under 17% of his weekly limit; his SEO Bot edited three live descriptions on day one before he tightened it. The day-one mistake is a good real example of why approval rules matter when you hand Bots write access.",
+   "url": "https://www.youtube.com/watch?v=QhJm2x_pZD8",
+   "also_fits": [],
+   "seq": 822
+  },
+  {
+   "id": "2026-12-16-how-to-connect-basecamp-to-grok-bot-with-the-official-connec",
+   "beat": "grok-bot",
+   "date": "2026-12-16",
+   "title": "How to connect Basecamp to Grok Bot with the official connector",
+   "author": "37signals",
+   "summary": "Operations: 37signals' Dec 12 video shows connecting Basecamp, asking what's on your plate, and having the Bot create a project with a how-to doc, to-do lists with due dates and a schedule, then how to disconnect on both sides. It shows project-management vendors now ship and document their own Grok Bot connectors.",
+   "url": "https://www.youtube.com/watch?v=Tcs6eoUK1io",
+   "also_fits": [],
+   "seq": 823
+  },
+  {
+   "id": "2026-12-16-retell-ai-lets-a-grok-bot-build-its-ai-receptionist",
+   "beat": "grok-bot",
+   "date": "2026-12-16",
+   "title": "Retell AI lets a Grok Bot build its AI receptionist",
+   "author": "Retell AI",
+   "summary": "Customer support: Retell AI's own channel shows a Bot setting up a voice receptionist for a made-up HVAC company in four layers (messages, real calendar bookings via Cal.com, an emergency rule, an outbound call to a web lead), test-calling after each; the Bot first tried to buy a new phone number and had to be told to use the existing one. It is a fair picture of a Bot doing multi-step setup in another vendor's product, including the kind of mistake to watch for.",
+   "url": "https://www.youtube.com/watch?v=O6XbvY_Ea9w",
+   "also_fits": [],
+   "seq": 824
+  },
+  {
+   "id": "2026-12-16-salesforce-in-claude-is-generally-available-and-expands-to-m",
+   "beat": "grok-bot",
+   "date": "2026-12-16",
+   "title": "Salesforce in Claude is generally available and expands to marketing, revenue and commerce",
+   "author": "Salesforce",
+   "summary": "Salesforce said on Dec 15 that Salesforce in Claude, which brings live CRM data and 37 prebuilt sales skills into Claude, is now GA and adds prebuilt skills for marketing, revenue and commerce teams, and that more than half of BACA Systems' employees already use it. It is the clearest example yet of a SaaS vendor shipping packaged function-level skills into a competing assistant, which is the bar Grok Bot connectors will be compared against.",
+   "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 825
+  },
+  {
+   "id": "2026-12-16-comparing-claude-duet-muse-grok-bot-and-chatgpt-dots",
+   "beat": "grok-bot",
+   "date": "2026-12-16",
+   "title": "Comparing Claude Duet, Muse, Grok Bot and ChatGPT Dots",
+   "author": "monograph (堀口英剛)",
+   "summary": "A Dec 8 Japanese video with about 96,000 views that tests all four on price, speed and acting on their own, with Grok Bot finishing a shooting schedule board first and reacting to a test email in about ten seconds; he says Grok Bot is the one he uses most. Side-by-side tests like this help answer the 'why not just use ChatGPT or Claude' question in the rollout.",
+   "url": "https://www.youtube.com/watch?v=GWG5HcmeOZc",
+   "also_fits": [],
+   "seq": 826
+  },
+  {
+   "id": "2026-12-16-interviewing-four-ai-agents-for-one-job",
+   "beat": "grok-bot",
+   "date": "2026-12-16",
+   "title": "Interviewing four AI agents for one job",
+   "author": "Jirka Herník",
+   "summary": "A Dec 9 Czech video that interviews ChatGPT Dots, Hermes, Grok Bot and OpenClaw for the same job; he found Grok Bot best at using a browser but describes it once emailing a contact as him from its own address and once forwarding mail by a rule it made up, before he picked it anyway. The two failures are concrete cases to use when teaching people to set send and approval rules.",
+   "url": "https://www.youtube.com/watch?v=RJV607Yr5fw",
+   "also_fits": [],
+   "seq": 827
+  },
   {
    "id": "2026-12-15-grok-bot-can-now-build-and-deploy-apps",
    "beat": "grok-bot",
