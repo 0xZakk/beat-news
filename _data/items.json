@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-17T07:47:48-06:00",
+ "updated": "2026-12-17T08:32:56-06:00",
  "issues": [
+  {
+   "beat": "swarms",
+   "date": "2026-12-17",
+   "summary": "This week's Swarms issue leads with Factory's Workstreams, a goal-based orchestrator over fleets of coding agents that Factory says already ships more than half its own pull requests. Google made /swarm and a two-model Orchestrator available to Google Cloud customers in Antigravity, with admin controls for the extra quota parallel agents use. Also: a KAIST-area paper (DriCo) that names and measures 'coordination drift' in multi-agent teams, Aux's /swarm that turns any chat into a coordinator, the Apache-2.0 Omega framework for long-running agent teams, and Cognition's Devin Red Teaming, an orchestration of attack agents."
+  },
   {
    "beat": "grok-bot",
    "date": "2026-12-17",
@@ -772,6 +777,80 @@
     "agents"
    ],
    "seq": 863
+  },
+  {
+   "id": "2026-12-17-factory-launches-workstreams-for-fleets-of-coding-agents",
+   "beat": "swarms",
+   "date": "2026-12-17",
+   "title": "Factory launches Workstreams for fleets of coding agents",
+   "author": "Factory",
+   "summary": "Workstreams is Factory's new harness where you give an orchestrator a goal, it splits the work across a fleet of Droid agents that share memory, and the results come back as pull requests; Factory CTO Eno Reyes told The New Stack it already ships more than half of Factory's own PRs and runs its mobile app. It is generally available on every Factory plan with admin access controls, so it's a concrete, shipping reference for how a long-lived orchestrator, per-area agents and a human review gate fit together.",
+   "url": "https://docs.factory.com/workstreams/overview",
+   "also_fits": [
+    "agentic-engineering"
+   ],
+   "seq": 864
+  },
+  {
+   "id": "2026-12-17-google-cloud-customers-get-swarm-and-orchestrator-in-antigra",
+   "beat": "swarms",
+   "date": "2026-12-17",
+   "title": "Google Cloud customers get /swarm and Orchestrator in Antigravity",
+   "author": "Google Cloud (Kevin Flores, Rich Hyndman)",
+   "summary": "Google's Dec 16 post makes /swarm (parallel agents in isolated Git worktrees with independent verifiers) and Orchestrator (Gemini 4 Carbon plans, Gemini 4 Hydrogen executes) available to Google Cloud customers, and Google reports Orchestrator got near-Carbon success with about 24% less quota and 19% faster runs. We covered /swarm's launch on Nov 19; what's new is the enterprise packaging, including admin switches for /swarm because, in Google's words, parallel agents spend quota faster than one chat.",
+   "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-swarm-and-orchestrator-in-antigravity-as-a-team",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 865
+  },
+  {
+   "id": "2026-12-17-learning-coordination-from-drift-in-llm-based-multi-agent-sy",
+   "beat": "swarms",
+   "date": "2026-12-17",
+   "title": "Learning Coordination from Drift in LLM-Based Multi-Agent Systems (DriCo)",
+   "author": "Sangeun Park, Guhyeon Kang, Minhae Kwon (arXiv)",
+   "summary": "This paper names 'coordination drift', where each agent's locally sensible choices add up to conflicting sub-goals, duplicated work and loops, and proposes a trained coordinator that rewrites a shared team context when drift shows up, tested on a new LLM-Overcooked benchmark. It gives you vocabulary and three measurable failure counts (unresolved conflicts, redundant sub-goals, execution loops) to watch in any swarm you run.",
+   "url": "https://arxiv.org/abs/2612.20517",
+   "also_fits": [],
+   "seq": 866
+  },
+  {
+   "id": "2026-12-17-aux-build-789-adds-swarm-any-chat-becomes-a-coordinator",
+   "beat": "swarms",
+   "date": "2026-12-17",
+   "title": "Aux build 789 adds Swarm: any chat becomes a coordinator",
+   "author": "Aux",
+   "summary": "Aux's Dec 10 build lets you type /swarm in any chat to turn it into a coordinator that gives each worker its own Git branch, adds a narrator and a stall monitor, merges when tests pass, and routes worker approval requests back to you, with a board you can follow from iPhone. The narrator, stall monitor and approval routing are design patterns worth copying for any team-of-agents setup.",
+   "url": "https://withaux.com/changelog/789",
+   "also_fits": [],
+   "seq": 867
+  },
+  {
+   "id": "2026-12-17-omega-v1-0-0-open-source-framework-for-long-running-agent-te",
+   "beat": "swarms",
+   "date": "2026-12-17",
+   "title": "Omega v1.0.0: open-source framework for long-running agent teams",
+   "author": "Future AGI",
+   "summary": "Future AGI released Omega 1.0 under Apache-2.0 on Dec 10, a TypeScript and Python framework for long-running, proactive agents and multi-agent teams with a CLI, local Studio and VS Code extension. It's a fresh open-source option to compare against LangGraph and similar frameworks if you want to self-host persistent agent teams.",
+   "url": "https://github.com/future-agi/omega/releases/tag/v1.0.0",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 868
+  },
+  {
+   "id": "2026-12-17-cognition-launches-devin-red-teaming-an-orchestration-of-att",
+   "beat": "swarms",
+   "date": "2026-12-17",
+   "title": "Cognition launches Devin Red Teaming, an orchestration of attack agents",
+   "author": "Cognition",
+   "summary": "Cognition's Dec 7 launch runs an orchestration of agents that attack your live and internal systems like an attacker would, then ties findings back to your code and proposes fixes, with one free campaign per organization through January 2027 according to Cognition. Cognition frames it as answering attacker swarms with defender swarms, a framing a finance and crypto company will hear more of.",
+   "url": "https://devin.ai/blog/red-teaming",
+   "also_fits": [
+    "ai-security"
+   ],
+   "seq": 869
   },
   {
    "id": "2026-12-16-grok-bot-routines-now-run-as-scripts-through-code-mode",
