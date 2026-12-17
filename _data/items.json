@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-16T09:29:37-06:00",
+ "updated": "2026-12-17T07:47:48-06:00",
  "issues": [
+  {
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "summary": "News covers SpaceXSI's Grok Build enterprise release (Windows cloud agents, HTTP secrets, custom roles), Matt Palmer's what's-new video for Dec 15, one-click ticket buying, Microsoft making Grok generally available across Copilot, and Netlify adding Grok Build. Using Grok Bot well has a routine template, a Pages guide, a beginner guide, a Build-orchestration pattern, a code mode prompt, a ranked habits chart, Michael Fenech's first Space, a skills repo and an outside routine trigger. The by-function section covers finance, operations, product, marketing, and sales and BD, mostly from SpaceXSI's own workshops. Competitors covers the Gemini agent in Workspace Business plans, Copilot Studio agent triggers, and a six-agent comparison."
+  },
   {
    "beat": "grok-bot",
    "date": "2026-12-16",
@@ -488,6 +493,286 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-17-grok-build-enterprise-updates-windows-cloud-agents-environme",
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "title": "Grok Build enterprise updates: Windows cloud agents, environments as code, HTTP secrets and custom roles",
+   "author": "SpaceXSI",
+   "summary": "SpaceXSI's December Grok Build release lets cloud agents run on their own Windows VMs (in beta) and adds environments declared in .cursor/environment.json, HTTP secrets that keep credentials out of agent VMs, a Project API for starting agent work from tickets or CI, and custom RBAC roles. HTTP secrets and custom roles are the controls you'd want in place before giving cloud agents to more Etherealize engineers, and the Project API is a way for a Grok Bot routine to kick off Build work directly.",
+   "url": "https://grok.com/news/grok-build-enterprise-updates",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 840
+  },
+  {
+   "id": "2026-12-17-matt-palmer-s-what-s-new-video-for-dec-15-apple-watch-point",
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "title": "Matt Palmer's what's-new video for Dec 15: Apple Watch, Point and Chat, Pages 2.0 and team Bot changes",
+   "author": "Matt Palmer (SpaceXSI)",
+   "summary": "Matt Palmer, who works on Grok Bot and Grok Build at SpaceXSI, posted an 8-minute walkthrough of this week's updates: a Grok Bot Apple Watch app, Point and Chat on desktop, dinner reservations, personal finance tools, Pages 2.0 with click-to-edit and live data, an in-chat cart, X livestreams, Tesla voice, Canada and UK calls, and team Bot changes. The Pages 2.0 and team Bot segments are the parts worth showing colleagues; most of the rest is personal use, and the public changelog still lists 1.11.3 as the latest release.",
+   "url": "https://x.com/mattyp/status/2133252259081539722",
+   "also_fits": [],
+   "seq": 841
+  },
+  {
+   "id": "2026-12-17-grok-bot-can-now-buy-event-tickets-in-one-click",
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "title": "Grok Bot can now buy event tickets in one click",
+   "author": "Grok Bot (@bot)",
+   "summary": "The official Grok Bot account says Bots can now find and buy tickets for movies, concerts, games and shows nearby in one click. It's a personal feature, but it's one more purchase flow to cover in company guidance on what Bots may buy and with which cards.",
+   "url": "https://x.com/bot/status/2133260512884568351",
+   "also_fits": [],
+   "seq": 842
+  },
+  {
+   "id": "2026-12-17-microsoft-makes-grok-models-generally-available-across-copil",
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "title": "Microsoft makes Grok models generally available across Copilot",
+   "author": "Microsoft (Xia Song)",
+   "summary": "Microsoft says it is rolling Grok models out beyond its Frontier program, in Copilot Chat, Copilot Cowork, Word, Excel, PowerPoint and Copilot Studio, paid with Copilot Credits, and its message center notice MC1595002 says the SpaceXSI subprocessor setting will switch to all users on January 21, 2027 for organizations that haven't set it. It matters if Etherealize or a partner runs Microsoft 365 Copilot, because an admin there has to choose that setting before January 21.",
+   "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in-microsoft-copilot/4582112",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 843
+  },
+  {
+   "id": "2026-12-17-netlify-adds-grok-build-to-agent-runners",
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "title": "Netlify adds Grok Build to Agent Runners",
+   "author": "Netlify",
+   "summary": "Netlify added Grok Build as an agent in Agent Runners next to Claude Code, Codex, Antigravity, Muse and OpenCode, and made Grok models work in its AI Gateway with no configuration. It shows Grok Build showing up inside third-party developer platforms, which is useful context when comparing it with the other coding agents Etherealize engineers use.",
+   "url": "https://www.netlify.com/changelog/xai-grok-models-ai-gateway/",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 844
+  },
+  {
+   "id": "2026-12-17-a-template-for-writing-a-reliable-grok-bot-routine",
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "title": "A template for writing a reliable Grok Bot routine",
+   "author": "Whisker Beacon",
+   "summary": "Tutorial: Whisker Beacon's guide gives a fill-in routine template with a trigger, bounded input, freshness check, exact output, approval stop, action cap and exception rules, and says to prove the task by hand and save it as a skill before scheduling it. It's a ready-made checklist for the routine-writing part of the AI Fluency program.",
+   "url": "https://whiskerbeacon.com/guides/routines-best-practices/",
+   "also_fits": [],
+   "seq": 845
+  },
+  {
+   "id": "2026-12-17-grok-bot-pages-you-edit-with-comments-and-keep-current-with",
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "title": "Grok Bot Pages you edit with comments and keep current with live data",
+   "author": "Swarm School",
+   "summary": "Tutorial: Swarm School's guide (updated Dec 14) explains how to have Grok Bot build reports, memos and dashboards as Pages, change them by commenting on any part, and pull live numbers from connected apps. It's a short explainer to hand people now that Pages 2.0 is out, since Pages are the easiest way to share Bot output with people who don't use Grok Bot.",
+   "url": "https://swarm.school/guides/grok-bot-pages/",
+   "also_fits": [],
+   "seq": 846
+  },
+  {
+   "id": "2026-12-17-the-ultimate-guide-to-grok-agents",
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "title": "The Ultimate Guide to Grok Agents",
+   "author": "@0xSynshiro",
+   "summary": "Tutorial: A long X article that walks from a first Bot to a coordinated team, with prompts for setup, memory, skills, connected apps and automation. It's general rather than deep, but it works as beginner reading for new Etherealize users before their first check-in.",
+   "url": "https://x.com/0xSynshiro/status/2133208409130270825",
+   "also_fits": [],
+   "seq": 847
+  },
+  {
+   "id": "2026-12-17-using-grok-bot-to-run-a-grok-build-prototype-and-three-revie",
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "title": "Using Grok Bot to run a Grok Build prototype and three reviewer agents on different models",
+   "author": "@SamE1311025",
+   "summary": "Example: SamE1311025 shares a Grok Bot plan where one Grok Build cloud agent builds a prototype and three more agents, each pinned to a different non-Anthropic model, use it and write feedback that the Bot puts side by side. Pinning a specific model per reviewer instead of Auto is a pattern worth copying for any review step where you want independent opinions.",
+   "url": "https://x.com/SamE1311025/status/2133338381321129991",
+   "also_fits": [
+    "swarms"
+   ],
+   "seq": 848
+  },
+  {
+   "id": "2026-12-17-a-prompt-for-checking-which-routines-now-run-as-scripts-unde",
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "title": "A prompt for checking which routines now run as scripts under code mode",
+   "author": "Marco (@marco_agix)",
+   "summary": "Example: Marco suggests asking your Bot to \"List my routines that now run as scripts. Ask me before you change what any of them sends.\" after the Dec 15 code mode change. It's an easy prompt to give Etherealize users so they can see what code mode changed in their routines without anything being sent.",
+   "url": "https://x.com/marco_agix/status/2133283851287871621",
+   "also_fits": [],
+   "seq": 849
+  },
+  {
+   "id": "2026-12-17-32-grok-bot-habits-ranked-from-241-x-posts",
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "title": "32 Grok Bot habits ranked from 241 X posts",
+   "author": "Joe (@JoeTalksAI)",
+   "summary": "Example: Joe says he went through 241 Grok Bot posts on X and ranked 32 habits from free wins to ones that waste effort, and argues that setup, especially a chief of staff Bot over sub-Bots, matters more than prompting. The chart is a quick way to see which habits the community thinks pay off, for comparison with what the AI Fluency program teaches.",
+   "url": "https://x.com/JoeTalksAI/status/2133361832320774384",
+   "also_fits": [],
+   "seq": 850
+  },
+  {
+   "id": "2026-12-17-grok-bot-spaces-1-tips-best-practices-and-q-a",
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "title": "Grok Bot Spaces #1: tips, best practices and Q&A",
+   "author": "Michael Fenech",
+   "summary": "Video: Michael Fenech, whose routine and memory experiments have shown up here before, hosted his first X Space on Grok Bot tips and best practices with a Q&A, and posted the recording. It's worth a listen for questions real users are asking, which can feed the internal FAQ.",
+   "url": "https://x.com/Michael_Fenech_/status/2133366399586472076",
+   "also_fits": [],
+   "seq": 851
+  },
+  {
+   "id": "2026-12-17-grokbot-skills-reusable-skill-md-playbooks-for-grok-bot",
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "title": "grokbot-skills: reusable SKILL.md playbooks for Grok Bot",
+   "author": "bostonaholic (GitHub)",
+   "summary": "Template: An open GitHub repo of reusable skills written as SKILL.md playbooks for Grok Bot and Cursor agents, covering routines, workflows and agent best practices, last updated Dec 16. It's a place to look for skill patterns to adapt before writing Etherealize's own from scratch.",
+   "url": "https://github.com/bostonaholic/grokbot-skills",
+   "also_fits": [],
+   "seq": 852
+  },
+  {
+   "id": "2026-12-17-ayewatch-can-now-start-grok-bot-routines-from-its-alerts",
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "title": "AyeWatch can now start Grok Bot routines from its alerts",
+   "author": "AyeWatch",
+   "summary": "Example: AyeWatch, a monitoring tool where you describe what to watch in plain English, says its alerts can now start a Grok Bot routine that does the follow-up work. It's an example of an outside service triggering routines, which could cover watch jobs that don't have a native trigger.",
+   "url": "https://x.com/ayewatchai/status/2133241842208739643",
+   "also_fits": [],
+   "seq": 853
+  },
+  {
+   "id": "2026-12-17-how-spacexsi-s-finance-team-built-five-order-to-cash-bots",
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "title": "How SpaceXSI's finance team built five order-to-cash Bots",
+   "author": "Grok (YouTube)",
+   "summary": "Finance: In this Nov 27 workshop, SpaceXSI's Paul Bains, Will Smerdon and Noah Zender show Provisioning, Billing, Billing Support, Collections and Cash Applications Bots, with each Bot's instructions kept in a code repo where changes need a second person's pull request approval and new Bots earning autonomy in four stages. The code-reviewed rulebook and staged autonomy are directly reusable for any Etherealize finance or operations Bot.",
+   "url": "https://www.youtube.com/watch?v=hr4I3kKpNBc",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 854
+  },
+  {
+   "id": "2026-12-17-grok-bot-for-enterprise-teams-putting-bots-to-work-across-de",
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "title": "Grok Bot for enterprise teams: putting Bots to work across departments",
+   "author": "Grok (YouTube)",
+   "summary": "Operations: In this Oct 29 workshop, SpaceXSI's Santi Garza and Anahita Sahu show how to pick jobs for Bots by asking who you'd hire first, then build a competitive intel Bot that becomes a director with three Bots reporting to it. The who-would-you-hire-first framing is a good opener for department kickoffs in the rollout.",
+   "url": "https://www.youtube.com/watch?v=jcKcAfJtTlk",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 855
+  },
+  {
+   "id": "2026-12-17-meet-team-bots-a-live-look-at-a-product-team-s-shared-bot",
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "title": "Meet Team Bots: a live look at a product team's shared Bot",
+   "author": "Grok (YouTube)",
+   "summary": "Product: In this Nov 12 workshop, SpaceXSI's Akshat Agrawal and Beatrice Del Negro demo Mimi, a team Bot that triages issues in Slack and keeps a Linear backlog current, and show how a customer uses Team Bots across the insurance lifecycle. It's a concrete model for a shared team Bot at Etherealize instead of everyone running separate personal Bots.",
+   "url": "https://www.youtube.com/watch?v=FNQkRPR4h2Y",
+   "also_fits": [],
+   "seq": 856
+  },
+  {
+   "id": "2026-12-17-taking-a-field-marketing-event-from-idea-to-guest-list-with",
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "title": "Taking a field marketing event from idea to guest list with six Bots",
+   "author": "Grok (YouTube)",
+   "summary": "Marketing: In this Oct 21 workshop, SpaceXAI's Jenna Nanpei and Alex Zakoor split a field marketing campaign into six steps, each run by its own Bot, from trend scanning to registration, outbound and approvals, with Bots handing off to the next step. Etherealize runs events, so this is close to a copyable setup for the events and marketing team.",
+   "url": "https://www.youtube.com/watch?v=VSaeKaC2Tck",
+   "also_fits": [],
+   "seq": 857
+  },
+  {
+   "id": "2026-12-17-how-to-reverse-engineer-viral-content-with-grok-bot",
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "title": "How to reverse engineer viral content with Grok Bot",
+   "author": "@oatmilkbuilds",
+   "summary": "Marketing: A long X article that lays out a content research setup in Grok Bot: skills that define which creators to study and how to spot outliers, routines that run them on a schedule, and Bots that analyze why posts worked. It's a usable template for a social or content research Bot for Etherealize's marketing team.",
+   "url": "https://x.com/oatmilkbuilds/status/2133237640795242627",
+   "also_fits": [],
+   "seq": 858
+  },
+  {
+   "id": "2026-12-17-the-marketer-s-guide-to-grok-bots",
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "title": "The Marketer's Guide to Grok Bots",
+   "author": "Robert Gillespie",
+   "summary": "Marketing: Robert Gillespie, who says most of his AI work happens in Claude, explains what Grok Bots are, what they cost, which marketing Bots to build first and where he draws the line on what they do alone. A marketer comparing it with Claude makes this a fair read to share with Etherealize's marketing people.",
+   "url": "https://getmarketingwithai.substack.com/p/the-marketers-guide-to-grok-bots",
+   "also_fits": [],
+   "seq": 859
+  },
+  {
+   "id": "2026-12-17-how-8-grok-bots-run-my-outbound-and-booked-27-meetings",
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "title": "How 8 Grok Bots run my outbound and booked 27 meetings",
+   "author": "Xavier Caffrey (OneAway)",
+   "summary": "Sales and BD: Xavier Caffrey describes an outbound setup with one Bot per funnel step (campaign plan, lead list, enrichment, copy, replies, call prep and CRM updates) and three points where he checks their work, and credits most of his 27 meetings to how fast the Bots reply to interested leads. It's a specific design the BD team could compare with what they do in Twenty today.",
+   "url": "https://oneaway.io/blog/grok-bot-outbound",
+   "also_fits": [],
+   "seq": 860
+  },
+  {
+   "id": "2026-12-17-google-brings-the-gemini-agent-to-workspace-business-plans",
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "title": "Google brings the Gemini agent to Workspace Business plans",
+   "author": "Google Workspace",
+   "summary": "Google says Business Standard and Business Plus plans now include the Gemini agent across Gmail, Docs, Drive, Calendar and Chat, with scheduled multi-step tasks, reusable skills and admin-approved connectors under one policy set. If Etherealize is on one of those Workspace plans, people already have a competing agent built in, so the rollout should say when to use which.",
+   "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 861
+  },
+  {
+   "id": "2026-12-17-agent-triggers-in-copilot-studio-are-generally-available",
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "title": "Agent triggers in Copilot Studio are generally available",
+   "author": "Microsoft",
+   "summary": "Microsoft says agent triggers in Copilot Studio reached general availability on December 15, so agents can run on a schedule or when something happens in a connected service, such as a new SharePoint item or email, billed in Copilot Credits. It's Microsoft's version of Grok Bot's event and schedule routines, useful when comparing products.",
+   "url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/authoring-add-event-trigger",
+   "also_fits": [],
+   "seq": 862
+  },
+  {
+   "id": "2026-12-17-six-personal-agents-compared-dots-muse-grok-bot-openclaw-her",
+   "beat": "grok-bot",
+   "date": "2026-12-17",
+   "title": "Six personal agents compared: Dots, Muse, Grok Bot, OpenClaw, Hermes and MausBot",
+   "author": "@JPuurnomoa",
+   "summary": "A short comparison of three closed agents (ChatGPT Dots, Meta Muse, Grok Bot) and three open source ones (OpenClaw, Hermes, MausBot), noting that OpenClaw runs commands with full access by default. The security note is the useful part when people at Etherealize ask about running open source agents on work machines.",
+   "url": "https://x.com/JPuurnomoa/status/2133448289597210656",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 863
+  },
   {
    "id": "2026-12-16-grok-bot-routines-now-run-as-scripts-through-code-mode",
    "beat": "grok-bot",
