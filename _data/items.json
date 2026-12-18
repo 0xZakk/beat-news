@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:35:12-06:00",
+ "updated": "2026-12-18T09:04:31-06:00",
  "issues": [
   {
    "beat": "grok-bot",
@@ -10,6 +10,11 @@
    "beat": "ai-enablement",
    "date": "2026-12-18",
    "summary": "Six new reports and finance rollouts from this week look at how companies are moving from basic AI access to agent workflows and shared enablement. OpenAI published enterprise usage benchmarks showing the gap between top adopters and median firms widening to 8.1x, while J.P. Morgan Private Bank and Bank of Singapore detailed live multi-agent deployments for advisors and portfolio managers. New surveys from Bain & Company and Gartner highlight where rollouts stall: training new hires on agents, evaluating AI judgment, embedding business-line champions, and sharing C-suite accountability for workforce enablement."
+  },
+  {
+   "beat": "agentic-engineering",
+   "date": "2026-12-18",
+   "summary": "Six concrete write-ups from teams running coding agents in production: Databricks details how 700+ software factories on Omnigent choose between orchestrator-worker, fan-out, and persistent specialist patterns; Shopify walks through the local JSON spec runner and shared task board behind its 90-day Rust rewrite; Dexter's two-person team breaks down its four-session PR factory; OpenAI outlines how to prune bloated skills and AGENTS.md files for GPT-6 Astra; Careem maps its specialist-agent SDLC and human approval gates; and Armin Ronacher examines why teams are choosing Rust for agent-written services."
   },
   {
    "beat": "swarms",
@@ -893,6 +898,80 @@
    "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-16-gartner-survey-finds-only-24-percent-of-executives-say-their-c-suite-shares-accountability-for-technology-workforce-enablement-outcomes",
    "also_fits": [],
    "seq": 907
+  },
+  {
+   "id": "2026-12-18-databricks-how-databricks-runs-700-software-factories-on-omn",
+   "beat": "agentic-engineering",
+   "date": "2026-12-18",
+   "title": "Databricks: How Databricks runs 700+ software factories on Omnigent",
+   "author": "Evelyn Hur, Elise Gonzales, and Julie Mills (Databricks)",
+   "summary": "Databricks engineers describe running more than 700 internal software factories on Omnigent that merged 46,000 PRs last month using fixed step-by-step workflows, isolated sandboxes, cross-harness memory, and three coordination patterns: orchestrator-worker for migrations, fan-out scored against deterministic benchmarks for performance tuning, and long-lived specialists for CI build watching. For Zakk, encoding validation steps directly into a workflow so agents cannot skip checks—and separating orchestrator-worker tasks from fan-out benchmark races—is a concrete template for structuring repeatable engineering automations.",
+   "url": "https://www.databricks.com/blog/how-databricks-runs-700-software-factories-omnigent",
+   "also_fits": [
+    "swarms"
+   ],
+   "seq": 908
+  },
+  {
+   "id": "2026-12-18-shopify-90-day-storefront-renderer-rewrite-in-rust-with-a-cl",
+   "beat": "agentic-engineering",
+   "date": "2026-12-18",
+   "title": "Shopify: 90-day Storefront Renderer rewrite in Rust with a closed-loop software factory",
+   "author": "Logan Martel (Shopify)",
+   "summary": "Shopify rewrote its Ruby Storefront Renderer in Rust ahead of Black Friday by building a closed-loop factory first—language-agnostic JSON Given-When-Then specs with strict known_failure marks, out-of-band differential testing to auto-generate new specs, and a shared message board called Usenet where parallel agents claim specs and file paths with expiring leases—merging nearly 20,000 PRs in 90 days. Zakk can borrow both the strict known_failure spec pattern (where an unexpected pass fails CI until the mark is removed) and the lightweight path-claiming lease board to keep parallel coding agents from colliding on the same files.",
+   "url": "https://shopify.engineering/rust",
+   "also_fits": [
+    "formal-verification"
+   ],
+   "seq": 909
+  },
+  {
+   "id": "2026-12-18-dexter-how-a-two-person-engineering-team-shipped-2-500-prs-i",
+   "beat": "agentic-engineering",
+   "date": "2026-12-18",
+   "title": "Dexter: How a two-person engineering team shipped 2,500 PRs in a month",
+   "author": "Vincent Garrigues, Torben Rapp, and Bella Wu (Dexter)",
+   "summary": "Dexter's two developers report merging 2,465 PRs in November (23 times their 2025 monthly average) by spending 20% of their engineering time on an internal Factory that spawns four parallel agent sessions per task—Work, Code Review, Risk, and Usability—with automatic merge-queue recovery and repo-level risk rules that decide what auto-merges versus what needs a human. Splitting review into dedicated Code Review, Risk-classification, and Usability sessions with an explicit risk threshold for human review is a practical pattern Zakk can test on high-volume repos.",
+   "url": "https://engineering.getdexter.co/2026/12/12/how-we-shipped-2500-prs-last-month",
+   "also_fits": [],
+   "seq": 910
+  },
+  {
+   "id": "2026-12-18-openai-rethinking-skills-agents-md-and-prompts-for-gpt-6-ast",
+   "beat": "agentic-engineering",
+   "date": "2026-12-18",
+   "title": "OpenAI: Rethinking skills, AGENTS.md, and prompts for GPT-6 Astra",
+   "author": "OpenAI",
+   "summary": "OpenAI's developer guide explains how legacy agent instructions degrade performance on GPT-6 Astra and recommends keeping skill descriptions short and narrow so the harness does not truncate them, turning multi-workflow skills into thin progressive-disclosure routers, replacing 'read all docs before every edit' rules in AGENTS.md with contextual pointers and explicit safe-workflow permissions, and defining completion criteria up front so the model does not stop after a first pass. Zakk can audit his team's existing skills and AGENTS.md files against this checklist to cut wasted context and remove overly restrictive handholding left over from older models.",
+   "url": "https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra",
+   "also_fits": [],
+   "seq": 911
+  },
+  {
+   "id": "2026-12-18-careem-agentic-sdlc-with-specialist-agents-and-written-contr",
+   "beat": "agentic-engineering",
+   "date": "2026-12-18",
+   "title": "Careem: Agentic SDLC with specialist agents and written contracts",
+   "author": "Careem Engineering",
+   "summary": "Careem outlines how it wired product, UX research, data, engineering, security, QA, and ops into two closed loops on its internal SuperAgent platform—an Autonomous loop led by AI Falcon for routine Jira-to-PR tickets and an Interactive loop for feature work—reporting that over 90% of PRs now contain AI-written code and deployments per engineer are up more than 80% year over year. Careem's explicit approval gate policy—requiring human sign-off on PRDs, RFCs, and merges except for routine low-tier services—gives Zakk a clear governance split when deciding where humans stay in the loop.",
+   "url": "https://blog.careem.com/posts/agentic-sdlc-at-careem-running-the-software-life-cycle-with-ai-agents",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 912
+  },
+  {
+   "id": "2026-12-18-armin-ronacher-why-engineering-teams-are-moving-agent-writte",
+   "beat": "agentic-engineering",
+   "date": "2026-12-18",
+   "title": "Armin Ronacher: Why engineering teams are moving agent-written services to Rust",
+   "author": "Armin Ronacher",
+   "summary": "Armin Ronacher observes that teams—citing Kately Lesse's Pragmatic Engineer interview on Anthropic migrating its Python API server to Rust mostly automated without prior Rust expertise—are choosing Rust over Go for coding agents because the type system and borrow checker catch errors before runtime, while warning that Rust's slow compile times and disk footprint create real friction when running many agents concurrently. For Zakk, this is a useful signal when choosing languages or compiler-enforced checks for agent-heavy services: stronger compile-time verification pays off, but build speed and workspace caching quickly become the bottleneck under parallel agent runs.",
+   "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+   "also_fits": [
+    "formal-verification"
+   ],
+   "seq": 913
   },
   {
    "id": "2026-12-17-grok-build-enterprise-updates-windows-cloud-agents-environme",
