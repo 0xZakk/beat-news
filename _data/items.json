@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-18T07:46:57-06:00",
+ "updated": "2026-12-18T08:35:12-06:00",
  "issues": [
   {
    "beat": "grok-bot",
    "date": "2026-12-18",
    "summary": "News covers Grok Bot 1.12.1 (team Bots messaging each other in Slack, PR cards, usage-limit request cards, admin phone-call controls and Ubuntu cloud agents), 150+ new connectors with one-click Google Workspace and Microsoft 365 linking, and opening individual Bots in standalone desktop windows. Using Grok Bot well covers a git-based multi-bot team harness, SpaceXSI's five-step guide to building popular internal Team Bots, the official Granola integration guide, Lauren Tan's Dr. Eggbot v2 template, usage-burn optimization with Event Triggers and Code Mode, routing other models through Grok Bot, an audit of all 56 official templates, three GitHub skill and template catalogs, and a 20-feature walkthrough. The by-function section covers sales and BD and marketing from SpaceXSI's Dec 16 guides. Competing and adjacent agent assistants covers DuskBot, Google opening Gemini Mac computer use to free users, Dust's Microsoft Office add-in and interactive Frames, a community comparison of Grok Bot alternatives, and Manus joinable team projects."
+  },
+  {
+   "beat": "ai-enablement",
+   "date": "2026-12-18",
+   "summary": "Six new reports and finance rollouts from this week look at how companies are moving from basic AI access to agent workflows and shared enablement. OpenAI published enterprise usage benchmarks showing the gap between top adopters and median firms widening to 8.1x, while J.P. Morgan Private Bank and Bank of Singapore detailed live multi-agent deployments for advisors and portfolio managers. New surveys from Bain & Company and Gartner highlight where rollouts stall: training new hires on agents, evaluating AI judgment, embedding business-line champions, and sharing C-suite accountability for workforce enablement."
   },
   {
    "beat": "swarms",
@@ -812,6 +817,82 @@
     "ai-enablement"
    ],
    "seq": 901
+  },
+  {
+   "id": "2026-12-18-openai-enterprise-signals-frontier-firms-generate-8-1x-as-ma",
+   "beat": "ai-enablement",
+   "date": "2026-12-18",
+   "title": "OpenAI Enterprise Signals: frontier firms generate 8.1x as many output tokens per active user as typical firms",
+   "author": "OpenAI",
+   "summary": "OpenAI's December 15 Enterprise Signals report analyzes its enterprise usage data and finds that the top 10% of firms generated 8.1 times as many output tokens per active user as median firms in November (up from 4.9x in May), with agentic products accounting for 76% of output tokens and over 30% of weekly active users failing to connect plugins they already have access to. The finding that occupation gaps are twice as wide as industry gaps and that plugin connection lags behind access points to specific levers for Zakk: getting non-technical staff to connect workplace tools and adopt skills and scheduled tasks.",
+   "url": "https://openai.com/signals/enterprise-data/",
+   "also_fits": [
+    "agents",
+    "grok-bot"
+   ],
+   "seq": 902
+  },
+  {
+   "id": "2026-12-18-j-p-morgan-private-bank-rolls-out-25-specialized-ai-agents-b",
+   "beat": "ai-enablement",
+   "date": "2026-12-18",
+   "title": "J.P. Morgan Private Bank rolls out 25+ specialized AI agents behind one interface for wealth management advisors",
+   "author": "J.P. Morgan Private Bank",
+   "summary": "J.P. Morgan Private Bank launched the third generation of its advisor AI platform on December 17, putting more than 25 specialized agents for meeting prep, market research, wealth planning, document creation, and firm processes behind one interface with a daily Morning Brief for Private Bank and Wealth Management advisors. Hiding multi-agent orchestration behind a single interface that adapts to each advisor's workflow is a practical pattern for rolling out internal agents at a finance firm without asking staff to switch between separate tools.",
+   "url": "https://www.prnewswire.com/news-releases/jp-morgan-private-bank-launches-latest-ai-assistant-302970969.html",
+   "also_fits": [
+    "agents",
+    "swarms"
+   ],
+   "seq": 903
+  },
+  {
+   "id": "2026-12-18-bain-company-survey-83-of-large-companies-deploy-ai-across-f",
+   "beat": "ai-enablement",
+   "date": "2026-12-18",
+   "title": "Bain & Company survey: 83% of large companies deploy AI across functions, but only 9% have redesigned work, talent, and operating models",
+   "author": "Bain & Company",
+   "summary": "Bain & Company's December 16 survey of more than 600 executives at 5,000+ employee firms finds that while 69% monitor AI licensing costs, only 39% teach new hires to work with AI agents, 35% are redesigning learning and development for AI, and 26% assess employees' judgment and oversight of AI. The gap between tracking seat spend and measuring how staff supervise AI gives Zakk concrete data for building enablement metrics around changed workflows and judgment rather than license counts.",
+   "url": "https://www.bain.com/about/media-center/press-releases/2026/po-survey-on-ai-and-the-workforce/",
+   "also_fits": [],
+   "seq": 904
+  },
+  {
+   "id": "2026-12-18-bank-of-singapore-deploys-agentic-equities-intelligence-engi",
+   "beat": "ai-enablement",
+   "date": "2026-12-18",
+   "title": "Bank of Singapore deploys agentic equities intelligence engine AEIOU to triple its eligible stock universe",
+   "author": "Bank of Singapore",
+   "summary": "Bank of Singapore announced on December 16 that its Chief Investment Office Investment Institute built AEIOU, an internal agentic AI engine that analyzes more than 16,000 stocks across over 35 markets for its Discretionary Portfolio Management team and is expected to triple the eligible stock universe for client portfolios. It is a concrete institutional finance deployment measured by an investment-coverage outcome rather than self-reported hours saved.",
+   "url": "https://www.bankofsingapore.com/media-releases/2026/bank-of-singapore-harnesses-agentic-ai-for-equities-intelligence-tripling-its-eligible-stock-universe-for-dpm.html",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 905
+  },
+  {
+   "id": "2026-12-18-gartner-survey-92-of-organizations-use-ai-in-at-least-one-pr",
+   "beat": "ai-enablement",
+   "date": "2026-12-18",
+   "title": "Gartner survey: 92% of organizations use AI in at least one process, but only 41% have a formal AI governance framework",
+   "author": "Gartner",
+   "summary": "Gartner's December 14 survey of 697 AI leaders reports that 44% cite a shortage of qualified staff as their top governance barrier, 44% lack mandatory role-specific AI literacy and risk training, 43% do not use embedded business-line AI stewards or champions, and 74% lack fast-track approvals for mature teams. Those numbers support pairing role-specific training and embedded champions with lightweight governance instead of relying only on technical controls.",
+   "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-14-gartner-survey-finds-only-41-percent-of-organizations-have-a-formal-ai-governance-framework",
+   "also_fits": [
+    "ai-security"
+   ],
+   "seq": 906
+  },
+  {
+   "id": "2026-12-18-gartner-survey-only-24-of-executives-say-their-c-suite-share",
+   "beat": "ai-enablement",
+   "date": "2026-12-18",
+   "title": "Gartner survey: only 24% of executives say their C-suite shares accountability for technology workforce enablement",
+   "author": "Gartner",
+   "summary": "Gartner's December 16 survey of 251 C-suite executives at $1B+ commercial companies finds that 22% of employees under non-technology leaders support technology activities and nearly 25% of non-IT operating budgets go to technology, yet only 24% say their C-suite shares accountability for workforce enablement outcomes. As business teams take on more AI tools and budget directly, enablement works better when functional leaders share ownership of it rather than leaving it solely to an AI or IT team.",
+   "url": "https://www.gartner.com/en/newsroom/press-releases/2026-12-16-gartner-survey-finds-only-24-percent-of-executives-say-their-c-suite-shares-accountability-for-technology-workforce-enablement-outcomes",
+   "also_fits": [],
+   "seq": 907
   },
   {
    "id": "2026-12-17-grok-build-enterprise-updates-windows-cloud-agents-environme",
