@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-17T09:06:58-06:00",
+ "updated": "2026-12-18T07:46:57-06:00",
  "issues": [
+  {
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "summary": "News covers Grok Bot 1.12.1 (team Bots messaging each other in Slack, PR cards, usage-limit request cards, admin phone-call controls and Ubuntu cloud agents), 150+ new connectors with one-click Google Workspace and Microsoft 365 linking, and opening individual Bots in standalone desktop windows. Using Grok Bot well covers a git-based multi-bot team harness, SpaceXSI's five-step guide to building popular internal Team Bots, the official Granola integration guide, Lauren Tan's Dr. Eggbot v2 template, usage-burn optimization with Event Triggers and Code Mode, routing other models through Grok Bot, an audit of all 56 official templates, three GitHub skill and template catalogs, and a 20-feature walkthrough. The by-function section covers sales and BD and marketing from SpaceXSI's Dec 16 guides. Competing and adjacent agent assistants covers DuskBot, Google opening Gemini Mac computer use to free users, Dust's Microsoft Office add-in and interactive Frames, a community comparison of Grok Bot alternatives, and Manus joinable team projects."
+  },
   {
    "beat": "swarms",
    "date": "2026-12-17",
@@ -503,6 +508,311 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-18-grok-bot-1-12-1-team-bots-messaging-in-slack-pr-cards-admin",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "Grok Bot 1.12.1: team Bots messaging in Slack, PR cards, admin phone-call switch and Ubuntu cloud agents",
+   "author": "SpaceXSI",
+   "summary": "Grok Bot 1.12.1 (Dec 16) adds Slack-based messaging between team Bots, PR cards in chat, in-app usage-limit upgrade requests for team members, an admin Phone calls toggle, and Ubuntu or blank-machine cloud agents. The admin phone-call control, self-serve limit requests, and Slack bot-to-bot messaging are directly relevant as you manage Etherealize's team plan and roll out shared Bots.",
+   "url": "https://grok.com/product/bot/changelog",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 877,
+   "allow_same_url": true
+  },
+  {
+   "id": "2026-12-18-150-new-grok-bot-connectors-and-one-click-google-workspace-a",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "150+ new Grok Bot connectors and one-click Google Workspace and Microsoft 365 setup",
+   "author": "@bot (SpaceXSI)",
+   "summary": "SpaceXSI announced on X that Grok Bot added more than 150 connectors this month and now lets users connect an entire Google Workspace or Microsoft 365 account in one click. One-click Google Workspace linking removes the biggest first-day onboarding friction when getting non-technical teammates started in the AI Fluency program.",
+   "url": "https://x.com/bot/status/2133703414232367600",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 878
+  },
+  {
+   "id": "2026-12-18-opening-any-grok-bot-in-its-own-desktop-window",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "Opening any Grok Bot in its own desktop window",
+   "author": "@CarolinaDill",
+   "summary": "Carolina Dill highlights a new desktop app option where right-clicking a Grok Bot and choosing New window pops that Bot out beside spreadsheets, email, or a second Bot. Running a Bot side by side with the work it is reviewing is a simple workflow habit worth showing during live enablement demos.",
+   "url": "https://x.com/CarolinaDill/status/2133806746250396049",
+   "also_fits": [],
+   "seq": 879
+  },
+  {
+   "id": "2026-12-18-grok-bot-harness-shared-kernel-house-rules-and-one-role-file",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "Grok Bot Harness: shared kernel, house rules and one role file per seat in git",
+   "author": "akashnaren (GitHub)",
+   "summary": "Harness: This open-source repository stores operating rules for a multi-bot Grok Bot team in git, layering a shared kernel, read-first house rules that park irreversible actions, and one role file per seat so repeat mistakes become versioned rules. Treating agent instructions as reviewable code in git is a clean template for managing Etherealize's shared Bots as the fleet grows.",
+   "url": "https://github.com/akashnaren/grok-bot-harness-public",
+   "also_fits": [
+    "agents",
+    "swarms"
+   ],
+   "seq": 880
+  },
+  {
+   "id": "2026-12-18-best-practices-for-building-team-bots-at-spacexsi",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "Best practices for building team Bots at SpaceXSI",
+   "author": "SpaceXSI Guides team",
+   "summary": "Guide: SpaceXSI's Dec 3 guide breaks down how they built their most widely used internal account-provisioning Team Bot in five steps: MCP integration, guided onboarding, reusable skills, dogfooding, and a dedicated support channel. The five-step rollout checklist maps closely onto how you are launching shared Bots and supporting teammates across Etherealize.",
+   "url": "https://grok.com/guides/bot/best-practices-for-building-team-bots",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 881
+  },
+  {
+   "id": "2026-12-18-grok-bot-for-granola-meeting-prep-follow-ups-and-linked-draf",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "Grok Bot for Granola: meeting prep, follow-ups and linked drafts",
+   "author": "SpaceXSI Guides team",
+   "summary": "Guide: SpaceXSI's official Granola guide walks through connecting Granola to Grok Bot to brief your day, draft follow-ups after every call, and turn meeting notes into docs, updates, and code with links back to the source meeting. Because you already use Granola, these patterns are ready to adapt for your own calls and share with teammates who record meetings.",
+   "url": "https://grok.com/guides/bot/grok-bot-for-granola",
+   "also_fits": [],
+   "seq": 882
+  },
+  {
+   "id": "2026-12-18-dr-eggbot-v2-a-grok-bot-that-designs-and-audits-other-bots",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "Dr. Eggbot v2: a Grok Bot that designs and audits other Bots",
+   "author": "Lauren Tan (SpaceXSI)",
+   "summary": "Template: Lauren Tan's marketplace template builds specialist Grok Bots with one job, one voice, and explicit anti-jobs, and includes healthcheck routines that audit transcripts for mixed context and bloated schedules. Sharing a meta-bot pattern like this helps teammates split overloaded general Bots into focused specialists before they burn through team usage.",
+   "url": "https://grok.com/marketplace/bots/dr-eggbot-v2",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 883
+  },
+  {
+   "id": "2026-12-18-cutting-grok-bot-usage-burn-with-event-triggers-and-code-mod",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "Cutting Grok Bot usage burn with Event Triggers and Code Mode",
+   "author": "@0xg4tsby",
+   "summary": "Guide: In an X Article, @0xg4tsby argues that because Grok Bot does not let users pick a cheaper model, routine design drives the whole bill, and compares timer-heavy setups against Event Triggers and Code Mode to cut token burn. The concrete before-and-after breakdown gives you practical guardrails to teach teammates who hit weekly limits early.",
+   "url": "https://x.com/0xg4tsby/status/2133653633270980659",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 884
+  },
+  {
+   "id": "2026-12-18-using-claude-chatgpt-codex-and-replit-through-grok-bot",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "Using Claude, ChatGPT, Codex and Replit through Grok Bot",
+   "author": "Michael Hyatt (@MichaelHyatt)",
+   "summary": "Guide: Michael Hyatt explains in an X Article how he keeps Grok Bot as his main workspace while still calling Claude, ChatGPT, Codex, and Replit daily without manually switching apps. This addresses a common objection from engineers and power users who worry that adopting Grok Bot locks them out of other models.",
+   "url": "https://x.com/MichaelHyatt/status/2133578127867605219",
+   "also_fits": [],
+   "seq": 885
+  },
+  {
+   "id": "2026-12-18-audit-of-all-56-official-grok-bot-templates-8-read-only-vs-4",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "Audit of all 56 official Grok Bot templates: 8 read-only vs. 48 action-taking",
+   "author": "@mistm1st",
+   "summary": "Analysis: @mistm1st read every description on SpaceXSI's 56-template marketplace page and found that only 8 Bots are strictly read-only (briefings, prep, and reporting) while 48 draft, update, send, or act, and shares a read-only sorting prompt. Starting new users on the 8 read-only templates is a practical way to sequence safe adoption before granting write permissions.",
+   "url": "https://x.com/mistm1st/status/2132570317780308040",
+   "also_fits": [
+    "ai-enablement",
+    "ai-security"
+   ],
+   "seq": 886
+  },
+  {
+   "id": "2026-12-18-grok-bot-skills-skill-md-templates-with-no-send-and-no-spend",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "grok-bot-skills: SKILL.md templates with no-send and no-spend safety rules",
+   "author": "skillsforbots (GitHub)",
+   "summary": "Skills: This GitHub repository collects free SKILL.md templates for Grok Bot that bake in standing safety defaults—no sending without approval, no spending, owner-only instructions, and ignoring instructions inside external content. The safety-starter skill is an easy baseline to borrow when writing Etherealize's internal skill library.",
+   "url": "https://github.com/skillsforbots/grok-bot-skills",
+   "also_fits": [
+    "ai-security"
+   ],
+   "seq": 887
+  },
+  {
+   "id": "2026-12-18-grok-bot-templates-template-spec-bot-ready-score-and-copy-pa",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "grok-bot-templates: template spec, Bot Ready score and copy-paste profile catalog",
+   "author": "Cobus Greyling (GitHub)",
+   "summary": "Templates: Cobus Greyling published a structured template kit with a Bot Ready rubric, team setups, skills, routines, and copy-paste profiles that require no local repo setup. Having a quick readiness checklist is useful when reviewing Bot proposals from different teams before putting them into production.",
+   "url": "https://github.com/cobusgreyling/grok-bot-templates",
+   "also_fits": [],
+   "seq": 888
+  },
+  {
+   "id": "2026-12-18-awesome-grokbot-4-990-status-checked-public-x-ai-bot-shares",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "awesome-grokbot: 4,990 status-checked public x.ai/bot shares",
+   "author": "kydlikebtc (GitHub)",
+   "summary": "Directory: This GitHub catalog indexes 4,990 public x.ai/bot share links with daily automated link checks, source attribution, and a searchable JSON schema. It is a fast reference when a teammate asks whether someone has already built a working Bot pattern for a niche workflow.",
+   "url": "https://github.com/kydlikebtc/awesome-grokbot",
+   "also_fits": [],
+   "seq": 889
+  },
+  {
+   "id": "2026-12-18-from-beginner-to-god-mode-20-grok-bot-features-and-35-prompt",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "From Beginner to God Mode: 20 Grok Bot features and 35+ prompts",
+   "author": "Wyndo (The AI Maker)",
+   "summary": "Walkthrough: Wyndo's Nov 5 guide walks through scaling from 7 Bots to more than 20 over two months, covering 20 specific Grok Bot features with 35+ copyable prompts. Its progression from basic chats to scheduled multi-bot workflows is a useful reference for structuring AI Fluency curriculum levels.",
+   "url": "https://aimaker.substack.com/p/grok-bot-guide-ai-agent-workflows",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 890
+  },
+  {
+   "id": "2026-12-18-prepare-for-sales-calls-with-confidence-using-grok-bot",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "Prepare for Sales Calls with Confidence Using Grok Bot",
+   "author": "SpaceXSI Guides team",
+   "summary": "Sales and BD: SpaceXSI's Dec 16 guide details a sales meeting-prep Bot that pulls context on why the meeting is happening, who is in the room, and what action items remain open before every call. This is a concrete pattern you can hand straight to Etherealize's BD team without touching CRM write permissions.",
+   "url": "https://grok.com/guides/bot/ai-agent-meeting-prep",
+   "also_fits": [],
+   "seq": 891
+  },
+  {
+   "id": "2026-12-18-ai-prospecting-turn-your-ideal-customer-profile-into-persona",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "AI Prospecting: Turn Your Ideal Customer Profile Into Personalized Outreach",
+   "author": "SpaceXSI Guides team",
+   "summary": "Sales and BD: This Dec 16 SpaceXSI guide shows how to configure a prospecting Bot that converts an ICP definition into a researched account list and stages personalized first-touch emails for human approval. Keeping the Bot in draft-only mode matches how institutional BD teams need to control external messaging.",
+   "url": "https://grok.com/guides/bot/ai-agent-prospecting-from-icp",
+   "also_fits": [],
+   "seq": 892
+  },
+  {
+   "id": "2026-12-18-battlecards-and-sales-call-prep-reps-will-actually-use-with",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "Battlecards and Sales Call Prep Reps Will Actually Use, with Grok Bot",
+   "author": "SpaceXSI Guides team",
+   "summary": "Sales and BD: SpaceXSI's Dec 16 sales enablement guide describes a Bot for account executives that maintains sourced competitor battlecards, builds account briefs, and preps technical answers. Requiring a source link on every battlecard claim prevents reps from walking into institutional meetings with hallucinated numbers.",
+   "url": "https://grok.com/guides/bot/ai-agent-sales-enablement",
+   "also_fits": [],
+   "seq": 893
+  },
+  {
+   "id": "2026-12-18-ai-for-sdr-teams-build-outbound-on-each-week-s-buying-signal",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "AI for SDR Teams: Build Outbound on Each Week's Buying Signals",
+   "author": "SpaceXSI Guides team",
+   "summary": "Sales and BD: This Dec 16 guide walks through a weekly signal-driven outbound Bot that ranks target accounts by fresh buying signals and drafts first touches for rep sign-off. It gives BD a repeatable weekly routine instead of ad-hoc manual prospecting.",
+   "url": "https://grok.com/guides/bot/ai-agent-sdr-teams",
+   "also_fits": [],
+   "seq": 894
+  },
+  {
+   "id": "2026-12-18-ai-sales-coach-with-grok-bot-know-what-to-practice-before-yo",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "AI Sales Coach with Grok Bot: Know What to Practice Before Your Next Call",
+   "author": "SpaceXSI Guides team",
+   "summary": "Sales and BD: SpaceXSI's Dec 16 coaching guide sets up a Bot that scores recorded sales calls against one shared rubric and picks a single habit to practice before the next conversation. Combining this with Granola call transcripts gives BD a lightweight coaching loop without buying a separate revenue-intelligence tool.",
+   "url": "https://grok.com/guides/bot/ai-sales-coach-with-grok-bot",
+   "also_fits": [],
+   "seq": 895
+  },
+  {
+   "id": "2026-12-18-how-to-catch-runaway-ad-spend-early-with-grok-bot",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "How to Catch Runaway Ad Spend Early with Grok Bot",
+   "author": "SpaceXSI Guides team",
+   "summary": "Marketing: SpaceXSI's Dec 16 paid media guide lays out a daily monitoring Bot that checks spend across Google, Meta, and LinkedIn and flags budget anomalies for human approval before changing anything. It is a clean example of an alert-and-approve routine for marketing operations.",
+   "url": "https://grok.com/guides/bot/ai-agent-paid-media-management",
+   "also_fits": [],
+   "seq": 896
+  },
+  {
+   "id": "2026-12-18-duskbot-open-source-grok-bot-alternative-running-on-your-own",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "DuskBot: open-source Grok Bot alternative running on your own ChatGPT, Claude or Grok subscriptions",
+   "author": "DuskBotAI (GitHub)",
+   "summary": "Competitor: DuskBot is a free desktop app for Mac, Windows, and Linux that mimics Grok Bot's multi-bot setup—giving each bot its own memory and computer—while running on a user's existing ChatGPT, Claude, or Grok subscription. Tracking BYO-subscription clones helps you answer team questions about lock-in and compare local-first ergonomics against Grok Bot's managed connectors.",
+   "url": "https://github.com/DuskBotAI/duskbot",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 897
+  },
+  {
+   "id": "2026-12-18-google-opens-gemini-mac-computer-use-to-free-users-and-adds",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "Google opens Gemini Mac computer use to free users and adds Apple app and Windows folder connections",
+   "author": "Google",
+   "summary": "Competitor: Google's Dec 15 Gemini release notes open Mac computer use in an isolated virtual display to free users, add Apple Mail, Notes, Reminders, Calendar, and Messages connections on Mac, and add local folder access and window sharing on Windows. Virtual-display computer use that leaves the user's cursor free is a strong UX benchmark to watch as desktop agents mature.",
+   "url": "https://gemini.google/release-notes/",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 898
+  },
+  {
+   "id": "2026-12-18-dust-adds-a-microsoft-office-add-in-and-interactive-frames-a",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "Dust adds a Microsoft Office add-in and interactive Frames apps",
+   "author": "Dust",
+   "summary": "Competitor: Dust's changelog highlights a new Microsoft Office add-in that brings workspace agents directly into Excel, PowerPoint, and Word alongside interactive Frames apps that save data and run functions. Embedding team agents inside Office files and turning outputs into stateful mini-apps is an enterprise pattern worth comparing with Grok Bot Pages.",
+   "url": "https://docs.dust.tt/docs/changelog",
+   "also_fits": [
+    "agents",
+    "ai-enablement"
+   ],
+   "seq": 899
+  },
+  {
+   "id": "2026-12-18-community-comparison-of-grok-bot-alternatives-when-hitting-u",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "Community comparison of Grok Bot alternatives when hitting usage limits",
+   "author": "@TaesanD7",
+   "summary": "Competitor: @TaesanD7 summarizes community feedback from heavy Grok Bot users comparing alternatives like Muse, Hermes, Claude, Codex, and Gemini, including workflows where users hand overflow routines to Muse or export settings to Hermes. Seeing where power users feel Grok Bot's limits helps you anticipate friction before Etherealize's heaviest users hit it.",
+   "url": "https://x.com/TaesanD7/status/2132457928762216943",
+   "also_fits": [],
+   "seq": 900
+  },
+  {
+   "id": "2026-12-18-joinable-team-projects-and-admin-reviewed-public-share-reque",
+   "beat": "grok-bot",
+   "date": "2026-12-18",
+   "title": "Joinable team projects and admin-reviewed public share requests in Manus",
+   "author": "Manus (via ChasingNext)",
+   "summary": "Competitor: Manus added joinable team projects in the sidebar and requires users to attach a reason when requesting admin approval to share a project publicly. Lightweight admin gates on public sharing are a useful governance pattern to compare against Grok Bot's team controls.",
+   "url": "https://chasingnext.com/updates/joinable-projects-and-share-requests-in-manus",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 901
+  },
   {
    "id": "2026-12-17-grok-build-enterprise-updates-windows-cloud-agents-environme",
    "beat": "grok-bot",
