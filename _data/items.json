@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T08:34:51-06:00",
+ "updated": "2026-12-21T08:39:43-06:00",
  "issues": [
   {
    "beat": "grok-bot",
@@ -10,6 +10,11 @@
    "beat": "ai-enablement",
    "date": "2026-12-21",
    "summary": "Seven new finance, crypto, and enterprise enablement updates cover how companies tie AI adoption to incentives, governance, and workflow redesign. Woori Bank is adding AI use to executive performance reviews alongside a 250-agent rollout, while MVB Financial and Morgan Stanley reported production results from Claude-based agents in loan operations and financial reconciliations. On governance and rollout mechanics, MoonPay earned ISO 42001 certification across its internal operations and agent products, the European Banking Authority reported 99% AI adoption among EU banks with rising vendor concentration, EY surveyed 21,500 workers on the gap between AI access and redesigned workflows, and Prosci detailed how AT&T reached 96.4% sustained Copilot adoption in six weeks."
+  },
+  {
+   "beat": "agents",
+   "date": "2026-12-21",
+   "summary": "This week's Agents beat focuses on how production harnesses, sandboxes, skills, and memory systems are actually being built. Arize AI tracks how open-source coding harnesses shrank their prompts and tools while growing runtime infrastructure, HubSpot details its Cloud Hypervisor dev containers with proxy-injected credentials, and Vercel adds crash-recoverable durable execution to HarnessAgent v2. On components, the acumen paper shows that iterative eval-driven skill optimization beats one-shot generated skills across models, WorkMem separates raw workspace history from revisable task memory, Zep ships Graphiti 1.0 for temporal knowledge graphs, and Databricks open-sources Unity Ontology as an MCP-accessible governed context layer."
   },
   {
    "beat": "grok-bot",
@@ -812,6 +817,93 @@
     "ai-security"
    ],
    "seq": 935
+  },
+  {
+   "id": "2026-12-21-the-evolution-of-the-internals-of-coding-agent-harnesses",
+   "beat": "agents",
+   "date": "2026-12-21",
+   "title": "The evolution of the internals of coding agent harnesses",
+   "author": "Jim Bennett (Arize AI)",
+   "summary": "Jim Bennett analyzes how open-source harnesses (OpenCode, Codex, and Mistral Vibe) changed as models improved, reporting that tool descriptions fell by over 50% as tools collapsed to shell and multipurpose primitives while surrounding harness code for sandboxes, compaction, memory, and durability grew more than 20x. For your own custom harnesses, it offers a concrete checklist of where to cut prompt and tool bloat and where to invest in runtime plumbing instead.",
+   "url": "https://arize.com/blog/the-evolution-of-the-internals-of-coding-agent-harnesses/",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 936
+  },
+  {
+   "id": "2026-12-21-giving-agents-a-computer-dev-containers-at-hubspot",
+   "beat": "agents",
+   "date": "2026-12-21",
+   "title": "Giving Agents a Computer: Dev Containers at HubSpot",
+   "author": "Paul Hulbert (HubSpot Engineering)",
+   "summary": "Paul Hulbert describes HubSpot's move from Kubernetes pods to Cloud Hypervisor VMs that suspend to S3 when idle and wake in a couple of seconds, injecting credentials through an outbound proxy so secrets never enter the VM while keeping the Aviator harness outside the container. It is a direct follow-up to HubSpot's Aviator write-up and a useful reference architecture for isolating untrusted agent execution while sharing environments across conversations.",
+   "url": "https://hubspot.engineering/blog/giving-agents-a-real-computer",
+   "also_fits": [
+    "ai-security",
+    "ai-assisted-engineering"
+   ],
+   "seq": 937
+  },
+  {
+   "id": "2026-12-21-harnessagent-v2-adds-durable-execution",
+   "beat": "agents",
+   "date": "2026-12-21",
+   "title": "HarnessAgent v2 adds durable execution",
+   "author": "Felix Arntz (Vercel)",
+   "summary": "Vercel's AI SDK HarnessAgent v2 adds native crash recovery and cross-process session continuity through a lightweight World backend (supporting local dev, Postgres, and Vercel) alongside adapters for Claude Code, Codex, fx, OpenCode, Pi, and a configurable ToolLoopAgent. If you are building or wrapping long-running agent harnesses in TypeScript, this gives you a standard durability interface without adopting a full workflow engine.",
+   "url": "https://vercel.com/changelog/harnessagent-v2-durable-execution",
+   "also_fits": [],
+   "seq": 938
+  },
+  {
+   "id": "2026-12-21-acumen-optimizing-package-specific-agentic-skills",
+   "beat": "agents",
+   "date": "2026-12-21",
+   "title": "acumen: optimizing package-specific agentic skills",
+   "author": "Pau Badia-i-Mompel, Severin Dicks, Tim Treis, Fabian J. Theis, and Anshul Kundaje (arXiv 2612.27552)",
+   "summary": "The authors test whether written agent skills actually help and find that one-shot skills generated from a codebase gave no significant gain over no skills, whereas iteratively optimizing skills against failure traces raised mean held-out task success across seven Anthropic and OpenAI models from 54% to 93% and skill loading from 45% to 85% without increasing per-run cost. It gives you an eval-driven loop for testing whether internal skills are actually being loaded and helping before rolling them out.",
+   "url": "https://arxiv.org/abs/2612.27552",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 939
+  },
+  {
+   "id": "2026-12-21-workmem-evolving-workspace-memory-for-long-horizon-agents",
+   "beat": "agents",
+   "date": "2026-12-21",
+   "title": "WorkMem: Evolving Workspace Memory for Long-Horizon Agents",
+   "author": "Zirui Tang, Le Zhou, Qinya Li, Xuanhe Zhou, and Fan Wu (Shanghai Jiao Tong University, ByteDance, Theseus Labs; arXiv 2612.20547)",
+   "summary": "Grounded in Lark and Doubao Work workflows, the authors separate immutable Workspace Context (what happened in messages, meetings, and docs) from revisable Workspace Memory (what changing team decisions currently imply) using a temporal graph and hierarchical replay. That split maps cleanly to company agents that need to respect newer decisions without losing the audit trail of earlier records.",
+   "url": "https://arxiv.org/abs/2612.20547",
+   "also_fits": [],
+   "seq": 940
+  },
+  {
+   "id": "2026-12-21-graphiti-1-0-a-stable-api-for-temporal-knowledge-graphs",
+   "beat": "agents",
+   "date": "2026-12-21",
+   "title": "Graphiti 1.0: a stable API for temporal knowledge graphs",
+   "author": "Preston Rasmussen (Zep)",
+   "summary": "Zep released version 1.0 of its open-source Graphiti framework, committing to a stable public API with unified search, concurrent episode ingestion that repairs conflicts while preserving commit order, entity type hierarchies, and serverless or embedded drivers like FalkorDB Lite and Relate. If you want a temporal graph memory layer you can self-host or embed without running a separate graph server, 1.0 lowers the maintenance risk.",
+   "url": "https://www.getzep.com/blog/graphiti-release-announcement",
+   "also_fits": [],
+   "seq": 941
+  },
+  {
+   "id": "2026-12-21-introducing-unity-ontology-the-open-governed-context-layer-f",
+   "beat": "agents",
+   "date": "2026-12-21",
+   "title": "Introducing Unity Ontology: the open, governed context layer for enterprise AI",
+   "author": "Matei Zaharia, Patrick Wendell, Raj Gossain, Richard Tomlinson, and Ken Wong (Databricks)",
+   "summary": "Databricks open-sourced Unity Ontology in Unity Catalog OSS so business definitions, tags, and access permissions govern agent context alongside data, allowing any MCP-compatible agent to read governed context and write back what it learns while domain experts review it in Ontology Manager. It is worth watching as a pattern for keeping shared company context consistent across multiple agent harnesses instead of duplicating definitions in separate prompts and skills.",
+   "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
+   "also_fits": [
+    "ai-enablement",
+    "ai-security"
+   ],
+   "seq": 942
   },
   {
    "id": "2026-12-18-grok-bot-1-12-1-team-bots-messaging-in-slack-pr-cards-admin",
