@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-18T09:04:31-06:00",
+ "updated": "2026-12-21T07:50:37-06:00",
  "issues": [
+  {
+   "beat": "grok-bot",
+   "date": "2026-12-21",
+   "summary": "News covers Grok Bot 1.14.0 (pinned Point and Chat, inline @ app connecting, Erase computer, and Tailscale expiry warnings), Grok Bot 1.13.1 (editable skill files with rollback, Microsoft Teams channel routines, Slack workspace access for non-team members, and Send to bot usage insights), Grok Build adding macOS VMs and Android emulators for Cloud Agents, and Grok Bot launching on Apple CarPlay. Using Grok Bot well covers Xander Wasserman's agent-jobs SSH/Tailscale offloader for usage optimization, four staged operating patterns from single bot to Chief of Staff, a three-question delegation guide, Carolina Dill's checklist mapped to Grok University's 12 lessons, and Forward Future's 50-workflow playbook. The by-function section covers operations, finance, sales and BD, people and recruiting, customer support, leadership, and marketing across Whisker Beacon's multi-bot playbooks and Dr. Travis Zigler's Chief of Staff setup. Competing and adjacent agent assistants covers Dust's collaborative governed apps, Notion Agent scheduled routines, Perplexity for Engineering, and Rakazo, an open-source chat-first Grok Bot alternative."
+  },
   {
    "beat": "grok-bot",
    "date": "2026-12-18",
@@ -518,6 +523,204 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-21-grok-bot-1-14-0-pinned-point-and-chat-inline-app-connecting",
+   "beat": "grok-bot",
+   "date": "2026-12-21",
+   "title": "Grok Bot 1.14.0: pinned Point and Chat, inline app connecting, Erase computer, and Tailscale warnings",
+   "author": "SpaceXSI",
+   "summary": "Grok Bot 1.14.0 (Dec 20) keeps Point and Chat pinned on top while you work in other apps, lets you type @ plus an app name in the message box to find and connect unconnected apps inline, adds Erase computer in Settings, and warns before Tailscale keys expire. Inline @ app connection removes onboarding friction for new teammates, and Erase computer gives you a clean reset path when troubleshooting a shared Bot's box.",
+   "url": "https://grok.com/product/bot/changelog",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 914,
+   "allow_same_url": true
+  },
+  {
+   "id": "2026-12-21-grok-bot-1-13-1-editable-skill-files-with-rollback-teams-cha",
+   "beat": "grok-bot",
+   "date": "2026-12-21",
+   "title": "Grok Bot 1.13.1: editable skill files with rollback, Teams channel routines, and Slack workspace access switch",
+   "author": "SpaceXSI",
+   "summary": "Grok Bot 1.13.1 (Dec 18) adds versioned skill files that can be opened, edited, rolled back, and read without waking the Bot's computer, lets Bots save skills and notes from chat, lets team admins open team Bots to non-team Slack workspace members, adds Teams channel routines without @ mentions, adds Send to bot for wake and usage insights, and adds Read aloud plus Windows and macOS cloud agents. Versioned skill files that read without booting the VM, admin wake-insight handoffs, and the Slack workspace access switch directly help you manage Etherealize's team plan, usage, and shared skills.",
+   "url": "https://grok.com/product/bot/changelog",
+   "also_fits": [
+    "ai-enablement",
+    "agents"
+   ],
+   "seq": 915,
+   "allow_same_url": true
+  },
+  {
+   "id": "2026-12-21-grok-build-adds-macos-virtual-machines-and-linux-nested-virt",
+   "beat": "grok-bot",
+   "date": "2026-12-21",
+   "title": "Grok Build adds macOS virtual machines and Linux nested virtualization for Android emulators",
+   "author": "SpaceXSI",
+   "summary": "SpaceXSI launched beta macOS VMs with Xcode and the iOS Simulator preinstalled (needing no Apple account or signing for Simulator runs) alongside nested virtualization on Linux for Android emulators, letting one Grok Build prompt run parallel Cloud Agents across macOS, Linux, and Windows. Even if Etherealize is not shipping mobile apps today, cross-OS parallel cloud agents with automated simulator verification show where SpaceXSI is taking autonomous testing and PR demos.",
+   "url": "https://grok.com/news/grok-build-adds-mac-vms",
+   "also_fits": [
+    "ai-assisted-engineering",
+    "swarms"
+   ],
+   "seq": 916
+  },
+  {
+   "id": "2026-12-21-grok-bot-launches-on-apple-carplay",
+   "beat": "grok-bot",
+   "date": "2026-12-21",
+   "title": "Grok Bot launches on Apple CarPlay",
+   "author": "@bot (SpaceXSI)",
+   "summary": "SpaceXSI announced on Dec 18 that the Grok Bot iPhone app now works with Apple CarPlay and Apple HomeView, letting users call their Grok Bot hands-free from a car display a week after Apple Watch support launched. Hands-free voice access during commutes gives busy leaders and BD teammates another low-friction entry point for kicking off tasks or pre-meeting briefs.",
+   "url": "https://x.com/bot/status/2133975379274551591",
+   "also_fits": [],
+   "seq": 917
+  },
+  {
+   "id": "2026-12-21-agent-jobs-offloading-long-coding-and-writing-runs-from-grok",
+   "beat": "grok-bot",
+   "date": "2026-12-21",
+   "title": "agent-jobs: offloading long coding and writing runs from Grok Bot over SSH and Tailscale",
+   "author": "Xander Wasserman (@xanderwasserman, GitHub)",
+   "summary": "Usage optimization: Xander Wasserman open-sourced a bot-agnostic background job runner with a Grok Bot skill that dispatches long coding and writing runs over SSH and Tailscale to a Linux VM and wakes Grok Bot via webhook when a run finishes or stalls, verifying that coding runs actually pushed and opened a PR. Keeping interactive Grok Bot turns thin while offloading heavy CLI runs is a concrete pattern to reduce weekly usage burn for Etherealize's engineers.",
+   "url": "https://github.com/xanderwasserman/agent-jobs",
+   "also_fits": [
+    "ai-assisted-engineering",
+    "agents"
+   ],
+   "seq": 918
+  },
+  {
+   "id": "2026-12-21-four-grok-bot-operating-patterns-from-single-bot-to-chief-of",
+   "beat": "grok-bot",
+   "date": "2026-12-21",
+   "title": "Four Grok Bot operating patterns from single bot to Chief of Staff",
+   "author": "@stark0xbt",
+   "summary": "Architecture: This Dec 14 breakdown organizes working Grok Bot setups into four staged patterns—Solo Bot + Memory, Skill to Routine + Approval Gate, Worker + Skeptic Loop, and Chief of Staff + Friday Audit—with failure modes, operator rules, and pasteable prompts, emphasizing that users should run one bot cleanly for a week before adding specialists. That staged progression maps directly onto your AI Fluency onboarding phases so new teammates do not spin up five noisy bots on day one.",
+   "url": "https://x.com/stark0xbt/status/2132598541881118736",
+   "also_fits": [
+    "ai-enablement",
+    "swarms"
+   ],
+   "seq": 919
+  },
+  {
+   "id": "2026-12-21-grok-bot-part-2-how-to-delegate-work-and-communicate-clearly",
+   "beat": "grok-bot",
+   "date": "2026-12-21",
+   "title": "Grok Bot, Part 2: how to delegate work and communicate clearly",
+   "author": "Antonio Cardenas (Turing's Oracle on DEV Community)",
+   "summary": "Guide: Published Dec 19, this guide lays out a three-question test for deciding what to delegate to a Grok Bot (does it repeat, can you define done, and is a mistake reversible) and draws a clear line between work a bot can prepare versus irreversible decisions and relationship-sensitive messages that stay with humans. The three-question delegation rubric is simple enough to drop straight into an AI Fluency workshop for non-technical staff.",
+   "url": "https://dev.to/turingsoracle/grok-bot-part-2-how-to-delegate-work-and-communicate-clearly-3l3e",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 920
+  },
+  {
+   "id": "2026-12-21-mapping-real-working-grok-bots-against-grok-university-s-12",
+   "beat": "grok-bot",
+   "date": "2026-12-21",
+   "title": "Mapping real working Grok Bots against Grok University's 12 lessons",
+   "author": "Carolina Dill (@CarolinaDill)",
+   "summary": "Best practices: Carolina Dill walks through concrete habits she runs across her Grok Bots aligned with Grok University's 12 lessons, including explicit never boundaries per bot, a live bot roster to prevent duplicate bots, security checks before granting private file access, local-files-first tool escalation, and event-driven routines instead of polling. Her checklist is a practical reference for auditing team bots and teaching safe operating habits during weekly check-ins.",
+   "url": "https://x.com/CarolinaDill/status/2131296880520827128",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 921
+  },
+  {
+   "id": "2026-12-21-the-grok-bot-playbook-50-ways-to-put-recent-features-to-work",
+   "beat": "grok-bot",
+   "date": "2026-12-21",
+   "title": "The Grok Bot Playbook: 50 ways to put recent features to work (Part I)",
+   "author": "Nick Wentz (Forward Future)",
+   "summary": "Playbook: This Nov 5 Forward Future playbook catalogs 50 practical workflows built around Grok Bot's dedicated bot email addresses and app connectors, from auto-researching inbound prospects and drafting CRM-aware replies to routing receipts by alias. Having a concrete menu of email-triggered workflows helps teammates across non-engineering functions spot their first high-value routine.",
+   "url": "https://forwardfuture.com/newsletter/originals/the-grok-bot-playbook-50-ways-to-put-its-latest-features-to-work-part-i",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 922
+  },
+  {
+   "id": "2026-12-21-whisker-beacon-grok-bot-playbooks-by-function-sales-ops-fina",
+   "beat": "grok-bot",
+   "date": "2026-12-21",
+   "title": "Whisker Beacon: Grok Bot playbooks by function (sales ops, finance and AP, recruiting, support, leadership, marketing)",
+   "author": "Whisker Beacon",
+   "summary": "Operations, Finance, Sales and BD, People and recruiting, Customer support, Leadership, Marketing: Whisker Beacon published function-by-function playbooks documenting actual Grok Bot teams they have run, detailing each bot's role, accounts, routines, approval gates, and what they refuse to automate across AP triage, close checklists, candidate summaries, and Monday sales follow-up drafts. Because Etherealize has small functional teams wearing multiple hats, these scoped multi-bot playbooks with explicit approval gates are ready-made starting templates for department rollouts.",
+   "url": "https://whiskerbeacon.com/playbooks/",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 923
+  },
+  {
+   "id": "2026-12-21-25-grok-bot-workflows-for-running-an-agency-and-ecommerce-op",
+   "beat": "grok-bot",
+   "date": "2026-12-21",
+   "title": "25 Grok Bot workflows for running an agency and ecommerce operations",
+   "author": "Dr. Travis Zigler (Substack)",
+   "summary": "Operations, Marketing, Leadership: Published Dec 4, this walkthrough details how a founder runs a Chief of Staff bot that delegates to specialist bots for 5 AM sales reports, inbox triage with reply drafts, and Trello content packages while keeping human approval on every bid, budget, and external send. Even though the business is ecommerce, the hub-and-spoke Chief of Staff pattern with morning pre-drafted outputs is directly adaptable for leadership and operations teams.",
+   "url": "https://drtraviszigler.substack.com/p/25-grok-bot-hacks-i-use-to-run-my",
+   "also_fits": [
+    "swarms"
+   ],
+   "seq": 924
+  },
+  {
+   "id": "2026-12-21-dust-launches-collaborative-governed-apps-to-curb-duplicate",
+   "beat": "grok-bot",
+   "date": "2026-12-21",
+   "title": "Dust launches collaborative, governed apps to curb duplicate AI builds and optimize spend",
+   "author": "Gabriel Hubert (Dust)",
+   "summary": "Competing product: Dust launched shared, company-data-connected apps that any employee can generate from a prompt and teammates can discover and reuse, arguing that hard per-seat usage caps penalize useful work while private chat copies waste tokens and go stale. Turning one-off employee prompts into shared, governed internal apps so spend compounds instead of duplicating is a pattern worth applying to how Etherealize shares Grok Bot Pages, skills, and Team Bots.",
+   "url": "https://dust.tt/blog/introducing-apps-in-dust",
+   "also_fits": [
+    "ai-enablement",
+    "ai-assisted-engineering"
+   ],
+   "seq": 925
+  },
+  {
+   "id": "2026-12-21-notion-agent-adds-scheduled-routines-for-business-and-enterp",
+   "beat": "grok-bot",
+   "date": "2026-12-21",
+   "title": "Notion Agent adds scheduled routines for Business and Enterprise plans",
+   "author": "Notion",
+   "summary": "Competing product: Released Dec 14, Notion Agent Routines let Business and Enterprise users schedule recurring instructions directly inside Notion using the owner's Select credits, separate from Custom Agent schedules. Workspace tools adopting scheduled routines shows recurring background work is becoming table stakes across team assistants, though Grok Bot still differentiates on cross-app connectors and event triggers.",
+   "url": "https://www.notion.com/help/set-a-routine-for-notion-agent",
+   "also_fits": [],
+   "seq": 926
+  },
+  {
+   "id": "2026-12-21-perplexity-launches-perplexity-for-engineering-across-local",
+   "beat": "grok-bot",
+   "date": "2026-12-21",
+   "title": "Perplexity launches Perplexity for Engineering across local, remote, and cloud environments",
+   "author": "Mike Wheatley (SiliconANGLE)",
+   "summary": "Competing product: Announced Dec 17, Perplexity for Engineering expands Perplexity's agent suite into coding across local dev environments, remote machines, and cloud VMs, competing directly with Grok Build, Claude Code, and Cursor. Tracking how Perplexity pairs its enterprise agent suite with engineering agents is useful context as you evaluate Etherealize's coding and general-agent tool mix.",
+   "url": "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 927
+  },
+  {
+   "id": "2026-12-21-rakazo-an-apache-2-0-open-source-grok-bot-alternative-built",
+   "beat": "grok-bot",
+   "date": "2026-12-21",
+   "title": "Rakazo: an Apache-2.0 open-source Grok Bot alternative built around chat-first setup",
+   "author": "Elie (DEV Community)",
+   "summary": "Competing product: Published Dec 2, Elie explains why he built Rakazo (Apache-2.0, roughly 11,000 GitHub stars), an open-source agent platform that copies Grok Bot's chat-first configuration—creating routines, connecting apps, spawning specialist bots, and switching models directly in chat—while running on user-controlled sandboxed computers with model choice. Seeing which UX details open-source builders prioritize when cloning Grok Bot (zero-config chat setup, live desktop takeover for CAPTCHAs, per-bot model selection) clarifies what actually drives adoption.",
+   "url": "https://dev.to/elie222/why-i-built-an-open-source-grok-bot-alternative-4dh3",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 928
+  },
   {
    "id": "2026-12-18-grok-bot-1-12-1-team-bots-messaging-in-slack-pr-cards-admin",
    "beat": "grok-bot",
