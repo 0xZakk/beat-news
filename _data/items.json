@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-21T07:50:37-06:00",
+ "updated": "2026-12-21T08:34:51-06:00",
  "issues": [
   {
    "beat": "grok-bot",
    "date": "2026-12-21",
    "summary": "News covers Grok Bot 1.14.0 (pinned Point and Chat, inline @ app connecting, Erase computer, and Tailscale expiry warnings), Grok Bot 1.13.1 (editable skill files with rollback, Microsoft Teams channel routines, Slack workspace access for non-team members, and Send to bot usage insights), Grok Build adding macOS VMs and Android emulators for Cloud Agents, and Grok Bot launching on Apple CarPlay. Using Grok Bot well covers Xander Wasserman's agent-jobs SSH/Tailscale offloader for usage optimization, four staged operating patterns from single bot to Chief of Staff, a three-question delegation guide, Carolina Dill's checklist mapped to Grok University's 12 lessons, and Forward Future's 50-workflow playbook. The by-function section covers operations, finance, sales and BD, people and recruiting, customer support, leadership, and marketing across Whisker Beacon's multi-bot playbooks and Dr. Travis Zigler's Chief of Staff setup. Competing and adjacent agent assistants covers Dust's collaborative governed apps, Notion Agent scheduled routines, Perplexity for Engineering, and Rakazo, an open-source chat-first Grok Bot alternative."
+  },
+  {
+   "beat": "ai-enablement",
+   "date": "2026-12-21",
+   "summary": "Seven new finance, crypto, and enterprise enablement updates cover how companies tie AI adoption to incentives, governance, and workflow redesign. Woori Bank is adding AI use to executive performance reviews alongside a 250-agent rollout, while MVB Financial and Morgan Stanley reported production results from Claude-based agents in loan operations and financial reconciliations. On governance and rollout mechanics, MoonPay earned ISO 42001 certification across its internal operations and agent products, the European Banking Authority reported 99% AI adoption among EU banks with rising vendor concentration, EY surveyed 21,500 workers on the gap between AI access and redesigned workflows, and Prosci detailed how AT&T reached 96.4% sustained Copilot adoption in six weeks."
   },
   {
    "beat": "grok-bot",
@@ -720,6 +725,93 @@
     "agents"
    ],
    "seq": 928
+  },
+  {
+   "id": "2026-12-21-woori-bank-adds-ai-use-to-2027-executive-performance-reviews",
+   "beat": "ai-enablement",
+   "date": "2026-12-21",
+   "title": "Woori Bank adds AI use to 2027 executive performance reviews alongside a 250-agent rollout",
+   "author": "Woori Bank / The Korea Herald",
+   "summary": "Woori Bank Chief Digital Officer Ouk Il-jin announced on December 21 that the bank will factor AI use into executive performance reviews in 2027 while deploying agents across 23 of 37 corporate lending stages to cut turnaround from 10 to six business days and target a 30% core productivity gain. Tying AI adoption to executive reviews while scoping each agent to the user's existing permissions shows a concrete way a regulated financial firm pairs leadership accountability with access controls.",
+   "url": "https://www.koreaherald.com/article/10976375",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 929
+  },
+  {
+   "id": "2026-12-21-mvb-financial-puts-37-digital-workers-into-production-saving",
+   "beat": "ai-enablement",
+   "date": "2026-12-21",
+   "title": "MVB Financial puts 37 digital workers into production, saving an annualized 87,000 hours",
+   "author": "MVB Financial Corp.",
+   "summary": "MVB Financial Corp. reported on December 15 that 37 internal digital workers (30 built on Claude) are running in production across MVB Bank with a person in the loop, cutting a six-hour loan-operations workflow to 30 minutes and 40-hour process improvement reviews to two hours. MVB's sequence of building data and governance foundations before deploying reusable document-heavy agents offers a practical blueprint for a smaller finance firm scaling internal automations.",
+   "url": "https://ir.mvbbanking.com/news/news-details/2026/MVB-Puts-37-Digital-Workers-into-Production-Saving-an-Annualized-87000-Hours/default.aspx",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 930
+  },
+  {
+   "id": "2026-12-21-morgan-stanley-uses-claude-agents-in-finance-and-fund-admini",
+   "beat": "ai-enablement",
+   "date": "2026-12-21",
+   "title": "Morgan Stanley uses Claude agents in finance and fund administration to investigate 18,000 monthly breaks",
+   "author": "Anthropic / Morgan Stanley",
+   "summary": "Anthropic published a case study on Morgan Stanley's production agent built in under five months on Claude Sonnet 4.6, which investigated 18,000 monthly record mismatches across systems for controllers in its first month and is expanding into Morgan Stanley Fund Services for hedge fund back-office exceptions. Putting agents on multi-system reconciliation while leaving final decisions to finance specialists gives Zakk a clear institutional-finance benchmark for human-in-the-loop operations.",
+   "url": "https://claude.com/resources/articles/morgan-stanley-works-with-claude",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 931
+  },
+  {
+   "id": "2026-12-21-moonpay-earns-iso-42001-certification-covering-internal-ai-o",
+   "beat": "ai-enablement",
+   "date": "2026-12-21",
+   "title": "MoonPay earns ISO 42001 certification covering internal AI operations and agent products",
+   "author": "MoonPay",
+   "summary": "MoonPay announced on December 2 that an independent audit certified its AI governance program to ISO 42001 across both internal operations and products like MoonAgents and PayBox, requiring a named owner, approved purpose, human override and access-revocation controls, pre-deployment risk assessments, and matching vendor rules. For a crypto firm running internal and institutional AI workflows, MoonPay's control checklist shows what an audited AI governance baseline looks like in practice.",
+   "url": "https://www.moonpay.com/en-gb/newsroom/iso-42001",
+   "also_fits": [
+    "ai-security"
+   ],
+   "seq": 932
+  },
+  {
+   "id": "2026-12-21-ey-2026-work-reimagined-study-95-of-employees-use-ai-but-onl",
+   "beat": "ai-enablement",
+   "date": "2026-12-21",
+   "title": "EY 2026 Work Reimagined study: 95% of employees use AI, but only 35% have seen workflows redesigned",
+   "author": "EY",
+   "summary": "EY's December 9 survey of 21,500 employees across more than 70 countries found that workplace AI use reached 95% and daily use rose from 23% in 2024 to 68% in 2026, yet only 35% have seen workflows redesigned around AI and 46% understand their organization's AI strategy. EY's finding that well-supported employees are eight times more likely to report high organizational performance reinforces focusing enablement on workflow redesign and clear strategy rather than tool access alone.",
+   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "also_fits": [],
+   "seq": 933
+  },
+  {
+   "id": "2026-12-21-at-t-reaches-96-4-sustained-microsoft-365-copilot-adoption-a",
+   "beat": "ai-enablement",
+   "date": "2026-12-21",
+   "title": "AT&T reaches 96.4% sustained Microsoft 365 Copilot adoption across 18,000 users in six weeks",
+   "author": "Prosci / AT&T",
+   "summary": "Prosci's December 3 case study on AT&T's 20,000-license Copilot rollout explains how Principal Technology Strategist Stephanie Harvey paired visible executive sponsorship with persona mapping, more than 200 live training sessions, embedded business-unit AI ambassadors, and daily usage monitoring to reach 96.4% sustained adoption in six weeks. The specific mix of persona-mapped training, unit-level ambassadors, and daily usage tracking is directly adaptable to smaller company-wide rollouts.",
+   "url": "https://www.prosci.com/blog/inside-atts-copilot-rollout-ai-adoption",
+   "also_fits": [],
+   "seq": 934
+  },
+  {
+   "id": "2026-12-21-european-banking-authority-factsheet-99-of-eu-banks-use-ai-w",
+   "beat": "ai-enablement",
+   "date": "2026-12-21",
+   "title": "European Banking Authority factsheet: 99% of EU banks use AI, with concentration risk growing on non-EU providers",
+   "author": "European Banking Authority",
+   "summary": "The European Banking Authority's December 3 Innovation Trends Factsheet 2026 reported that 99% of EU and EEA banks now use AI (up 26 percentage points since 2023) across customer support, internal processes, cybersecurity, and early agentic workflows, alongside rising momentum in tokenised deposits and e-money tokens. The EBA's warning about third-party concentration risk on a small set of mostly non-EU AI providers is worth tracking when planning multi-vendor policies and talking with institutional credit partners.",
+   "url": "https://www.eba.europa.eu/publications-and-media/press-releases/nearly-all-eu-banks-use-ai-tokenisation-gaining-momentum-and-preparations-quantum-related-security",
+   "also_fits": [
+    "ai-security"
+   ],
+   "seq": 935
   },
   {
    "id": "2026-12-18-grok-bot-1-12-1-team-bots-messaging-in-slack-pr-cards-admin",
