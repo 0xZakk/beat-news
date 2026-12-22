@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-21T08:39:43-06:00",
+ "updated": "2026-12-22T07:47:11-06:00",
  "issues": [
+  {
+   "beat": "grok-bot",
+   "date": "2026-12-22",
+   "summary": "This issue covers all four sections: News and releases (Grok Bot's @Bot Slack teammate rollout and referral credits program), Using Grok Bot well (Lauren Tan on Syntax #1064, an event-trigger routines video tutorial, a public directory of real multi-Bot setups, and a step-by-step skill-to-routine guide), Grok Bot by startup function (Engineering, Marketing, Operations, Sales and BD, and Leadership examples from practitioners and SpaceXSI guides), and Competing and adjacent agent assistants (Anthropic merging Claude Cowork into unified Team Chat and Glean's Dec 22 service-account MCP release)."
+  },
   {
    "beat": "grok-bot",
    "date": "2026-12-21",
@@ -533,6 +538,181 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-22-grok-bot-adds-bot-teammate-mentions-presence-awareness-and-c",
+   "beat": "grok-bot",
+   "date": "2026-12-22",
+   "title": "Grok Bot adds @Bot teammate mentions, presence awareness, and cross-bot handoffs in Slack",
+   "author": "@bot (SpaceXSI)",
+   "summary": "SpaceXSI announced on Dec 21 (backing its Dec 20 Desktop 1.14.0+ changelog update) that Bots act like teammates in Slack: tagging @Bot in any thread summons each person's own Bot with its name and picture, hands work to the right specialized Bot, checks who is online or away and their local time, listens to voice clips, and steps back when a teammate has already answered. For Etherealize's 34-person Slack workspace, this makes Grok Bot visible in shared channels where teammates can watch Bots work and adopt working patterns from each other.",
+   "url": "https://x.com/bot/status/2135075913108783477",
+   "also_fits": [],
+   "seq": 943
+  },
+  {
+   "id": "2026-12-22-grok-bot-launches-a-referral-program-offering-two-free-weeks",
+   "beat": "grok-bot",
+   "date": "2026-12-22",
+   "title": "Grok Bot launches a referral program offering two free weeks and up to $500/month in credits",
+   "author": "@bot (SpaceXSI)",
+   "summary": "SpaceXSI introduced a Grok Bot referral program on Dec 19 that gives invited users two free weeks and pays referrers up to $500 per month in usage credits. While Etherealize already runs on a team plan, it is a useful signal of SpaceXSI's push for bottom-up adoption and gives Zakk an easy trial link when peers at other firms ask how to test Grok Bot.",
+   "url": "https://x.com/bot/status/2134352582831165901",
+   "also_fits": [],
+   "seq": 944
+  },
+  {
+   "id": "2026-12-22-syntax-1064-stop-writing-markdown-for-your-ai-with-grok-bot",
+   "beat": "grok-bot",
+   "date": "2026-12-22",
+   "title": "Syntax #1064: Stop writing markdown for your AI (with Grok Bot engineer Lauren Tan)",
+   "author": "Lauren Tan, Scott Tolinski, and CJ (Syntax Podcast)",
+   "summary": "Interview: Grok Bot engineer Lauren Tan explains on Syntax how her team ships roughly 3,000 PRs a month by turning recurring agent failures into lint rules and cleaner APIs instead of longer markdown instructions, covering code-as-memory, banning unsolicited comments, and formal verification with TLA+ and Lean. This gives Zakk concrete engineering practices from inside the Grok Bot team to bring directly into Etherealize's engineering AI tools sessions.",
+   "url": "https://syntax.fm/show/1064/stop-writing-markdown-for-your-ai",
+   "also_fits": [
+    "ai-assisted-engineering",
+    "formal-verification"
+   ],
+   "seq": 945
+  },
+  {
+   "id": "2026-12-22-grok-bot-routines-full-tutorial-event-triggers-1-7",
+   "beat": "grok-bot",
+   "date": "2026-12-22",
+   "title": "Grok Bot Routines: Full Tutorial (Event Triggers, 1.7)",
+   "author": "Autopilot Founder (YouTube)",
+   "summary": "Video tutorial: An 8-minute walkthrough covering scheduled routines, event triggers across Slack, GitHub, Teams, Linear, Sentry, Gmail, and webhooks, and how to switch polling routines to event triggers to reduce credit burn. It is a concise, current video Zakk can add to Etherealize's AI Fluency library for teammates moving from ad-hoc chat to automated routines.",
+   "url": "https://www.youtube.com/watch?v=Z0QAj3JDsPo",
+   "also_fits": [],
+   "seq": 946
+  },
+  {
+   "id": "2026-12-22-grok-bot-in-the-wild-public-directory-of-multi-bot-setups-ca",
+   "beat": "grok-bot",
+   "date": "2026-12-22",
+   "title": "Grok Bot in the Wild: public directory of multi-Bot setups, case studies, and approval boundaries",
+   "author": "Grok Bot Explained",
+   "summary": "Resource directory: A curated catalog of public Grok Bot builds, official SpaceXSI case studies, and Marketplace Bots that lists what each setup automates and where a person still has to approve. Concrete examples with explicit human-in-the-loop boundaries make it easier for Zakk to show non-technical Etherealize staff what safe delegation looks like.",
+   "url": "https://www.grokbotexplained.app/in-the-wild",
+   "also_fits": [],
+   "seq": 947
+  },
+  {
+   "id": "2026-12-22-grok-bot-routines-make-it-reliable-save-a-skill-then-schedul",
+   "beat": "grok-bot",
+   "date": "2026-12-22",
+   "title": "Grok Bot Routines: Make It Reliable, Save a Skill, Then Schedule It",
+   "author": "PromptMaster (DEV Community)",
+   "summary": "Tutorial: A step-by-step guide walking through the official workflow progression of proving a one-time task in chat, saving the working method as a skill, and only then scheduling it as a routine with approval rules. That three-step sequence fits Zakk's learn/teach/show onboarding cadence and keeps teammates from scheduling brittle automations too early.",
+   "url": "https://dev.to/promptmaster/grok-bot-routines-make-it-reliable-save-a-skill-then-schedule-it-2gm6",
+   "also_fits": [],
+   "seq": 948
+  },
+  {
+   "id": "2026-12-22-running-58-static-sites-with-a-7-bot-grok-bot-operator-team",
+   "beat": "grok-bot",
+   "date": "2026-12-22",
+   "title": "Running 58+ static sites with a 7-bot Grok Bot operator team, Linear, and T3 worktrees",
+   "author": "Michal Barus (@webjuice_ie)",
+   "summary": "Engineering and Marketing: Michal Barus lays out his full stack—seven single-job Grok Bots (news/Reddit scout, SEO auditor, Google Ads watch, content planner, reply radar, security checks, and memory keeper) that open Linear tickets for T3 coding agents in isolated worktrees, with hard rules that nothing posts, merges, or deploys without his approval. It is a detailed, copyable architecture for pairing Grok Bot's one-job-per-bot pattern with an issue tracker and human merge gates.",
+   "url": "https://x.com/webjuice_ie/status/2135361211004752297",
+   "also_fits": [
+    "swarms",
+    "ai-assisted-engineering"
+   ],
+   "seq": 949
+  },
+  {
+   "id": "2026-12-22-grok-bot-for-managing-a-medical-editing-portal-sunflower-cli",
+   "beat": "grok-bot",
+   "date": "2026-12-22",
+   "title": "Grok Bot for Managing a Medical Editing Portal (Sunflower Clinic)",
+   "author": "SpaceXSI Guides team",
+   "summary": "Operations and Marketing: The founder of Sunflower Clinic describes how Grok Bots manage an editorial portal and coordinate more than 100 physician contributors writing regulated medical content while keeping doctors in the final approval loop. For Etherealize's regulated institutional credit domain, this is a practical blueprint for using Grok Bot to coordinate subject-matter experts without letting AI publish unchecked claims.",
+   "url": "https://grok.com/guides/bot/grok-bot-for-managing-a-medical-editing-portal",
+   "also_fits": [],
+   "seq": 950
+  },
+  {
+   "id": "2026-12-22-ai-lead-enrichment-with-a-source-behind-every-field",
+   "beat": "grok-bot",
+   "date": "2026-12-22",
+   "title": "AI lead enrichment with a source behind every field",
+   "author": "SpaceXSI Guides team",
+   "summary": "Sales and BD: A SpaceXSI guide detailing how to configure Grok Bot teammates to enrich inbound and outbound lead rows with a source link behind every field, leave missing data blank instead of guessing, and hold CRM writes for human review. This matches the source-backed workflow Etherealize's BD team needs if they pair Grok Bot with Twenty CRM.",
+   "url": "https://grok.com/guides/bot/ai-lead-enrichment",
+   "also_fits": [],
+   "seq": 951
+  },
+  {
+   "id": "2026-12-22-ai-buying-signals-how-to-prioritize-accounts-for-outbound-sa",
+   "beat": "grok-bot",
+   "date": "2026-12-22",
+   "title": "AI buying signals: How to prioritize accounts for outbound sales",
+   "author": "SpaceXSI Guides team",
+   "summary": "Sales and BD: A SpaceXSI guide on setting up a Signal Prospector Grok Bot that tracks company triggers and hiring changes to rank outbound accounts and explain each signal before reps approve outreach. Zakk can hand this directly to Etherealize's BD team as a starter template for monitoring institutional credit and tokenization signals.",
+   "url": "https://grok.com/guides/bot/ai-buying-signals-outbound",
+   "also_fits": [],
+   "seq": 952
+  },
+  {
+   "id": "2026-12-22-hiring-team-bots-for-marketing",
+   "beat": "grok-bot",
+   "date": "2026-12-22",
+   "title": "Hiring Team Bots for Marketing",
+   "author": "SpaceXSI Guides team",
+   "summary": "Marketing and Leadership: A SpaceXSI guide framing marketing Team Bots around recurring channel monitoring, campaign prep, and data hygiene so small teams make faster weekly decisions without adding headcount. Its framing around absorbing recurring operational work aligns directly with Zakk's mandate at Etherealize to have AI take on work the company would otherwise hire for.",
+   "url": "https://grok.com/guides/bot/hiring-team-bots-for-marketing",
+   "also_fits": [],
+   "seq": 953
+  },
+  {
+   "id": "2026-12-22-running-a-446-tool-ai-directory-site-on-daily-grok-bot-updat",
+   "beat": "grok-bot",
+   "date": "2026-12-22",
+   "title": "Running a 446-tool AI directory site on daily Grok Bot updates as a non-engineer",
+   "author": "@amanbehumble",
+   "summary": "Marketing: A marketer reports running ToolHype (446 listed tools, 1,148 submissions, and 44 daily updates) with Grok Bot finding new tools, screening submissions, updating X buzz scores, checking previews, and pushing updates live. It is a straightforward example Zakk can share with non-technical teammates at Etherealize showing what one person can maintain end to end.",
+   "url": "https://x.com/amanbehumble/status/2135348118149308678",
+   "also_fits": [],
+   "seq": 954
+  },
+  {
+   "id": "2026-12-22-running-a-niche-content-and-backlink-outreach-site-on-grok-b",
+   "beat": "grok-bot",
+   "date": "2026-12-22",
+   "title": "Running a niche content and backlink-outreach site on Grok Bot, Vercel, and Treg",
+   "author": "Tim Haldorsson (@TimHaldorsson)",
+   "summary": "Marketing: Tim Haldorsson walks through wiring Grok Bot to Vercel, Treg, and a dedicated domain email for content and backlink outreach, starting by reviewing every draft manually before turning on autopilot once output quality held steady. That staged trust ramp—review drafts first, widen autonomy later—is a useful example for teaching safe rollout habits.",
+   "url": "https://x.com/TimHaldorsson/status/2135356458208260312",
+   "also_fits": [],
+   "seq": 955
+  },
+  {
+   "id": "2026-12-22-anthropic-merges-claude-cowork-and-chat-into-one-unified-cla",
+   "beat": "grok-bot",
+   "date": "2026-12-22",
+   "title": "Anthropic merges Claude Cowork and Chat into one unified Claude experience with Team admin controls",
+   "author": "Anthropic (Claude Help Center)",
+   "summary": "Competing product: Anthropic merged Claude Cowork and standard Chat into a single entry point across web, desktop, and mobile so Claude automatically continues a chat in an Anthropic-managed cloud environment when a task needs code or file work, paired with Team-plan admin and cost controls. Because Zakk is a Claude Team Owner at Etherealize, this directly affects his workspace settings and shows how competitors are removing mode-switching friction between chat and background agent work.",
+   "url": "https://support.claude.com/en/articles/18342806-set-up-and-manage-the-new-unified-claude-experience-for-your-team-organization",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 956
+  },
+  {
+   "id": "2026-12-22-glean-december-22-2026-release-v578-azure-devops-service-acc",
+   "beat": "grok-bot",
+   "date": "2026-12-22",
+   "title": "Glean December 22, 2026 release (v578): Azure DevOps Service Account MCP template and agent security updates",
+   "author": "Glean",
+   "summary": "Competing product: Glean's Dec 22 release adds an Azure DevOps MCP template backed by a Microsoft Entra service principal so shared and background agents run under a single admin-configured service identity rather than individual user sign-ins, alongside model governance and sandbox fixes. The service-account MCP pattern is worth tracking for Etherealize's shared team bots, where tying scheduled routines to one employee's personal OAuth token creates operational fragility.",
+   "url": "https://docs.glean.com/release-notes/releases/2026-12-22-december-release",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 957
+  },
   {
    "id": "2026-12-21-grok-bot-1-14-0-pinned-point-and-chat-inline-app-connecting",
    "beat": "grok-bot",
