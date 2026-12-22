@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-22T07:47:11-06:00",
+ "updated": "2026-12-22T09:35:29-06:00",
  "issues": [
   {
    "beat": "grok-bot",
    "date": "2026-12-22",
    "summary": "This issue covers all four sections: News and releases (Grok Bot's @Bot Slack teammate rollout and referral credits program), Using Grok Bot well (Lauren Tan on Syntax #1064, an event-trigger routines video tutorial, a public directory of real multi-Bot setups, and a step-by-step skill-to-routine guide), Grok Bot by startup function (Engineering, Marketing, Operations, Sales and BD, and Leadership examples from practitioners and SpaceXSI guides), and Competing and adjacent agent assistants (Anthropic merging Claude Cowork into unified Team Chat and Glean's Dec 22 service-account MCP release)."
+  },
+  {
+   "beat": "formal-verification",
+   "date": "2026-12-22",
+   "summary": "This week's Formal Verification issue covers Google DeepMind's AlphaProof Code verification of Signal's compiled machine code, Datadog's Bound system for continuous agentic model checking of production repositories, and Google Bug Hunters' Kraken framework for modular assembly proofs. It also includes JPMorgan Chase's Lean-checked analysis of when verification loops help or hurt agentic workflows, Refuto's method for catching misformalizations in Lean proofs, CMU and Microsoft Research's work on inferring latent specs from structural peers, and Certora AutoProver 4.3.1's multi-contract Solidity verification and CI API keys."
   },
   {
    "beat": "grok-bot",
@@ -712,6 +717,98 @@
     "agents"
    ],
    "seq": 957
+  },
+  {
+   "id": "2026-12-22-google-deepmind-verifies-signal-s-compiled-machine-code-with",
+   "beat": "formal-verification",
+   "date": "2026-12-22",
+   "title": "Google DeepMind verifies Signal's compiled machine code with AlphaProof Code",
+   "author": "Swarat Chaudhuri, Andrew Ferraiuolo, Anton Kovsharov, Tej Chajed, Sam Schlesinger, Karn Seth, Jonathan Katz, Charles Sutton, and Pushmeet Kohli (Google DeepMind and Google)",
+   "summary": "Google DeepMind and Google researchers introduce AlphaProof Code, a framework where humans and AI agents write Lean specifications and autonomous agents generate roughly 4 million lines of machine-checked Lean proofs for security properties of libsignal's unmodified compiled Arm machine code on top of 15,000 lines of human-vetted specs. For Zakk, this marks where human-authored specifications paired with agent-written proofs now sit on production cryptographic code and shows that reviewing the specification layer remains the main human bottleneck.",
+   "url": "https://arxiv.org/abs/2612.26424",
+   "also_fits": [
+    "ai-security",
+    "agents"
+   ],
+   "seq": 958
+  },
+  {
+   "id": "2026-12-22-datadog-introduces-bound-for-agentic-formal-verification-of",
+   "beat": "formal-verification",
+   "date": "2026-12-22",
+   "title": "Datadog introduces Bound for agentic formal verification of production repositories",
+   "author": "Jai Menon and Benoit Damiani (Datadog)",
+   "summary": "Datadog built Bound, an agentic autoformalization system that turns repositories into checked formal models, searches for counterexamples, replays attacks on unmodified software, and rechecks only affected properties as code changes, finding high- and critical-severity vulnerabilities in FastMCP, LiteLLM, and Datadog Agent. For Zakk, Bound offers a concrete pattern for pairing agents with model checking on MCP servers and AI gateways so security and business-logic invariants persist across pull requests.",
+   "url": "https://www.datadoghq.com/blog/ai/introducing-bound-an-agentic-formal-verification-system/",
+   "also_fits": [
+    "ai-security",
+    "agents"
+   ],
+   "seq": 959
+  },
+  {
+   "id": "2026-12-22-google-bug-hunters-introduces-kraken-for-modular-assembly-ve",
+   "beat": "formal-verification",
+   "date": "2026-12-22",
+   "title": "Google Bug Hunters introduces Kraken for modular assembly verification",
+   "author": "Andres Erbsen, Fernando Leal Sánchez, Jonathan Protzenko, Lukas Zobernig, and Luke Zarko (Google)",
+   "summary": "Google engineers introduce Kraken, an assembly verification framework developed with the Lean FRO and INRIA around audited x64 and AArch64 semantics that verifies unlinked object files and source assembly modularly, tested on FFmpeg build artifacts. For Zakk, their breakdown of trust and scale is a good checklist when evaluating LLM-generated proofs: a proof only provides assurance if the machine semantics and theorem statements are audited and the automation holds up across routine code changes.",
+   "url": "https://bughunters.google.com/blog/formal-verification-in-the-age-of-llms",
+   "also_fits": [
+    "ai-security"
+   ],
+   "seq": 960
+  },
+  {
+   "id": "2026-12-22-jpmorgan-chase-models-when-verification-loops-help-or-hurt-a",
+   "beat": "formal-verification",
+   "date": "2026-12-22",
+   "title": "JPMorgan Chase models when verification loops help or hurt agentic workflows",
+   "author": "Nhan Pham, Harikrishna Sivvala, Manisha Verma, and Biswa Sengupta (JPMorgan Chase & Co.)",
+   "summary": "JPMorgan Chase researchers derive conditions—with central results checked in Lean 4 and Mathlib—under which verifier-gated retry loops in chains and DAGs preserve or improve final accuracy instead of overwriting correct outputs, including counterexamples where local gains reverse downstream. For Zakk, this provides concrete criteria for deciding where to place verifier loops and how to measure verifier quality when designing agent harnesses.",
+   "url": "https://arxiv.org/abs/2612.35337",
+   "also_fits": [
+    "agents",
+    "ai-assisted-engineering"
+   ],
+   "seq": 961
+  },
+  {
+   "id": "2026-12-22-refuto-tests-whether-lean-formalizations-match-their-intende",
+   "beat": "formal-verification",
+   "date": "2026-12-22",
+   "title": "Refuto tests whether Lean formalizations match their intended claims by interpretation",
+   "author": "Yifeng He, Xiaoyun Gong, and Yinzhe Zhao",
+   "summary": "The authors present Refuto, a method for auditing Lean formalizations by assigning concrete values and alternative definitions to symbols inside Lean to catch vacuous hypotheses, weakened statements, and under-constrained definitions that still pass the proof kernel. For Zakk, as proving agents generate larger bodies of Lean code, this targets the failure mode where an agent satisfies the checker by exploiting a gap between the formal statement and the intended claim.",
+   "url": "https://arxiv.org/abs/2612.29792",
+   "also_fits": [],
+   "seq": 962
+  },
+  {
+   "id": "2026-12-22-cmu-and-microsoft-research-infer-latent-functional-specifica",
+   "beat": "formal-verification",
+   "date": "2026-12-22",
+   "title": "CMU and Microsoft Research infer latent functional specifications from structural peers",
+   "author": "Leyi Cui (Carnegie Mellon University), Saikat Chakraborty, Madanlal Musuvathi, and Sarah Fakhoury (Microsoft Research)",
+   "summary": "Researchers from CMU and Microsoft Research combine symbolic program analysis with LLM agents to recover undocumented functional invariants by comparing structurally similar code within a repository, catching 5 of 5 CVEs and 72.8% of later upstream defects on a pinned wolfSSH checkout versus 47.2% for an unstructured LLM baseline. For Zakk, this addresses the specification-completeness gap in existing codebases without treating a single implementation's bugs as the specification.",
+   "url": "https://arxiv.org/abs/2612.25449",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 963
+  },
+  {
+   "id": "2026-12-22-certora-autoprover-4-3-1-adds-multi-contract-verification-an",
+   "beat": "formal-verification",
+   "date": "2026-12-22",
+   "title": "Certora AutoProver 4.3.1 adds multi-contract verification and repository CI API keys",
+   "author": "Certora",
+   "summary": "Certora AutoProver 4.3.1 lets Property Generation and Evaluate runs verify up to 10 Solidity contracts together in one run and adds repository-scoped CI API keys so automated pipelines can run checks without interactive GitHub sign-in. For Zakk, cross-contract checks and headless CI integration are practical steps toward running smart-contract formal verification inside normal Ethereum engineering pipelines.",
+   "url": "https://app.certora.com/changelog/2026-12-15-v431",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 964
   },
   {
    "id": "2026-12-21-grok-bot-1-14-0-pinned-point-and-chat-inline-app-connecting",
