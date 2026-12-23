@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-23T07:46:05-06:00",
+ "updated": "2026-12-23T08:37:50-06:00",
  "issues": [
   {
    "beat": "grok-bot",
    "date": "2026-12-23",
    "summary": "This issue covers all four sections: News and releases (Grok Bot's doubled weekly limits through Jan 4, Grok Bot launching in iMessage, SpaceXSI's 6,806-PR Grok Build Android app post, Grok Build CLI cloud VMs, and Claude Opus 5.6 / Sonnet 5.6 in Grok Build), Using Grok Bot well (SpaceXSI's multi-bot design guide, open-source skills/routines field notes and platform SKILL.md, ColdIQ's step-by-step guide, The AI Advantage's 7-minute setup video, and the 7-levels maturity ladder), Grok Bot by startup function (Finance, Sales and BD, Product and Engineering, and Marketing playbooks from SpaceXSI), and Competing and adjacent agent assistants (Glean's scheduled/event task agents, OpenAI dot's meeting notes and WebMCP collaboration, and cross-assistant shared skills)."
+  },
+  {
+   "beat": "ai-enablement",
+   "date": "2026-12-23",
+   "summary": "Five items on how large organizations are managing AI spend, measuring real engineering output, and deploying agents in regulated finance and crypto: Meta rolling out monthly per-role AI token budgets in January 2027, a longitudinal study of 802 developers under a 2x pull-request mandate showing code review load doubling, ComplyAdvantage's 2026 financial-crime survey and UK bank panel on benchmarking compliance agents against human analysts, Coinbase CEO Brian Armstrong saying AI agents outnumber staff at Coinbase, and Norges Bank Investment Management's Claude Enterprise rollout across 600+ employees with an AI Ambassador network."
   },
   {
    "beat": "grok-bot",
@@ -823,6 +828,69 @@
     "ai-enablement"
    ],
    "seq": 987
+  },
+  {
+   "id": "2026-12-23-meta-plans-monthly-ai-token-budgets-for-employees-starting-i",
+   "beat": "ai-enablement",
+   "date": "2026-12-23",
+   "title": "Meta plans monthly AI token budgets for employees starting in January 2027",
+   "author": "TechRadar (citing The Information)",
+   "summary": "TechRadar reports, citing an internal memo from Meta CTO Andrew Bosworth and Engineering VP Pedro Canahuati obtained by The Information, that Meta will assign monthly AI token allowances across five job categories starting in January 2027, with a 50% monthly rollover and a shared division overflow pool after some employees were on track to spend their salary's equivalent on AI. This is an early concrete model for shifting from unrestricted AI experimentation to per-role spend controls with a shared team buffer.",
+   "url": "https://www.techradar.com/pro/meta-is-bringing-in-ai-token-budgets-for-its-employees-as-it-tries-to-rein-in-huge-costs",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 988
+  },
+  {
+   "id": "2026-12-23-longitudinal-study-of-an-enterprise-2x-ai-pull-request-manda",
+   "beat": "ai-enablement",
+   "date": "2026-12-23",
+   "title": "Longitudinal study of an enterprise 2x AI pull-request mandate across 802 developers",
+   "author": "Hao He, Shyam Agarwal, Yegor Denisov-Blanch, Pavel Azaletskiy, Sanmi Koyejo, and Bogdan Vasilescu (arXiv)",
+   "summary": "In a study of 802 developers and 196,212 pull requests from January 2024 to April 2026, the authors found that a software company's CTO mandate to double merged PRs per engineer with AI was reached only in month ten — with a 12% jump upon initial adoption that compounded with sustained use — while review load per reviewer doubled and automated review overtook human review in coverage. The timeline and review bottleneck data help set realistic expectations for coding-agent rollouts and show why automated review capacity needs to scale alongside code generation.",
+   "url": "https://arxiv.org/abs/2607.01904",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 989
+  },
+  {
+   "id": "2026-12-23-complyadvantage-state-of-financial-crime-2026-73-of-firms-we",
+   "beat": "ai-enablement",
+   "date": "2026-12-23",
+   "title": "ComplyAdvantage State of Financial Crime 2026: 73% of firms weigh agentic AI for screening, while 33% run it in production",
+   "author": "ComplyAdvantage (with Starling Bank, Allica Bank, and Modulr panelists)",
+   "summary": "ComplyAdvantage reports that 73% of surveyed financial firms are considering agentic AI for customer screening while only 33% have deployed it in screening and 32% in transaction monitoring, and panelists from Starling Bank, Allica Bank, and Modulr at CATALYST London recommended testing agents against human-analyst error rates via representative samples and short parallel runs rather than requiring zero errors. That human-parity parallel-run bar gives institutional compliance and risk teams a defensible way to move agents from pilot to production.",
+   "url": "https://complyadvantage.com/insights/navigating-the-agentic-era-what-uk-financial-firms-need-to-get-right/",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 990
+  },
+  {
+   "id": "2026-12-23-coinbase-ceo-brian-armstrong-says-ai-agents-now-outnumber-em",
+   "beat": "ai-enablement",
+   "date": "2026-12-23",
+   "title": "Coinbase CEO Brian Armstrong says AI agents now outnumber employees at Coinbase",
+   "author": "Brian Armstrong (Coinbase)",
+   "summary": "Quoting a post about Anthropic's December 15 report that AI agents substantially outnumber its human staff, Coinbase CEO Brian Armstrong wrote on X that the same is true at Coinbase, without disclosing an exact agent count. Hearing a major public crypto exchange claim a greater-than-1:1 agent-to-employee ratio is a useful benchmark for how quickly crypto-native peers are normalizing internal agent fleets.",
+   "url": "https://x.com/brian_armstrong/status/2133325583534965050",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 991
+  },
+  {
+   "id": "2026-12-23-norges-bank-investment-management-rolls-out-claude-enterpris",
+   "beat": "ai-enablement",
+   "date": "2026-12-23",
+   "title": "Norges Bank Investment Management rolls out Claude Enterprise to 600+ staff with an AI Ambassador network",
+   "author": "Anthropic",
+   "summary": "Anthropic reports that Norway's $1.7 trillion sovereign wealth fund reached more than 600 active Claude Enterprise users across all departments within two months, reporting 20% weekly time savings on analytical and operational tasks by pairing domain-specific human-in-the-loop evaluations with training and an internal AI Ambassador network. NBIM's mix of technical portfolio managers and non-technical compliance staff mirrors institutional finance teams and shows how an ambassador network can broaden adoption beyond engineering.",
+   "url": "https://claude.com/customers/nbim",
+   "also_fits": [],
+   "seq": 992
   },
   {
    "id": "2026-12-22-grok-bot-adds-bot-teammate-mentions-presence-awareness-and-c",
