@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-22T09:35:29-06:00",
+ "updated": "2026-12-23T07:46:05-06:00",
  "issues": [
+  {
+   "beat": "grok-bot",
+   "date": "2026-12-23",
+   "summary": "This issue covers all four sections: News and releases (Grok Bot's doubled weekly limits through Jan 4, Grok Bot launching in iMessage, SpaceXSI's 6,806-PR Grok Build Android app post, Grok Build CLI cloud VMs, and Claude Opus 5.6 / Sonnet 5.6 in Grok Build), Using Grok Bot well (SpaceXSI's multi-bot design guide, open-source skills/routines field notes and platform SKILL.md, ColdIQ's step-by-step guide, The AI Advantage's 7-minute setup video, and the 7-levels maturity ladder), Grok Bot by startup function (Finance, Sales and BD, Product and Engineering, and Marketing playbooks from SpaceXSI), and Competing and adjacent agent assistants (Glean's scheduled/event task agents, OpenAI dot's meeting notes and WebMCP collaboration, and cross-assistant shared skills)."
+  },
   {
    "beat": "grok-bot",
    "date": "2026-12-22",
@@ -543,6 +548,282 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-23-grok-bot-doubles-weekly-usage-limits-for-all-users-through-j",
+   "beat": "grok-bot",
+   "date": "2026-12-23",
+   "title": "Grok Bot doubles weekly usage limits for all users through January 4",
+   "author": "@bot (SpaceXSI)",
+   "summary": "SpaceXSI announced on December 22 that it doubled weekly usage limits for all Grok Bot users through January 4, 2027. That gives Zakk and Etherealize's team extra headroom over the next two weeks to test heavier routines, onboard holdouts, and run AI Fluency experiments without hitting plan caps.",
+   "url": "https://x.com/bot/status/2135511441415491678",
+   "also_fits": [],
+   "seq": 965
+  },
+  {
+   "id": "2026-12-23-grok-bot-launches-in-imessage-for-direct-messages-and-group",
+   "beat": "grok-bot",
+   "date": "2026-12-23",
+   "title": "Grok Bot launches in iMessage for direct messages and group chats",
+   "author": "@bot (SpaceXSI)",
+   "summary": "SpaceXSI announced on December 22 that Grok Bot is now available in iMessage, letting users text a Bot directly or add it to group chats. For Etherealize's leadership and mobile-heavy colleagues, iMessage lowers the friction of talking to a Bot outside Slack and the desktop app.",
+   "url": "https://x.com/bot/status/2135437161763844393",
+   "also_fits": [],
+   "seq": 966
+  },
+  {
+   "id": "2026-12-23-bringing-order-to-agents-spacexsi-built-the-grok-android-app",
+   "beat": "grok-bot",
+   "date": "2026-12-23",
+   "title": "Bringing order to agents: SpaceXSI built the Grok Android app with 6,806 PRs in one month",
+   "author": "SpaceXSI",
+   "summary": "SpaceXSI published a December 22 technical post detailing how two engineers built the Grok Build Android companion app in one month by running seven coordinated Grok Build Projects that merged 6,806 PRs (about 220 per day), each gated by CI, separate-agent review, and live app tests. The split between product direction and architectural guardrails gives Zakk a concrete multi-agent engineering case study to share with Etherealize's builders.",
+   "url": "https://grok.com/news/how-we-built-grok-android",
+   "also_fits": [
+    "agentic-engineering",
+    "swarms"
+   ],
+   "seq": 967
+  },
+  {
+   "id": "2026-12-23-grok-build-cli-adds-cloud-agents-on-macos-windows-and-linux",
+   "beat": "grok-bot",
+   "date": "2026-12-23",
+   "title": "Grok Build CLI adds cloud agents on macOS, Windows, and Linux VMs",
+   "author": "@build (SpaceXSI)",
+   "summary": "SpaceXSI updated the Grok Build CLI on December 21 so engineers can launch background cloud agents on macOS, Windows, or Linux VMs by starting a prompt with & or spawning a parallel team with /project, continuing to run after the terminal closes. This lets Etherealize's engineering team offload long coding and testing tasks to cloud VMs without tying up local machines.",
+   "url": "https://x.com/build/status/2135142326679019936",
+   "also_fits": [
+    "ai-assisted-engineering",
+    "agentic-engineering"
+   ],
+   "seq": 968
+  },
+  {
+   "id": "2026-12-23-claude-opus-5-6-and-sonnet-5-6-launch-in-grok-build",
+   "beat": "grok-bot",
+   "date": "2026-12-23",
+   "title": "Claude Opus 5.6 and Sonnet 5.6 launch in Grok Build",
+   "author": "@build (SpaceXSI)",
+   "summary": "SpaceXSI added Anthropic's Claude Opus 5.6 and Sonnet 5.6 to Grok Build on December 21, reporting on BuildBench 4.1 that Opus 5.6 beats Opus 5.5 (58.6 vs 50.0) at a slightly lower cost per task while Sonnet 5.6 beats Opus 5.5 (51.1 vs 50.0) at roughly one-third the cost. That cost-to-quality shift gives Zakk a clear default-model recommendation for engineering teams trying to keep coding-agent spend under control.",
+   "url": "https://x.com/build/status/2135109293951406285",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 969
+  },
+  {
+   "id": "2026-12-23-how-to-build-a-team-of-ai-agents-that-work-together-effectiv",
+   "beat": "grok-bot",
+   "date": "2026-12-23",
+   "title": "How to Build a Team of AI Agents That Work Together Effectively",
+   "author": "SpaceXSI Guides team",
+   "summary": "Guide: SpaceXSI's December 21 guide explains how to design a multi-bot Grok Bot setup one job at a time—assigning each bot a single scope, explicit limits, and a human owner—using SpaceXSI's dr eggbot workflow to avoid overlapping summaries and missed handoffs. It directly supports Zakk's company-wide rollout by giving non-technical teams a repeatable way to scope new Bots without creating redundant noise.",
+   "url": "https://grok.com/guides/bot/how-to-build-a-team-of-ai-agents",
+   "also_fits": [
+    "swarms",
+    "ai-enablement"
+   ],
+   "seq": 970
+  },
+  {
+   "id": "2026-12-23-skills-and-routines-md-practitioner-field-notes-on-building",
+   "beat": "grok-bot",
+   "date": "2026-12-23",
+   "title": "SKILLS-AND-ROUTINES.md: practitioner field notes on building Grok Bot skills and routines",
+   "author": "unicodef1wn (GitHub)",
+   "summary": "Best practices: This open-source field note lays out a four-step sequence—do the task by hand, get a reliable result, save it as a skill, then schedule a routine—and contrasts creating skills by demonstration versus by correction, noting that demonstration recordings must be edited to add branching logic, error handling, and approval gates. It is a clean, teachable mental model Zakk can reuse in Etherealize's AI Fluency curriculum.",
+   "url": "https://github.com/unicodef1wn/grokbot-field-notes/blob/main/agents/SKILLS-AND-ROUTINES.md",
+   "also_fits": [],
+   "seq": 971
+  },
+  {
+   "id": "2026-12-23-grok-bot-platform-skill-md-open-source-reference-skill-for-m",
+   "beat": "grok-bot",
+   "date": "2026-12-23",
+   "title": "grok-bot-platform SKILL.md: open-source reference skill for multi-bot Grok Bot architecture",
+   "author": "stealth-factory (GitHub)",
+   "summary": "Template: This public SKILL.md encodes Grok Bot's operational architecture—a single door bot delegating to specialist bots, one shared Linux computer with separate desktops per bot, and using durable slugs instead of mutable UUIDs in docs and ledgers. Zakk can adapt its structure as a baseline platform skill for Etherealize's own multi-bot setups.",
+   "url": "https://github.com/stealth-factory/grok-bot-skills/blob/main/skills/grok-bot-platform/SKILL.md",
+   "also_fits": [],
+   "seq": 972
+  },
+  {
+   "id": "2026-12-23-how-to-use-grok-bot-a-step-by-step-guide",
+   "beat": "grok-bot",
+   "date": "2026-12-23",
+   "title": "How to use Grok Bot: a step-by-step guide",
+   "author": "Julien Lieben (ColdIQ AI University)",
+   "summary": "Tutorial: ColdIQ's December 7 walkthrough takes a non-technical user from an empty Grok Bot app to a scheduled weekly cloud routine, covering the one-bot-one-job rule, scoping prompts with explicit sources and limits, and how Auto Review approval cards work. It is a ready-made reading link Zakk can send to new Etherealize employees during their first week of onboarding.",
+   "url": "https://coldiq.com/university/grok-bot/how-to-use-grok-bot",
+   "also_fits": [],
+   "seq": 973
+  },
+  {
+   "id": "2026-12-23-how-i-made-grok-bot-my-go-to-ai-assistant-7-minute-setup-wal",
+   "beat": "grok-bot",
+   "date": "2026-12-23",
+   "title": "How I Made Grok Bot My Go-To AI Assistant (7-minute setup walkthrough)",
+   "author": "The AI Advantage (YouTube)",
+   "summary": "Video: This December 21 YouTube walkthrough demonstrates downloading Grok Bot, connecting work apps, automating inbox triage, setting up daily routines, and running meeting prep in seven minutes. Having a short, visual quickstart gives Zakk an easy alternative to written docs for colleagues who prefer watching a demo.",
+   "url": "https://www.youtube.com/watch?v=j7gueZdGtIQ",
+   "also_fits": [],
+   "seq": 974
+  },
+  {
+   "id": "2026-12-23-grok-bot-explained-the-7-levels-from-first-message-to-a-team",
+   "beat": "grok-bot",
+   "date": "2026-12-23",
+   "title": "Grok Bot Explained: The 7 Levels, From First Message to a Team of AI Agents",
+   "author": "AI Bot Radar",
+   "summary": "Guide: This December 2026 progression guide maps seven stages of Grok Bot maturity, moving from basic single-chat prompts up to specialist bots delegating to one another across code, design, content, and operations. The ladder maps neatly onto Zakk's phased Grok Bot onboarding and diagnostic rubric.",
+   "url": "https://aibotradar.com/guides/ai-agents/grok-bot-explained-7-levels-ai-agents/",
+   "also_fits": [],
+   "seq": 975
+  },
+  {
+   "id": "2026-12-23-building-an-accounting-team-with-grok-bot",
+   "beat": "grok-bot",
+   "date": "2026-12-23",
+   "title": "Building an accounting team with Grok Bot",
+   "author": "SpaceXSI",
+   "summary": "Finance: SpaceXSI's November 16 case study details five scoped Team Bots—Provisioning, Billing, Billing Support, Cash Applications, and collections—that own accounting workflows end to end and escalate to humans only for judgment or approval. It gives Zakk a concrete finance-team blueprint showing how to split regulated back-office processes into narrow bots with clear approval boundaries.",
+   "url": "https://grok.com/news/grok-bot-accounting",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 976
+  },
+  {
+   "id": "2026-12-23-salesforce-in-grok-bot-deploying-team-bots-with-37-prebuilt",
+   "beat": "grok-bot",
+   "date": "2026-12-23",
+   "title": "Salesforce in Grok Bot: deploying Team Bots with 37 prebuilt sales skills",
+   "author": "SpaceXSI",
+   "summary": "Sales and BD: This official SpaceXSI guide explains how revenue teams connect Salesforce to shared Team Bots loaded with 37 prebuilt sales skills that research accounts, update live CRM records, run pipeline reviews on a schedule, and bring drafts to Slack for rep approval inside existing permissions. Even though Etherealize uses Twenty CRM rather than Salesforce, the shared-bot-with-Slack-approval pattern transfers directly to Zakk's BD enablement work.",
+   "url": "https://grok.com/news/salesforce-in-grok-bot",
+   "also_fits": [],
+   "seq": 977
+  },
+  {
+   "id": "2026-12-23-grok-bot-for-linear-connecting-product-investigation-plannin",
+   "beat": "grok-bot",
+   "date": "2026-12-23",
+   "title": "Grok Bot for Linear: connecting product investigation, planning, and coding agents",
+   "author": "SpaceXSI Guides team",
+   "summary": "Product / Engineering: SpaceXSI's November 2 playbook shows how a Linear project-operations Bot investigates product issues, organizes specs, delegates scoped work to coding agents, and keeps decision reasoning attached to tickets as plans evolve. Because Etherealize uses Linear, Zakk can lift this setup directly for product and engineering coordination.",
+   "url": "https://grok.com/guides/bot/grok-bot-for-linear",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 978
+  },
+  {
+   "id": "2026-12-23-how-to-automate-sales-follow-up-with-ai-after-every-call",
+   "beat": "grok-bot",
+   "date": "2026-12-23",
+   "title": "How to Automate Sales Follow-Up with AI After Every Call",
+   "author": "SpaceXSI Guides team",
+   "summary": "Sales and BD: Published December 22, this playbook wires call transcripts into a Grok Bot workflow that drafts voice-matched follow-up emails, internal recaps, and CRM stage updates while keeping a human in control of every send. It mirrors a high-leverage workflow Zakk can roll out to Etherealize's BD team without risking unapproved outbound emails.",
+   "url": "https://grok.com/guides/bot/automate-sales-follow-up-with-ai",
+   "also_fits": [],
+   "seq": 979
+  },
+  {
+   "id": "2026-12-23-how-to-use-ai-to-create-a-sales-slide-deck-for-every-deal-st",
+   "beat": "grok-bot",
+   "date": "2026-12-23",
+   "title": "How to Use AI to Create a Sales Slide Deck for Every Deal Stage",
+   "author": "SpaceXSI Guides team",
+   "summary": "Sales and BD: SpaceXSI's December 22 guide walks through a data-connected EBR and Value Deck Builder Bot that pulls CRM records, call history, and product analytics to keep prospect and renewal decks current for each deal stage. It is a practical template for institutional sales teams that spend hours hand-updating pitch decks before meetings.",
+   "url": "https://grok.com/guides/bot/ai-sales-slide-deck-for-every-deal-stage",
+   "also_fits": [],
+   "seq": 980
+  },
+  {
+   "id": "2026-12-23-how-to-use-ai-for-event-follow-up-emails-that-drive-sales",
+   "beat": "grok-bot",
+   "date": "2026-12-23",
+   "title": "How to Use AI for Event Follow-Up Emails That Drive Sales",
+   "author": "SpaceXSI Guides team",
+   "summary": "Sales and BD: This December 22 SpaceXSI playbook connects conference badge scans, booth notes, and CRM records to score leads, route account owners, surface show-floor commitments, and draft personalized follow-up emails in hours. It fits Etherealize's conference-heavy institutional BD motion.",
+   "url": "https://grok.com/guides/bot/ai-event-follow-up-emails",
+   "also_fits": [],
+   "seq": 981
+  },
+  {
+   "id": "2026-12-23-how-to-use-ai-for-writing-content-that-sounds-like-your-team",
+   "beat": "grok-bot",
+   "date": "2026-12-23",
+   "title": "How to Use AI for Writing Content That Sounds Like Your Team",
+   "author": "SpaceXSI Guides team",
+   "summary": "Marketing: SpaceXSI's December 22 guide shows how to configure a dedicated Grok Bot Writing Bot with brand voice, positioning, and style rules so marketing drafts emails and landing pages without heavy rewriting. Zakk can use this pattern to help marketing and leadership preserve Etherealize's plain, institutional tone across external drafts.",
+   "url": "https://grok.com/guides/bot/ai-writing-content-brand-voice",
+   "also_fits": [],
+   "seq": 982
+  },
+  {
+   "id": "2026-12-23-how-to-use-ai-for-performance-marketing-across-bidding-creat",
+   "beat": "grok-bot",
+   "date": "2026-12-23",
+   "title": "How to Use AI for Performance Marketing Across Bidding, Creative, and Reporting",
+   "author": "SpaceXSI Guides team",
+   "summary": "Marketing: Published December 22, this playbook covers using Grok Bot to handle the operational work around ad auctions—creative refreshes, cross-channel pacing checks, normalized exports, and weekly executive variance summaries—with human approval gates. It shows a clear boundary between letting platform algorithms bid and using Bots for reporting and creative ops.",
+   "url": "https://grok.com/guides/bot/ai-for-performance-marketing",
+   "also_fits": [],
+   "seq": 983
+  },
+  {
+   "id": "2026-12-23-glean-adds-scheduled-and-event-triggered-task-agents-to-glea",
+   "beat": "grok-bot",
+   "date": "2026-12-23",
+   "title": "Glean adds scheduled and event-triggered task agents to Glean Assistant",
+   "author": "Glean",
+   "summary": "Competing assistant: Glean launched private task agents inside Glean Assistant, letting employees describe a recurring job in plain language—or promote a working chat into an agent—that runs on a schedule or triggers on Slack, Gmail, Calendar, or GitHub events under the user's permissions and admin approval rules. Promoting a working chat directly into a scheduled or event-triggered agent with a preview draft is a clean onboarding UX pattern worth watching alongside Grok Bot routines.",
+   "url": "https://docs.glean.com/agents/create-task-agent-from-assistant",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 984
+  },
+  {
+   "id": "2026-12-23-openai-adds-meeting-notes-and-proactive-action-item-handling",
+   "beat": "grok-bot",
+   "date": "2026-12-23",
+   "title": "OpenAI adds meeting notes and proactive action item handling to dot on ChatGPT Mac",
+   "author": "TokenPost (reporting on OpenAI)",
+   "summary": "Competing assistant: TokenPost reported on December 23 that OpenAI is rolling out meeting notes, private in-meeting Q&A, and proactive action-item execution to its persistent dot assistant in ChatGPT for Mac for eligible Business and Enterprise users. Watching how OpenAI couples live meeting capture with background action execution helps Zakk benchmark Grok Bot's own Granola-plus-follow-up workflows.",
+   "url": "https://www.tokenpost.com/news/technology/81033",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 985
+  },
+  {
+   "id": "2026-12-23-web-based-agent-collaboration-with-dots-using-webmcp",
+   "beat": "grok-bot",
+   "date": "2026-12-23",
+   "title": "Web-based agent collaboration with dots using WebMCP",
+   "author": "Vik Bomma and Kevin Alwell (OpenAI Developers)",
+   "summary": "Competing assistant: OpenAI Developers published a December 21 post showing how external web apps can use WebMCP so a user's persistent dot assistant can return to a site and complete structured tasks like booking or inventory follow-ups on the user's terms. This agent-to-site WebMCP handoff is an emerging pattern for how persistent work assistants interact with external SaaS and vendor portals without brittle browser scraping.",
+   "url": "https://developers.openai.com/blog/webmcp-with-dots",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 986
+  },
+  {
+   "id": "2026-12-23-storing-shared-agent-skills-in-notion-across-claude-cowork-a",
+   "beat": "grok-bot",
+   "date": "2026-12-23",
+   "title": "Storing shared agent skills in Notion across Claude Cowork and ChatGPT Work",
+   "author": "Patrick Lung (@Patrick_Lung)",
+   "summary": "Cross-assistant pattern: In a December 21 X post, non-technical operator Patrick Lung described running Claude Cowork and ChatGPT Work remotely while storing shared, continually updated skills in a central workspace so any person or agent can load them. Keeping a single portable skills repository that outlives any one assistant vendor is a strong pattern for Zakk's GitHub-based AI Fluency library.",
+   "url": "https://x.com/Patrick_Lung/status/2134837652541313239",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 987
+  },
   {
    "id": "2026-12-22-grok-bot-adds-bot-teammate-mentions-presence-awareness-and-c",
    "beat": "grok-bot",
