@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T08:37:50-06:00",
+ "updated": "2026-12-23T09:35:49-06:00",
  "issues": [
   {
    "beat": "grok-bot",
@@ -10,6 +10,11 @@
    "beat": "ai-enablement",
    "date": "2026-12-23",
    "summary": "Five items on how large organizations are managing AI spend, measuring real engineering output, and deploying agents in regulated finance and crypto: Meta rolling out monthly per-role AI token budgets in January 2027, a longitudinal study of 802 developers under a 2x pull-request mandate showing code review load doubling, ComplyAdvantage's 2026 financial-crime survey and UK bank panel on benchmarking compliance agents against human analysts, Coinbase CEO Brian Armstrong saying AI agents outnumber staff at Coinbase, and Norges Bank Investment Management's Claude Enterprise rollout across 600+ employees with an AI Ambassador network."
+  },
+  {
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-23",
+   "summary": "Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 at unchanged API prices with stronger coding benchmark scores and stricter cryptography and cybersecurity safeguards, while Google moved Gemini Helium into general availability at $1.50/$7.50 per million tokens. On the tooling side, OpenAI's Codex CLI 0.180.0 added per-command effort and service-tier flags plus default automatic approval review, Langfuse added guardrails for MCP tool call arguments and results in its AI Gateway, and two new code-review studies from JetBrains Research and the Royal Military College of Canada tested cross-provider review gains and pull-request framing bias."
   },
   {
    "beat": "grok-bot",
@@ -891,6 +896,84 @@
    "url": "https://claude.com/customers/nbim",
    "also_fits": [],
    "seq": 992
+  },
+  {
+   "id": "2026-12-23-anthropic-releases-claude-opus-5-6-and-claude-sonnet-5-6-at",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-23",
+   "title": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6 at unchanged API prices",
+   "author": "Anthropic",
+   "summary": "Anthropic released Claude Opus 5.6 ($4 input / $20 output per million tokens, 1M context) and Claude Sonnet 5.6 ($2 / $10, 1M context), reporting 57.6% and 52.1% on FrontierCode 2.0 Main and 73.0% and 67.9% on Terminal-Bench 4.1, along with up to 2x holiday usage limits on paid plans through January 3 and stricter safeguards that can redirect some cybersecurity and cryptography prompts to earlier models. The unchanged pricing makes both models straightforward drop-in upgrades for Claude Code and API coding workflows, though engineering teams working on cryptography or security code should watch for false-positive redirects until Anthropic narrows those safeguards.",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "also_fits": [
+    "grok-bot",
+    "ai-security"
+   ],
+   "seq": 993
+  },
+  {
+   "id": "2026-12-23-openai-codex-cli-0-180-0-adds-per-run-effort-flags-default-a",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-23",
+   "title": "OpenAI Codex CLI 0.180.0 adds per-run effort flags, default auto-approval review, and live MCP task progress",
+   "author": "OpenAI",
+   "summary": "OpenAI's Codex CLI 0.180.0 adds --effort to codex exec and codex review, exposes local flags for service tier, approval reviewer, web search, and memory reads, switches eligible workspace-write sessions to automatic approval review by default, and tracks long-running MCP tasks with live progress in the terminal. Controlling reasoning effort and service tier per command lets engineers tune latency and token spend directly in CI and scripted codex review runs instead of relying on a single global setting.",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 994
+  },
+  {
+   "id": "2026-12-23-jetbrains-research-finds-cross-provider-ai-code-review-rescu",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-23",
+   "title": "JetBrains Research finds cross-provider AI code review rescues more failed tasks than single-provider review",
+   "author": "JetBrains Research (Milan de Koning, Pouria Derakhshanfar, Dina Stein, Gleb Tkachev, and Svetlana Zemlyanskaya)",
+   "summary": "JetBrains Research tested same-provider versus cross-provider OpenAI and Anthropic code review on roughly 200 internal SWE-bench-like tasks from IntelliJ, TeamCity, and YouTrack, finding that cross-provider review between the two strongest models raised resolve rates by 11.1 percentage points compared to 6.3 points for same-provider review (with an oracle deciding whether to apply comments). For teams running automated PR review on agent-written code, pairing a reviewer from a different model family than the coder is a concrete way to catch blind spots that a second pass from the same provider misses.",
+   "url": "https://blog.jetbrains.com/research/2026/12/multi-code-review/",
+   "also_fits": [
+    "swarms"
+   ],
+   "seq": 995
+  },
+  {
+   "id": "2026-12-23-royal-military-college-of-canada-study-measures-how-pull-req",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-23",
+   "title": "Royal Military College of Canada study measures how pull-request descriptions bias AI code reviewers",
+   "author": "Karla Gonzalez and Mariam El Mezouar (Royal Military College of Canada)",
+   "summary": "Karla Gonzalez and Mariam El Mezouar tested eight open-weight reviewers (3B–72B) and Claude Sonnet on 50 known-bad patches with identical code diffs, finding that adding three unsupported claims ('all tests passed,' 'reviewed by a senior maintainer,' and 'safe to merge') raised defective-code approvals by 14 to 15 percentage points on 70B open-weight models while Claude Sonnet and two newer open-weight models resisted the effect, and neither telling the reviewer to ignore claims nor hiding the description restored calibration. If an AI reviewer sits in your merge gate, you should test it against framing bias on your own PRs rather than assuming prompt instructions or stripped PR descriptions will keep it reliable.",
+   "url": "https://arxiv.org/abs/2612.36207",
+   "also_fits": [
+    "ai-security"
+   ],
+   "seq": 996
+  },
+  {
+   "id": "2026-12-23-langfuse-adds-guardrails-for-mcp-tool-call-arguments-and-res",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-23",
+   "title": "Langfuse adds guardrails for MCP tool call arguments and results in its AI Gateway",
+   "author": "Langfuse (Tobias Wochinger)",
+   "summary": "Langfuse added guardrails to the MCP Gateway inside its AI Gateway so teams can block, redact, or log PII, secrets, and prompt injections in MCP tool call arguments, returned tool results, or both, building on its December 21 centralized MCP routing and tracing release. Moving secret and injection filtering into the gateway lets engineering teams enforce tool-call guardrails and trace them in one place instead of duplicating checks inside every agent or MCP server.",
+   "url": "https://langfuse.com/changelog/2026-12-23-ai-gateway-mcp-guardrails",
+   "also_fits": [
+    "agents",
+    "ai-security"
+   ],
+   "seq": 997
+  },
+  {
+   "id": "2026-12-23-google-makes-gemini-helium-generally-available-at-1-50-7-50",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-23",
+   "title": "Google makes Gemini Helium generally available at $1.50/$7.50 per million tokens with five thinking levels",
+   "author": "Google",
+   "summary": "Google released Gemini Helium (gemini-helium) into general availability on December 18 as the successor to Gemini 4 Hydrogen, offering a 1M-token context window, five configurable thinking levels from minimal to xhigh, and paid API pricing of $1.50 input and $7.50 output per million tokens (including thinking tokens) with $0.075 implicit context caching. Its lower token price and granular thinking controls make it a practical option to benchmark for high-volume subagents, triage, or coding steps where frontier-tier pricing is hard to justify, especially ahead of Google's January 1 price doubling on Gemini Flash models.",
+   "url": "https://ai.google.dev/gemini-api/docs/changelog",
+   "also_fits": [],
+   "seq": 998
   },
   {
    "id": "2026-12-22-grok-bot-adds-bot-teammate-mentions-presence-awareness-and-c",
