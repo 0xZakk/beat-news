@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-24T07:45:12-06:00",
+ "updated": "2026-12-24T08:31:22-06:00",
  "issues": [
+  {
+   "beat": "swarms",
+   "date": "2026-12-24",
+   "summary": "This week brings a direct split on multi-agent economics: Microsoft Research's Agensh 1.5 shows 16 peer coding agents beating a single agent on both pass rate and cost over 96 agent-hour software rebuilds, while a controlled study from Cambridge and Google Cloud AI Research finds that an optimized single agent matches or beats multi-agent setups on standard benchmarks at up to a third of the cost. Alongside that debate, new work covers indirect prompt injection risks in financial agent teams (FinMAS), peer-messaging RL research swarms generalizing to finance and law (Hydra), production fault localization across 70-agent graphs, and a decentralized harness for smaller open-weight agent teams (OPENTEAM)."
+  },
   {
    "beat": "grok-bot",
    "date": "2026-12-24",
@@ -812,6 +817,84 @@
    "url": "https://aithority.com/machine-learning/linkly-ai-launches-linkly-pages-for-ai-content-publishing-and-cross-agent-collaboration/",
    "also_fits": [],
    "seq": 1019
+  },
+  {
+   "id": "2026-12-24-agensh-1-5-advancing-the-cost-performance-pareto-frontier-wi",
+   "beat": "swarms",
+   "date": "2026-12-24",
+   "title": "Agensh 1.5: Advancing the Cost-Performance Pareto Frontier with Multi-Agent Intelligence",
+   "author": "Microsoft Research",
+   "summary": "Microsoft Research released Agensh 1.5, an open-source self-organized multi-agent coding harness with no lead agent where 16 peer agents run for 6 hours against a single agent's 96 hours on the five hardest ProgramBench tasks (FFmpeg, gromacs, pandoc, PHP-src, ctags) using Claude Opus 5.5 and GPT 6.1 Sol, beating the single agent on both test-pass rate and cost-performance Pareto frontier. For long-horizon engineering tasks, this gives you concrete evidence that peer-based harnesses with fresh agent replacement can lower both wall-clock time and token spend compared to running one agent for days.",
+   "url": "https://arxiv.org/abs/2612.26966",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1020
+  },
+  {
+   "id": "2026-12-24-what-do-additional-agents-buy-a-controlled-comparison-of-sin",
+   "beat": "swarms",
+   "date": "2026-12-24",
+   "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- and Multi-Agent Systems",
+   "author": "Max Ruiz Luyten, Rahul Duggal, Tomas Pfister, Mihaela van der Schaar, and Jinsung Yoon (University of Cambridge and Google Cloud AI Research)",
+   "summary": "Researchers at the University of Cambridge and Google Cloud AI Research ran a controlled comparison of optimized single-agent systems against multi-agent systems across reasoning, business automation, document research, and software engineering (including SWE-bench Lite, WideSearch, ADRS, and SkyDiscover), finding that on Claude Sonnet 5 and Gemini 3.8 Flash an optimized single agent matched or beat every multi-agent architecture at up to three times lower cost and median latency. Read alongside Agensh 1.5, this sets a practical default for your team: optimize a single agent first on frontier models and add extra agents only when long-horizon context drift or a controlled test shows they pay off.",
+   "url": "https://arxiv.org/abs/2612.28759",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1021
+  },
+  {
+   "id": "2026-12-24-finmas-evaluating-indirect-prompt-injection-in-financial-mul",
+   "beat": "swarms",
+   "date": "2026-12-24",
+   "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+   "author": "Shuquan Wang, Erfan Pirmorad, and Jack Ji",
+   "summary": "Shuquan Wang, Erfan Pirmorad, and Jack Ji built FinMAS, a 57-task financial security benchmark testing indirect prompt injection across a single agent and three multi-agent topologies, showing that delegating untrusted reading to a worker agent lowers how often payloads reach a privileged agent but raises how often that agent obeys them because the relayed instruction arrives from a trusted colleague—pushing attack success on Claude Sonnet 4 from 36% to 73%. For financial workflows, splitting untrusted data ingestion from privileged actions into separate agents does not guarantee safety on its own and has to be tested on the full configured topology.",
+   "url": "https://arxiv.org/abs/2612.35728",
+   "also_fits": [
+    "ai-security"
+   ],
+   "seq": 1022
+  },
+  {
+   "id": "2026-12-24-hydra-scaling-multi-agent-reinforcement-learning-for-researc",
+   "beat": "swarms",
+   "date": "2026-12-24",
+   "title": "Hydra: Scaling Multi-Agent Reinforcement Learning for Research",
+   "author": "Arnav Gudibande, Maksim Gaiduk, Jiayu Tang, Mark Tenenholtz, Arnav Dalal, Gavin Zhang, et al.",
+   "summary": "Arnav Gudibande and co-authors trained Hydra, an asynchronous multi-agent reinforcement learning system built on GLM-5.3-Flash where teams of research agents search the web, parse pages in a code-execution sandbox, and coordinate through direct peer messaging, improving the quality-cost frontier on WANDR, DSQA-300, and BrowseComp-300 with independent Vals AI results showing generalization to finance and law. It is a useful reference for how trained peer-messaging swarms can handle open-ended financial and legal research under tight cost and latency limits.",
+   "url": "https://arxiv.org/abs/2612.35149",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 1023
+  },
+  {
+   "id": "2026-12-24-where-does-the-error-live-a-three-level-framework-for-evalua",
+   "beat": "swarms",
+   "date": "2026-12-24",
+   "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+   "author": "Ahmed Elmokashfi and Stefano Costanzo",
+   "summary": "Ahmed Elmokashfi and Stefano Costanzo describe a three-level evaluation framework deployed on a 90-plus-step, 70-agent diagnostic workflow handling hundreds of incidents a week, using downstream human resolution records as free ground truth and causal-graph alignment to pinpoint which agent caused a failure. If you put multi-agent workflows into production, tying evals directly to human resolution records lets you measure quality over time and locate graph-level faults without building a manual labeling pipeline.",
+   "url": "https://arxiv.org/abs/2612.38007",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1024
+  },
+  {
+   "id": "2026-12-24-scaling-up-while-scaling-down-enabling-coordination-for-team",
+   "beat": "swarms",
+   "date": "2026-12-24",
+   "title": "Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agents",
+   "author": "Liaoyaqi Wang, Yang Shen, Lihe Li, Joydeep Biswas, Peter Stone, and Elias Stengel-Eskin",
+   "summary": "Liaoyaqi Wang, Peter Stone, and colleagues built OPENTEAM, a decentralized harness for teams of smaller open-weight models that scales both in parallel and by replacing quitting agents with fresh ones while coordinating through shared repository artifacts and messages, improving results on 6 of 8 tasks across 6 domains where baseline harnesses stagnate. It shows that harness mechanics like fresh-agent replacement and shared artifacts are what make smaller open-weight swarms viable if you want to cut API costs or self-host multi-agent runs.",
+   "url": "https://arxiv.org/abs/2612.31619",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1025
   },
   {
    "id": "2026-12-23-grok-bot-doubles-weekly-usage-limits-for-all-users-through-j",
