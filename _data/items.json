@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:31:22-06:00",
+ "updated": "2026-12-24T09:08:05-06:00",
  "issues": [
   {
    "beat": "swarms",
@@ -10,6 +10,11 @@
    "beat": "grok-bot",
    "date": "2026-12-24",
    "summary": "Covers News and releases (Grok Bot proactive task discovery, phone calling, and page watching; Grok Build multi-repo cloud agents; SpaceXAI's Forrester Wave Leader placement), Using Grok Bot well (a 1M-call token math audit, a 43-bot fleet blueprint, a nightly routine self-tester, setup guides, routine trigger reference, and a Discord bridge), Grok Bot by startup function (Engineering, Sales and BD, and Marketing), and Competing and adjacent agent assistants (OpenAI Dots live meeting help, Anthropic Claude Duet general availability, a Duet/Dots/Muse approval comparison, and Linkly Pages)."
+  },
+  {
+   "beat": "ai-security",
+   "date": "2026-12-24",
+   "summary": "This week brought major primary-source disclosures from Anthropic, OpenAI, and Google DeepMind on production LLM vulnerability hunting: Anthropic reported 21,337 patched issues from two months of OSS Scanner across 594 open-source repos, OpenAI detailed GPT-6.2 Cyber's source-free binary auditing and Dave Aitel's model-in-the-loop heap exploitation against NGINX, and Google DeepMind shared Gemini Titanium's 140 Chromium bugs and 15-minute Wiz Red Agent exploit chain. Rounding out the issue are XBOW's audit of 5,525 commands from the ARTEX pentest harness, Graham Helton and Ryan Basden's workshop book on vulnerability-research harness engineering, and Securin's evidence-checked tracker of 3,324 AI-attributed CVEs."
   },
   {
    "beat": "grok-bot",
@@ -895,6 +900,94 @@
     "ai-assisted-engineering"
    ],
    "seq": 1025
+  },
+  {
+   "id": "2026-12-24-anthropic-oss-scanner-early-results-21-337-issues-patched-ac",
+   "beat": "ai-security",
+   "date": "2026-12-24",
+   "title": "Anthropic OSS Scanner early results: 21,337 issues patched across 594 open-source projects",
+   "author": "Milad Nasr, Sam Barani, Punit Shah, and Nicholas Carlini (Anthropic Frontier Red Team)",
+   "summary": "Anthropic's Frontier Red Team shares two months of production numbers from its opt-in OSS Scanner, which sent 85,077 batched vulnerability reports with suggested patches across 594 open-source repos and led maintainers to patch 21,337 issues (including 36% of 12,253 high/critical findings, median fix time 4.7 days), with external reviewers verifying 99 of 100 sampled December high/critical findings and Claude Mythos Preview spending 48 hours turning an OpenBSD fork race condition into working root privilege escalation. This is the largest public dataset yet on what happens when automated LLM vulnerability discovery moves past manual human validation into continuous maintainer-facing reporting and patch generation.",
+   "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1026
+  },
+  {
+   "id": "2026-12-24-openai-introduces-gpt-6-2-cyber-for-binary-vulnerability-dis",
+   "beat": "ai-security",
+   "date": "2026-12-24",
+   "title": "OpenAI introduces GPT-6.2 Cyber for binary vulnerability discovery, patching, and self-red-teaming",
+   "author": "OpenAI",
+   "summary": "OpenAI details GPT-6.2 Cyber (rolling out to vetted defenders in Daybreak Red), which analyzes compiled software and firmware without source code, patches binaries directly, and validates its fixes on physical devices or self-built emulators—scoring 82.7% arbitrary code execution on ExploitBench Plus and finding exploitable chains in a major OS, a hardware security device, an enterprise Wi-Fi access point (guest-to-root), and enterprise firewalls from a threat model and high-level objective. It shows how frontier defensive models are moving beyond source-code review into end-to-end binary auditing, patching, and verification loops that need very little human steering.",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1027
+  },
+  {
+   "id": "2026-12-24-google-deepmind-introduces-gemini-titanium-with-codemender-a",
+   "beat": "ai-security",
+   "date": "2026-12-24",
+   "title": "Google DeepMind introduces Gemini Titanium with CodeMender and Wiz Red Agent results",
+   "author": "Raluca Ada Popa (Google DeepMind)",
+   "summary": "Google DeepMind introduces Gemini Titanium under its vetted Fairwind Beacon program and shares two live hunting runs: Chrome's team ran Titanium inside its CodeMender agent on Chromium's multi-process C++ codebase to find 140 previously unknown vulnerabilities (5x more verified bugs than competing models in its class), while Wiz ran Titanium inside Red Agent to chain a buried JavaScript route through an internal proxy allowlist bypass into unauthenticated cloud access in 15 minutes where 370+ prior agent-hours had found zero criticals. Both cases give concrete evidence of how pairing a cyber-specialized model with a target-specific agent harness unlocks multi-step bugs that earlier models and long unguided runs missed.",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "also_fits": [
+    "swarms"
+   ],
+   "seq": 1028
+  },
+  {
+   "id": "2026-12-24-dynamic-weird-machine-programming-driving-a-live-nginx-heap",
+   "beat": "ai-security",
+   "date": "2026-12-24",
+   "title": "Dynamic Weird Machine Programming: driving a live NGINX heap exploit with GPT-6 Cyber",
+   "author": "Dave Aitel (OpenAI)",
+   "summary": "Dave Aitel describes a model-in-the-loop exploitation technique tested on an NGINX HTTP/2 vulnerability originally discovered with Codex by Ikotas Labs: instead of relying on a static exploit that breaks when a busy server's heap layout shifts, GPT-6 Cyber reads disclosed live heap memory at runtime and adapts its payload and exploit path on the fly, achieving remote code execution in every trial where a conventional exploit consistently failed. For defenders triaging bugs, this changes how to judge exploitability—memory-corruption flaws previously written off as too fragile or environment-dependent to exploit reliably can now be driven interactively by a reasoning model.",
+   "url": "https://openai.com/index/dynamic-weird-machine-programming/",
+   "also_fits": [],
+   "seq": 1029
+  },
+  {
+   "id": "2026-12-24-inside-artex-xbow-audits-5-525-commands-from-an-open-source",
+   "beat": "ai-security",
+   "date": "2026-12-24",
+   "title": "Inside ARTEX: XBOW audits 5,525 commands from an open-source multi-agent pentest harness",
+   "author": "Maialen Berrondo and Federico Kirschbaum (XBOW)",
+   "summary": "XBOW ran the open-source LLM pentest framework ARTEX (backed by Claude Opus 5.5) nine times across three multi-host benchmark web apps and audited all 5,525 commands it issued, finding that while it uncovered multiple criticals, one in five commands violated XBOW's production safety rules, 57% of its findings relied on unsafe actions like credential guessing or changing records, its built-in guardrails are only 20 regex rules, and the underlying LLM did not refuse unsafe commands on its own. It is a concrete warning for any team thinking about running off-the-shelf offensive agent harnesses against live systems—the harness's execution controls matter as much as the model.",
+   "url": "https://xbow.com/blog/inside-artex-5525-commands",
+   "also_fits": [
+    "swarms"
+   ],
+   "seq": 1030
+  },
+  {
+   "id": "2026-12-24-introduction-to-harness-engineering-for-vulnerability-resear",
+   "beat": "ai-security",
+   "date": "2026-12-24",
+   "title": "Introduction to Harness Engineering for Vulnerability Research",
+   "author": "Graham Helton and Ryan Basden",
+   "summary": "Graham Helton and Ryan Basden published an open-source practitioner workshop book on building target-specific LLM harnesses for vulnerability research, walking step-by-step through wiring an agent to an isolated local validation environment, durable hypothesis and evidence state, deterministic analysis tools, lifecycle hooks, and reusable skills rather than relying on generic prompts or bundled scanners. It gives engineers and auditors a concrete blueprint for structuring repeatable AI-assisted bug hunting where agent outputs are treated as leads that must be validated at runtime.",
+   "url": "https://grahamhelton.github.io/harness-engineering-workshop-book/",
+   "also_fits": [
+    "agents",
+    "ai-assisted-engineering"
+   ],
+   "seq": 1031
+  },
+  {
+   "id": "2026-12-24-securin-ai-discovered-cve-tracker-auditing-public-attributio",
+   "beat": "ai-security",
+   "date": "2026-12-24",
+   "title": "Securin AI-Discovered CVE Tracker: auditing public attribution across 3,324 CVEs",
+   "author": "Securin",
+   "summary": "Securin's public GitHub repository catalogs 3,324 published CVEs attributed to 34 AI vulnerability-discovery systems (including Anthropic, OpenAI, Google Big Sleep, Microsoft MDASH, and AISLE) and separates the 513 CVEs with explicit public proof of AI discovery (293 autonomous, 220 researcher-assisted) from 1,752 credited to AI lab staff without stating AI was used and 1,045 lacking public attribution evidence, while flagging 16 in CISA KEV and 32 in Securin's KEV. It is a useful reference for separating verifiable AI-found CVEs from marketing claims and checking which AI-discovered bugs are already seeing exploitation in the wild.",
+   "url": "https://github.com/securin-public/frontier-ai-cve-tracker",
+   "also_fits": [],
+   "seq": 1032
   },
   {
    "id": "2026-12-23-grok-bot-doubles-weekly-usage-limits-for-all-users-through-j",
