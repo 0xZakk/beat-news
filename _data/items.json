@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-25T07:48:10-06:00",
+ "updated": "2026-12-25T08:32:38-06:00",
  "issues": [
   {
    "beat": "grok-bot",
    "date": "2026-12-25",
    "summary": "Covers News and releases (SpaceXSI's 43-minute What's New in Grok Bot #4 workshop on live web apps, live Pages, Apple Watch/CarPlay, and event-driven routines, plus the 2x holiday usage bonus), Using Grok Bot well (10 copy-paste routine templates from Trivio.ai, a five-step safety checklist for routines using saved passwords, guides on creating/auditing skills and fixing flaky routines, a guided routine setup video, and a quiet-routines Mac mini pattern), Grok Bot by startup function (Sales and BD account research, Marketing SEO/AEO auditing, and Operations team rollout), and Competing and adjacent agent assistants (leaked Google Antigravity Gemini Bots, Antigravity's native mobile approval dashboard, and a Claude Duet vs. Claude Cowork proactive-versus-on-demand framing)."
+  },
+  {
+   "beat": "ai-enablement",
+   "date": "2026-12-25",
+   "summary": "Three financial-services Claude rollouts (eToro, Capitec, and Optiver) show how trading firms and banks are pairing broad employee access with engineering review gates and internal agents, while Jamf documents how a governed Claude Enterprise rollout reached 89% active usage in eight weeks. Alongside those case studies, a 62-country OECD survey measures how shallow daily workplace AI use remains, and Business Insider reports on how the Big Four are using AI simulations to retrain staff as routine junior tasks disappear."
   },
   {
    "beat": "swarms",
@@ -735,6 +740,80 @@
    "url": "https://roo.beehiiv.com/p/claude-duet-vs-claude-cowork",
    "also_fits": [],
    "seq": 1046
+  },
+  {
+   "id": "2026-12-25-etoro-rebuilds-its-mobile-app-and-deploys-20-internal-claude",
+   "beat": "ai-enablement",
+   "date": "2026-12-25",
+   "title": "eToro rebuilds its mobile app and deploys 20+ internal Claude Code agents across functions",
+   "author": "Anthropic / eToro",
+   "summary": "In an Anthropic case study, multi-asset and crypto trading platform eToro reports rebuilding its mobile app in months instead of years with Claude, shipping its eToro Edge desktop platform with 100% AI-written code overseen by engineers, and running more than 20 internal Claude Code agents across architecture, IT operations, DevOps, banking, finance, and marketing. For Zakk, this is a concrete example of a regulated finance and crypto company extending coding-agent workflows into non-engineering teams while keeping engineer oversight on production changes.",
+   "url": "https://claude.com/customers/etoro",
+   "also_fits": [
+    "ai-assisted-engineering",
+    "agents"
+   ],
+   "seq": 1047
+  },
+  {
+   "id": "2026-12-25-capitec-rolls-out-claude-enterprise-claude-code-and-bedrock",
+   "beat": "ai-enablement",
+   "date": "2026-12-25",
+   "title": "Capitec rolls out Claude Enterprise, Claude Code, and Bedrock agents across a 26-million-client bank",
+   "author": "Anthropic / Capitec",
+   "summary": "Anthropic reports that South African retail bank Capitec deployed Claude Enterprise to HR and marketing teams to build working prototypes, gave Claude Code to engineers (where one engineer rebuilt internet banking to staff pilot in four months and Claude pre-screens every commit), ran Claude against 600 Aurora PostgreSQL databases through read replicas and a cost-checking proxy with no AI-caused incidents, and cut call-center handling time by about 30% with Bedrock-hosted agents. This gives Zakk a detailed bank-grade reference architecture for letting both business teams and engineers move fast behind read-only proxies, cost guards, and commit review gates.",
+   "url": "https://claude.com/customers/capitec",
+   "also_fits": [
+    "ai-assisted-engineering",
+    "ai-security"
+   ],
+   "seq": 1048
+  },
+  {
+   "id": "2026-12-25-optiver-opens-agentic-ai-tools-to-all-staff-and-cuts-exchang",
+   "beat": "ai-enablement",
+   "date": "2026-12-25",
+   "title": "Optiver opens agentic AI tools to all staff and cuts exchange-connectivity timelines 4x with Claude Code",
+   "author": "Anthropic / Optiver",
+   "summary": "Global market maker Optiver says in an Anthropic case study that it opened agentic AI tools including Claude to every employee, cut new exchange-connectivity builds from four weeks to about one week with roughly 90% of agent-written code ready for engineer review, compressed large connectivity projects from about two years to 60–90 days, and completed a 10-million-line C-to-C++ migration in months. For Zakk, Optiver's rollout shows how a high-precision trading firm applies coding agents to repetitive protocol integration work where accuracy and human review remain mandatory.",
+   "url": "https://claude.com/customers/optiver",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1049
+  },
+  {
+   "id": "2026-12-25-jamf-reaches-89-active-claude-enterprise-usage-in-eight-week",
+   "beat": "ai-enablement",
+   "date": "2026-12-25",
+   "title": "Jamf reaches 89% active Claude Enterprise usage in eight weeks with a risk-tiered governance program",
+   "author": "Anthropic / Jamf",
+   "summary": "Anthropic's case study on Jamf details a company-wide Claude Enterprise rollout that hit 89% active usage among licensed employees within eight weeks, documented 285 use cases across all 16 departments (98 implemented, with HR's 21 use cases saving an estimated 838 hours a month), got 208 employees including HR and Legal sharing reusable Claude Skills, and paired the launch with a risk-and-complexity framework plus a weekly AI Department Scorecard. For Zakk, Jamf's combination of department scorecards, shared skills outside engineering, and risk-tiered use-case intake is a directly reusable enablement playbook.",
+   "url": "https://claude.com/customers/jamf",
+   "also_fits": [],
+   "seq": 1050
+  },
+  {
+   "id": "2026-12-25-oecd-62-country-survey-finds-daily-workplace-ai-use-averages",
+   "beat": "ai-enablement",
+   "date": "2026-12-25",
+   "title": "OECD 62-country survey finds daily workplace AI use averages 6% despite 60–75% adult adoption",
+   "author": "OECD",
+   "summary": "In OECD Artificial Intelligence Papers No. 71, Francesco Filippucci and co-authors report from the 2026 Global Economic Survey on AI across 62 countries that while 60–75% of adults in most OECD countries have used generative AI, daily work use averages 6% and only 20% of employed respondents use AI for core tasks, with data privacy and bias or manipulation concerns cited as the top barriers in advanced economies. This gives Zakk hard benchmark data showing that license access and casual familiarity do not automatically translate into core-workflow use unless trust and privacy concerns are addressed directly.",
+   "url": "https://www.oecd.org/en/publications/ai-adoption-is-widespread-but-still-shallow_ab2795bf-en.html",
+   "also_fits": [],
+   "seq": 1051
+  },
+  {
+   "id": "2026-12-25-deloitte-ey-kpmg-and-pwc-adopt-ai-role-play-simulations-to-t",
+   "beat": "ai-enablement",
+   "date": "2026-12-25",
+   "title": "Deloitte, EY, KPMG, and PwC adopt AI role-play simulations to train employees",
+   "author": "Polly Thompson, Business Insider",
+   "summary": "Business Insider reports that all four Big Four accounting and consulting firms are rolling out AI role-play simulations and AI coaches so staff can practice client conversations, test whether to trust AI-generated research, and build judgment as AI takes over routine junior work like vouching invoices and building slide decks. For Zakk, this highlights a practical training format—hands-on simulations with real AI tools rather than passive demos—for building employee judgment on AI outputs.",
+   "url": "https://www.businessinsider.com/big-four-using-ai-simulations-to-train-employees-2026-12",
+   "also_fits": [],
+   "seq": 1052
   },
   {
    "id": "2026-12-24-grok-bot-adds-proactive-task-discovery-phone-calls-in-the-us",
