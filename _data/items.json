@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T08:32:38-06:00",
+ "updated": "2026-12-25T09:01:53-06:00",
  "issues": [
   {
    "beat": "grok-bot",
@@ -10,6 +10,11 @@
    "beat": "ai-enablement",
    "date": "2026-12-25",
    "summary": "Three financial-services Claude rollouts (eToro, Capitec, and Optiver) show how trading firms and banks are pairing broad employee access with engineering review gates and internal agents, while Jamf documents how a governed Claude Enterprise rollout reached 89% active usage in eight weeks. Alongside those case studies, a 62-country OECD survey measures how shallow daily workplace AI use remains, and Business Insider reports on how the Big Four are using AI simulations to retrain staff as routine junior tasks disappear."
+  },
+  {
+   "beat": "agentic-engineering",
+   "date": "2026-12-25",
+   "summary": "This week's issue covers how senior practitioners and frontier teams are structuring daily agentic engineering work at the end of 2026: Boris Cherny's updated Claude Code setup using cloud Projects, nested verify skills, and repo-level product and threat-model docs; Vercel's headless WebGPU library built and usability-tested for coding agents; Anthropic's prerequisite-and-bottleneck guide to an AI-native SDLC; Ben Congdon's argument for addressable agent teams over fixed software factories; OpenAI's upfront-criteria approach to long-running persistent mode; and a new 18-engineer qualitative study on how agentic coding reshapes ownership and governance."
   },
   {
    "beat": "swarms",
@@ -814,6 +819,78 @@
    "url": "https://www.businessinsider.com/big-four-using-ai-simulations-to-train-employees-2026-12",
    "also_fits": [],
    "seq": 1052
+  },
+  {
+   "id": "2026-12-25-boris-cherny-how-the-creator-of-claude-code-uses-it-at-the-e",
+   "beat": "agentic-engineering",
+   "date": "2026-12-25",
+   "title": "Boris Cherny: How the creator of Claude Code uses it at the end of 2026",
+   "author": "Boris Cherny (Anthropic)",
+   "summary": "Boris Cherny shared a 12-part update on his current Claude Code workflow: he does 95% of his coding in cloud-run Projects instead of local terminal tabs and worktrees, uses auto mode for permissions, checks docs/PRODUCT.md, docs/DESIGN.md, and docs/SECURITY.md into repos, runs weekly routines for dead-code removal and flaky tests, and automates code review, PR stewarding, and approvals in CI. Two practices Zakk can adopt directly are placing nested verify skills inside .claude/skills/ so agents test changes end-to-end and pruning old CLAUDE.md scaffolding down to only the mistakes current models still repeat.",
+   "url": "https://x.com/bcherny/status/2135821781680509089",
+   "also_fits": [],
+   "seq": 1053
+  },
+  {
+   "id": "2026-12-25-vercel-building-vgpu-a-webgpu-library-designed-by-and-for-ag",
+   "beat": "agentic-engineering",
+   "date": "2026-12-25",
+   "title": "Vercel: Building vgpu, a WebGPU library designed by and for agents",
+   "author": "Matias Gonzalez Fernandez and Amelia Charles (Vercel)",
+   "summary": "Vercel engineers built vgpu, an open-source TypeScript WebGPU library with a Node.js headless CPU renderer via Dawn, so coding agents can render shaders, inspect intermediate passes, and assert pixel values inside GPU-less sandboxes, and they usability-tested the API by watching agents write and debug shaders to make inputs explicit. This gives Zakk a concrete pattern for closing feedback loops on visual or non-deterministic outputs in headless CI and for testing internal libraries directly against coding agents before rolling them out.",
+   "url": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+   "also_fits": [],
+   "seq": 1054
+  },
+  {
+   "id": "2026-12-25-anthropic-the-path-to-an-ai-native-sdlc-where-and-how-to-sta",
+   "beat": "agentic-engineering",
+   "date": "2026-12-25",
+   "title": "Anthropic: The path to an AI-native SDLC: where and how to start",
+   "author": "Anthropic",
+   "summary": "Anthropic published a practical rollout guide for moving an engineering team to an AI-native software development lifecycle: establish weekly coding-agent usage, repo context, telemetry, and sandboxing (which Anthropic says cut its own internal permission prompts by 84%), then map where work actually waits—usually review and release evidence—and fix one bottleneck with one team at a time. For Zakk, the value is the concrete prerequisite checklist and the bottleneck-first sequencing, which avoids speeding up code generation without upgrading review and verification alongside it.",
+   "url": "https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 1055
+  },
+  {
+   "id": "2026-12-25-ben-congdon-agent-teams-not-just-software-factories",
+   "beat": "agentic-engineering",
+   "date": "2026-12-25",
+   "title": "Ben Congdon: Agent teams, not just software factories",
+   "author": "Ben Congdon",
+   "summary": "Ben Congdon argues that fixed software-factory queues underuse newer long-horizon models and proposes organizing work around agent teams built on three primitives: managed compute, globally addressable agent identities, and stateful agent-to-agent and human-to-agent communication plus a shared work tracker. Zakk can use this framing when deciding whether to build a rigid workflow pipeline or give a lead agent an outcome, a shared issue tracker as scratchpad, and permission to coordinate sub-sessions itself.",
+   "url": "https://benjamincongdon.me/blog/2026/12/19/Agent-Teams-Not-Just-Software-Factories/",
+   "also_fits": [
+    "swarms"
+   ],
+   "seq": 1056
+  },
+  {
+   "id": "2026-12-25-latent-space-openai-best-practices-for-persistent-mode-skydi",
+   "beat": "agentic-engineering",
+   "date": "2026-12-25",
+   "title": "Latent Space: OpenAI best practices for Persistent Mode, Skydive, and Dots",
+   "author": "Richard MacManus with Vaibhav Srivastav (Latent Space / OpenAI)",
+   "summary": "In a Latent Space interview, OpenAI developer experience lead Vaibhav Srivastav describes how he runs hours-long single-turn Codex persistent mode tasks—such as removing 20,000 to 30,000 lines of redundant documentation components—by spending upfront time defining exact quantitative good and bad output criteria alongside AGENTS.md guardrails and Slack, GitHub, and Linear context. The practice to borrow for Zakk's team is writing explicit, measurable acceptance targets before launching long unattended refactors instead of micromanaging short turns that lose context.",
+   "url": "https://latent.space/p/openai-agentic-modes/",
+   "also_fits": [],
+   "seq": 1057
+  },
+  {
+   "id": "2026-12-25-adam-alami-et-al-reconstituting-the-role-of-software-enginee",
+   "beat": "agentic-engineering",
+   "date": "2026-12-25",
+   "title": "Adam Alami et al.: Reconstituting the role of software engineers in agentic coding",
+   "author": "Adam Alami et al. (University of Southern Denmark and Aarhus University)",
+   "summary": "A two-phase qualitative study of 18 engineers doing agentic coding finds that daily work shifts from writing code to directing agents, answering for code the engineer did not write, and deciding agent boundaries, leaving individual engineers squeezed between ownership expectations and unclear organizational governance. Zakk can use the paper's Sandwich Model diagnosis to set explicit team rules for agent boundaries and code accountability before engineers end up absorbing compliance risk ad hoc.",
+   "url": "https://www.alphaxiv.org/abs/2612.41096",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 1058
   },
   {
    "id": "2026-12-24-grok-bot-adds-proactive-task-discovery-phone-calls-in-the-us",
