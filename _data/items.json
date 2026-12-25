@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-24T09:08:05-06:00",
+ "updated": "2026-12-25T07:48:10-06:00",
  "issues": [
+  {
+   "beat": "grok-bot",
+   "date": "2026-12-25",
+   "summary": "Covers News and releases (SpaceXSI's 43-minute What's New in Grok Bot #4 workshop on live web apps, live Pages, Apple Watch/CarPlay, and event-driven routines, plus the 2x holiday usage bonus), Using Grok Bot well (10 copy-paste routine templates from Trivio.ai, a five-step safety checklist for routines using saved passwords, guides on creating/auditing skills and fixing flaky routines, a guided routine setup video, and a quiet-routines Mac mini pattern), Grok Bot by startup function (Sales and BD account research, Marketing SEO/AEO auditing, and Operations team rollout), and Competing and adjacent agent assistants (leaked Google Antigravity Gemini Bots, Antigravity's native mobile approval dashboard, and a Claude Duet vs. Claude Cowork proactive-versus-on-demand framing)."
+  },
   {
    "beat": "swarms",
    "date": "2026-12-24",
@@ -573,6 +578,164 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-25-what-s-new-in-grok-bot-4-live-web-apps-apple-watch-and-carpl",
+   "beat": "grok-bot",
+   "date": "2026-12-25",
+   "title": "What's new in Grok Bot #4: live web apps, Apple Watch and CarPlay, live Pages, and event-driven routines",
+   "author": "SpaceXSI (Grok YouTube)",
+   "summary": "SpaceXSI product and engineering staff (Roshan Sadanani, Aaditya Jain, Cezary Wojcik, Brandon Barker, and Vasuman Ravichandran) published a 43-minute workshop demoing full-stack Postgres web apps deployed from chat with admin controls, live data-connected Pages with confirmation-gated writeback buttons, Apple Watch and CarPlay voice calls, and event-driven routines with lightweight decision filters across 300+ connectors. It gives Zakk a single walkthrough of the newest admin, live-Page, and event-trigger features to draw on for Etherealize's AI Fluency sessions.",
+   "url": "https://www.youtube.com/watch?v=xl8e_5ukUZc",
+   "also_fits": [],
+   "seq": 1033
+  },
+  {
+   "id": "2026-12-25-grok-bot-adds-a-2x-holiday-usage-bonus",
+   "beat": "grok-bot",
+   "date": "2026-12-25",
+   "title": "Grok Bot adds a 2x holiday usage bonus",
+   "author": "Grok Bot users on X (@shawnwows)",
+   "summary": "Users on X reported on December 23 that SpaceXSI turned on a temporary 2x usage bonus in Grok Bot over the holiday break. As a team admin on Etherealize's Grok Bot plan, Zakk can flag the extra headroom for teammates testing heavier routines or building web apps over the break.",
+   "url": "https://x.com/shawnwows/status/2135540898507141205",
+   "also_fits": [],
+   "seq": 1034
+  },
+  {
+   "id": "2026-12-25-10-ready-to-run-grok-bot-routines",
+   "beat": "grok-bot",
+   "date": "2026-12-25",
+   "title": "10 Ready-to-Run Grok Bot Routines",
+   "author": "Steve Balletta (Trivio.ai)",
+   "summary": "Templates: Steve Balletta published ten copy-and-paste Grok Bot routine prompts—covering morning inbox triage, pre-day meeting prep, follow-up catching, Friday wins recaps, Monday market watches, meeting-note action items, pipeline cleanup, content idea banks, week-ahead planning, and keyword event alerts—each specifying schedule, inputs, outputs, approval gates, and fallback behavior when a source is missing. The structure is ready to hand directly to non-technical Etherealize teammates during onboarding so they start with well-scoped routines instead of vague prompts.",
+   "url": "https://newsletter.trivio.ai/p/10-ready-to-run-grok-bot-routines",
+   "also_fits": [],
+   "seq": 1035
+  },
+  {
+   "id": "2026-12-25-grok-bot-routines-can-now-log-in-with-saved-passwords-a-five",
+   "beat": "grok-bot",
+   "date": "2026-12-25",
+   "title": "Grok Bot routines can now log in with saved passwords: a five-step safety setup before running unattended",
+   "author": "r/vygo",
+   "summary": "Best practices: Following Grok Bot 1.7.0's ability for personal, unshared routines to fill saved passwords unattended, this r/vygo guide lays out five client-tested controls: issuing dedicated low-privilege logins instead of founder or admin credentials, limiting stored logins to what the routine needs, defaulting to read-only roles with human approval for writes or payments, treating web page text as untrusted data, and auditing portal login logs for the first few weeks. It gives Zakk a concrete checklist to include in Etherealize's Grok Bot onboarding before staff automate portal logins.",
+   "url": "https://www.reddit.com/r/vygo/comments/1ygsb4y/grok_bot_routines_can_now_log_in_to_sites_with/",
+   "also_fits": [
+    "ai-security"
+   ],
+   "seq": 1036
+  },
+  {
+   "id": "2026-12-25-grok-bot-skills-how-to-create-use-and-audit-them",
+   "beat": "grok-bot",
+   "date": "2026-12-25",
+   "title": "Grok Bot Skills: How to Create, Use and Audit Them",
+   "author": "The Grok Bot Guide",
+   "summary": "Guide: This independent guide walks through the lifecycle of a Grok Bot skill—proving the workflow by hand in chat first, saving it with explicit \"Use when...\" and \"Not for...\" descriptions so Bots pick the right skill from a shared library, triggering it from a one-line routine, and running a read-only 30-day audit to prune unused or overlapping skills. That create-describe-audit loop is a practical standard Zakk can teach across Etherealize so shared skill libraries stay reliable as adoption grows.",
+   "url": "https://thegrokbotguide.com/grok-bot-skills/",
+   "also_fits": [],
+   "seq": 1037
+  },
+  {
+   "id": "2026-12-25-grok-bot-routines-not-working-do-it-by-hand-save-a-skill-the",
+   "beat": "grok-bot",
+   "date": "2026-12-25",
+   "title": "Grok Bot Routines Not Working? Do It by Hand, Save a Skill, Then Schedule",
+   "author": "The Grok Bot Guide",
+   "summary": "Troubleshooting: This guide collects nine fixes for unreliable Grok Bot routines, starting with proving the task manually in chat, saving the verified steps as a skill, and only then attaching a schedule. It is a useful reference for Zakk's Grok Bot check-ins whenever a teammate's scheduled routine misfires because it was automated before the underlying workflow worked by hand.",
+   "url": "https://thegrokbotguide.com/grok-bot-routines-not-working/",
+   "also_fits": [],
+   "seq": 1038
+  },
+  {
+   "id": "2026-12-25-how-to-create-a-grok-bot-routine-guided-setup-connect-missin",
+   "beat": "grok-bot",
+   "date": "2026-12-25",
+   "title": "How to Create a Grok Bot Routine: Guided Setup, Connect Missing Apps, Test It and Cost per Run",
+   "author": "TEKI English (YouTube)",
+   "summary": "Video tutorial: This five-minute walkthrough shows how to use Grok Bot 1.11's guided routine builder—setting schedule and time zone, connecting missing apps, defining hard \"never do\" rules and missing-source fallbacks, testing before saving, and checking cost per run. Short, concrete videos like this are easy to add to Zakk's Grok Bot resource library for new teammates.",
+   "url": "https://www.youtube.com/watch?v=JXalsQbEGkA",
+   "also_fits": [],
+   "seq": 1039
+  },
+  {
+   "id": "2026-12-25-what-kept-a-headless-mac-mini-grok-bot-setup-from-turning-in",
+   "beat": "grok-bot",
+   "date": "2026-12-25",
+   "title": "What kept a headless Mac mini Grok Bot setup from turning into notification noise",
+   "author": "r/GrokBot",
+   "summary": "Operations pattern: An r/GrokBot user running multiple agents on a headless Mac mini details four habits that cut notification fatigue and wasted usage: splitting bots by role for narrow context, instructing routines to exit silently when nothing needs attention, scheduling inside weekday waking hours at the coarsest useful cadence, and having routines pause themselves after two identical auth errors. Those four rules double as a clean hygiene checklist for Etherealize's heavy Grok Bot users.",
+   "url": "https://www.reddit.com/r/GrokBot/comments/1yot89b/what_kept_my_headless_mac_mini_grok_bot_setup/",
+   "also_fits": [],
+   "seq": 1040
+  },
+  {
+   "id": "2026-12-25-how-to-automate-account-research-with-ai-for-sales-teams",
+   "beat": "grok-bot",
+   "date": "2026-12-25",
+   "title": "How to Automate Account Research With AI for Sales Teams",
+   "author": "SpaceXSI Guides team",
+   "summary": "Sales and BD: SpaceXSI's official guide shows how to connect CRM deal history, email threads, and past call notes with live web research—press releases, job postings, LinkedIn updates, and quarterly filings—to produce source-cited pre-call briefs and ongoing account monitoring in Grok Bot. For Etherealize's institutional BD team, this is a directly adaptable blueprint for briefing reps ahead of bank and credit-market calls.",
+   "url": "https://grok.com/guides/bot/how-to-automate-account-research-with-ai",
+   "also_fits": [],
+   "seq": 1041
+  },
+  {
+   "id": "2026-12-25-grok-bot-for-seo-and-aeo-auditing-technical-issues-and-ai-se",
+   "beat": "grok-bot",
+   "date": "2026-12-25",
+   "title": "Grok Bot for SEO and AEO: auditing technical issues and AI search visibility",
+   "author": "SpaceXSI Guides team",
+   "summary": "Marketing: SpaceXSI's guide walks through setting up an SEO/AEO Auditor Bot on its own cloud computer to check how search engines and AI assistants describe a company, spot technical site issues, compare competitor recommendations, and output a prioritized fix list. It gives Etherealize's marketing and communications side a concrete way to monitor how institutional buyers see the company in AI search.",
+   "url": "https://grok.com/guides/bot/grok-bot-for-seo-and-aeo",
+   "also_fits": [],
+   "seq": 1042
+  },
+  {
+   "id": "2026-12-25-grok-bot-teams-shared-bots-admin-controls-and-rollout",
+   "beat": "grok-bot",
+   "date": "2026-12-25",
+   "title": "Grok Bot Teams: Shared Bots, Admin Controls and Rollout",
+   "author": "Julian Goldie (Goldie Agency)",
+   "summary": "Operations: This rollout walkthrough summarizes how Grok Bot Teams handles default access, Collaborator versus Manager bot sharing, private per-user chats inside shared bots with usage billed to the person answered, Slack integration, and admin controls over connectors and data. It is a clear plain-English explainer Zakk can adapt when explaining shared-bot privacy and usage attribution to Etherealize's 34-person team.",
+   "url": "https://juliangoldie.co.uk/grok-bot-teams/",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 1043
+  },
+  {
+   "id": "2026-12-25-google-antigravity-preparing-personal-and-shared-gemini-bots",
+   "beat": "grok-bot",
+   "date": "2026-12-25",
+   "title": "Google Antigravity preparing personal and shared Gemini Bots with mid-run decision cards",
+   "author": "@Mr_Salio (X)",
+   "summary": "Competing assistant: A December 24 Antigravity build leak shared by @Mr_Salio shows Google preparing personal 1:1 DM bots and shared team bots (\"Gemini Bots\") that run in background threads, respond to @-mentions, and pause mid-run to send structured question or approval decision cards. The convergence around personal-plus-shared team bots and mid-run approval cards confirms the same interaction model Zakk is standardizing on with Grok Bot.",
+   "url": "https://x.com/Mr_Salio/status/2136105611917918381",
+   "also_fits": [],
+   "seq": 1044
+  },
+  {
+   "id": "2026-12-25-google-antigravity-launches-native-android-and-ios-mobile-ap",
+   "beat": "grok-bot",
+   "date": "2026-12-25",
+   "title": "Google Antigravity launches native Android and iOS mobile app with Remote Control and approval dashboard",
+   "author": "Google Antigravity team (Google AI Developers Forum)",
+   "summary": "Competing assistant: Google's December 22–24 Antigravity update (App 2.43 and CLI 1.6.4) ships a native iOS and Android app with a status-grouped dashboard (Pinned, Unread, Running, Idle), a \"Needs you\" approval filter, cloud Remote Agents, and encrypted Remote Control for steering local desktop builds and reviewing diffs from a phone. The \"Needs you\" triage filter for waiting approvals across multiple running agents is a strong UX pattern worth watching as teams run more concurrent bots.",
+   "url": "https://discuss.ai.google.dev/t/antigravity-updates-this-week-dec-22-24-app-2-43-and-cli-1-6-4/217563",
+   "also_fits": [],
+   "seq": 1045
+  },
+  {
+   "id": "2026-12-25-claude-duet-vs-claude-cowork-proactive-vs-on-demand-work",
+   "beat": "grok-bot",
+   "date": "2026-12-25",
+   "title": "Claude Duet vs Claude Cowork: Proactive vs On-Demand Work",
+   "author": "Roo's Newsletter",
+   "summary": "Competing assistant: This breakdown clarifies how Anthropic split its work-agent UX after folding Cowork into the main Claude app: Cowork handles on-demand multi-step tasks a human kicks off, while Claude Duet is the proactive, always-on agent that initiates work on its own. That \"who starts the work\" framing is a helpful mental model Zakk can borrow in AI Fluency training to help staff decide when to use interactive chat versus scheduled or event-driven Grok Bot routines.",
+   "url": "https://roo.beehiiv.com/p/claude-duet-vs-claude-cowork",
+   "also_fits": [],
+   "seq": 1046
+  },
   {
    "id": "2026-12-24-grok-bot-adds-proactive-task-discovery-phone-calls-in-the-us",
    "beat": "grok-bot",
