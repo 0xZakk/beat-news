@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-28T07:47:35-06:00",
+ "updated": "2026-12-28T08:36:01-06:00",
  "issues": [
   {
    "beat": "grok-bot",
    "date": "2026-12-28",
    "summary": "A quiet holiday stretch for official Grok Bot releases: the SpaceXSI accounts posted nothing new and the changelog is still dated Dec 20, so this issue has no News section. Using Grok Bot well covers Ofli's 139-bot setup split into 30 team rooms with a manager bot per business, two Michael Fenech prompts (a read-only audit of memory, skills, and routines, and a self-review prompt), Chris Vanderplank's primary-bot-plus-specialists setup, Dawid's non-technical guide, and a 10-minute beginner video from In Theory Only. Grok Bot by startup function covers engineering (Jon Shulkin's six-bot deploy gate, Trevin Chow's T3 Code bridge, and Adeo Ressi on pairing Grok Bot with Grok Build), operations (team rollout guides from Jonathan Montoya and First Deploy), and legal ops. Competing and adjacent agent assistants covers the Microsoft Copilot Cowork model picker and Anthropic's Dec 27 Claude Cowork outage that may have damaged session files."
+  },
+  {
+   "beat": "ai-enablement",
+   "date": "2026-12-28",
+   "summary": "A quiet holiday week, but a few useful numbers came out. OKX CEO Star Xu says AI now does 99% of the exchange's manual coding and that OKX wants to be AI-native in 2027. Allianz Spain says it trained 82% of its staff in AI this year. Two finance surveys, Future Proof's on US wealth firms and EFAMA's on European asset managers, both find wide adoption but shallow use. Replit's president posted an agents-per-employee metric, and payments company Branch explained what its new chief AI officer owns."
   },
   {
    "beat": "grok-bot",
@@ -756,6 +761,76 @@
    "url": "https://status.claude.com/incidents/vvbkfxvwkx5m",
    "also_fits": [],
    "seq": 1072
+  },
+  {
+   "id": "2026-12-28-okx-ceo-star-xu-says-ai-has-replaced-99-of-manual-coding-and",
+   "beat": "ai-enablement",
+   "date": "2026-12-28",
+   "title": "OKX CEO Star Xu says AI has replaced 99% of manual coding and OKX aims to be AI-native in 2027",
+   "author": "Star Xu (OKX)",
+   "summary": "In a Dec 27 X post, OKX founder and CEO Star Xu said AI has replaced 99% of manual coding work at the exchange, up from the roughly 95% of merge requests he cited in October. He also said faster code alone does not make the company more productive unless delivery bottlenecks, harnesses, testing, code review and deployment controls keep up. It matters to you because a large crypto exchange's CEO is publicly saying the next step after adoption is fixing the delivery pipeline, and you can use that when talking to Etherealize engineering about AI tools.",
+   "url": "https://x.com/star_okx/status/2137071336174362953",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1073
+  },
+  {
+   "id": "2026-12-28-allianz-spain-trained-82-of-its-staff-in-ai-during-2026",
+   "beat": "ai-enablement",
+   "date": "2026-12-28",
+   "title": "Allianz Spain trained 82% of its staff in AI during 2026",
+   "author": "Allianz España (reported by SegurosNews)",
+   "summary": "Allianz says 1,826 employees across Allianz Seguros, Allianz Soluciones de Inversión and the BBVA Allianz joint venture took at least one AI course in 2026, up from about 300 in 2025. Courses completed per person went from two to six, and the most popular program was a four-webinar AI Academy, which 1,200 people joined for the first session. It matters to you because it is a clear, publicly reported set of training metrics (reach, depth, hours, a flagship program) from a financial firm, close to the learn/teach/show rhythm you are building.",
+   "url": "https://segurosnews.com/ultimas-noticias/allianz-forma-al-82-de-su-plantilla-en-inteligencia-artificial-durante-2026",
+   "also_fits": [],
+   "seq": 1074
+  },
+  {
+   "id": "2026-12-28-future-proof-research-wealth-firms-buy-ai-tools-but-firm-wid",
+   "beat": "ai-enablement",
+   "date": "2026-12-28",
+   "title": "Future Proof Research: wealth firms buy AI tools but firm-wide use lags",
+   "author": "Future Proof Research and Impruve (reported by InvestmentNews)",
+   "summary": "Future Proof's first State of AI in Wealth Management report surveyed 255 firms, mostly RIAs, and found 93% added an AI tool in the past year and 82% of respondents use AI daily, but 36% of firms have fewer than half their employees using it weekly. Only 46% use the AI features already built into their core systems, and 9% run agentic AI at scale. It matters to you because it separates personal use from firm-wide weekly use, a better adoption metric than seat counts for a small finance company like Etherealize.",
+   "url": "https://www.investmentnews.com/practice-management/ai-adoption-widespread-but-depth-of-use-varies-future-proof-research/269601",
+   "also_fits": [],
+   "seq": 1075
+  },
+  {
+   "id": "2026-12-28-efama-ai-in-asset-management-industry-report-64-of-european",
+   "beat": "ai-enablement",
+   "date": "2026-12-28",
+   "title": "EFAMA AI in Asset Management Industry Report: 64% of European asset managers have AI live, mostly at small scale",
+   "author": "EFAMA with ALFI",
+   "summary": "EFAMA surveyed 125 asset managers in more than 20 European countries and found 64% have live AI use cases, but 41% of large firms have reached scaled adoption against 9% of small firms. Document analysis (74%), investment research (62%) and IT development (58%) lead, and few use AI for portfolio construction (13%) or risk modelling (10%). It matters to you because it gives an industry baseline by firm size, and Etherealize sits at the small end where EFAMA finds most firms still experimenting. (Published Nov 25; it came back into the news this week with e-fundresearch's Dec 22 analysis.)",
+   "url": "https://www.efama.org/newsroom/news/deployment-ai-within-european-asset-management-firms-already-widespread-especially",
+   "also_fits": [],
+   "seq": 1076
+  },
+  {
+   "id": "2026-12-28-replit-president-says-the-average-employee-ran-440-agents-in",
+   "beat": "ai-enablement",
+   "date": "2026-12-28",
+   "title": "Replit president says the average employee ran 440+ agents in the last 30 days",
+   "author": "Michele Catasta (Replit)",
+   "summary": "Replit president Michele Catasta posted on Dec 23 that the average Replit employee had more than 440 agents working for them over 30 days, and that more than a third of those agent chats were outside engineering, product and design. He shared a network graph of agent activity by department. It matters to you because agents per employee, split by department, is an adoption metric you could track internally, especially the share of use outside engineering.",
+   "url": "https://x.com/pirroh/status/2135856398290522617",
+   "also_fits": [
+    "swarms"
+   ],
+   "seq": 1077
+  },
+  {
+   "id": "2026-12-28-branch-s-new-chief-ai-officer-on-what-he-owns-and-what-teams",
+   "beat": "ai-enablement",
+   "date": "2026-12-28",
+   "title": "Branch's new chief AI officer on what he owns and what teams decide for themselves",
+   "author": "Josh Cutler (Branch), interviewed by PYMNTS",
+   "summary": "Workforce payments company Branch made Josh Cutler chief AI officer, and in a PYMNTS interview he said finance, HR, engineering and product choose their own AI uses while his small team builds tools, analyzes data and sets company-wide rules such as what software is allowed to access. He also said time saved on coding is worth nothing if the code then waits for the same product review. It matters to you because it describes a central-enablement model at a fintech that is close to your own Head of AI role.",
+   "url": "https://www.pymnts.com/news/artificial-intelligence/2026/branch-makes-ai-everyones-job-and-one-executives-responsibility/",
+   "also_fits": [],
+   "seq": 1078
   },
   {
    "id": "2026-12-25-what-s-new-in-grok-bot-4-live-web-apps-apple-watch-and-carpl",
