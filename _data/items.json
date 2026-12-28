@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:36:01-06:00",
+ "updated": "2026-12-28T08:39:32-06:00",
  "issues": [
   {
    "beat": "grok-bot",
@@ -10,6 +10,11 @@
    "beat": "ai-enablement",
    "date": "2026-12-28",
    "summary": "A quiet holiday week, but a few useful numbers came out. OKX CEO Star Xu says AI now does 99% of the exchange's manual coding and that OKX wants to be AI-native in 2027. Allianz Spain says it trained 82% of its staff in AI this year. Two finance surveys, Future Proof's on US wealth firms and EFAMA's on European asset managers, both find wide adoption but shallow use. Replit's president posted an agents-per-employee metric, and payments company Branch explained what its new chief AI officer owns."
+  },
+  {
+   "beat": "agents",
+   "date": "2026-12-28",
+   "summary": "This week leans toward harness design: Ant Group's inclusionAI open-sourced a long-horizon coding harness that puts compaction, output repair and verification in deterministic code, and an arXiv paper describes one harness that runs robots, desktops and Minecraft by ordering code before models. Two papers look at improving harnesses and skills automatically, one with behavioral rubrics and one that learns skills plus their applicability conditions from user feedback. On memory, T-MEM keeps version chains so agents stop retrieving facts that have been superseded, and Docker's Christian Dupuis explains the sandbox and credential setup that got his team comfortable letting agents push to repos."
   },
   {
    "beat": "grok-bot",
@@ -831,6 +836,76 @@
    "url": "https://www.pymnts.com/news/artificial-intelligence/2026/branch-makes-ai-everyones-job-and-one-executives-responsibility/",
    "also_fits": [],
    "seq": 1078
+  },
+  {
+   "id": "2026-12-28-ling-harness-a-long-horizon-terminal-coding-agent-harness",
+   "beat": "agents",
+   "date": "2026-12-28",
+   "title": "Ling-Harness: a long-horizon terminal coding agent harness",
+   "author": "inclusionAI (Ant Group)",
+   "summary": "inclusionAI open-sourced Ling-Harness under MIT, a terminal coding agent built on Mario Zechner's pi that moves the discipline for hours-long runs into deterministic plugins: repair of degenerate tool output, a compaction scheme that keeps the task statement anchored and keeps both ends of tool output, a guided explore-reproduce-fix-verify contract, and an optional read-only verification loop. It is a readable, working reference for the exact pieces you have to build into a custom harness, and the repo says plainly it has no permission system, so it should run inside a sandbox.",
+   "url": "https://github.com/inclusionAI/Ling-Harness",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1079
+  },
+  {
+   "id": "2026-12-28-the-harness-one-agent-harness-for-anything-that-acts",
+   "beat": "agents",
+   "date": "2026-12-28",
+   "title": "The Harness: One Agent Harness for Anything that Acts",
+   "author": "Sihan Xu, Zilin Wang, Hui Shen et al. (EvolvingLMMs-Lab)",
+   "summary": "The paper presents an open harness where every decision goes code first, then a learned policy, then the language model: the model writes programs that act and check their own results, agent-written guards react at each step without calling the model, and a fixed shield checks every command. The authors report 59.4% on OSWorld (13 points over the GUI policy alone) and a sub-millisecond reflex layer, which is a concrete argument for keeping the model out of the hot path in any harness you design.",
+   "url": "https://arxiv.org/abs/2612.39739",
+   "also_fits": [],
+   "seq": 1080
+  },
+  {
+   "id": "2026-12-28-from-failures-to-evolution-behavioral-rubrics-for-self-evolv",
+   "beat": "agents",
+   "date": "2026-12-28",
+   "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+   "author": "Ruishan Fang, Xin Ye, Huaisheng Zhu et al.",
+   "summary": "The authors propose rubric-guided harness evolution, where execution evidence is first turned into a behavioral rubric (what the agent should do, when, and within what limits) before anything changes in prompts, memory, tools or middleware, with a hierarchical memory tracking which evidence led to which change. They report gains over existing harness-evolution methods on SWE-bench Verified and AppWorld, and the rubric layer is a pattern worth copying for anyone tuning skills and harness config from failure logs.",
+   "url": "https://arxiv.org/abs/2612.33053",
+   "also_fits": [],
+   "seq": 1081
+  },
+  {
+   "id": "2026-12-28-evolving-agent-expertise-from-conversational-feedback-skillw",
+   "beat": "agents",
+   "date": "2026-12-28",
+   "title": "Evolving Agent Expertise from Conversational Feedback (SkillWeave)",
+   "author": "Changyue Wang, Qingyao Ai, Yiqun Liu et al.",
+   "summary": "SkillWeave learns only from user feedback logs, with no success signal and no weight updates, by jointly updating a skill library, an evidence-grounded knowledge base, and the conditions under which each skill should and should not be applied. The authors argue memory systems keep facts but never turn them into procedures while skill-evolution methods drop the facts, which maps directly onto how a bot's memory and skills folder should feed each other.",
+   "url": "https://arxiv.org/abs/2612.41207",
+   "also_fits": [],
+   "seq": 1082
+  },
+  {
+   "id": "2026-12-28-t-mem-version-aware-evidence-retrieval-for-long-term-llm-age",
+   "beat": "agents",
+   "date": "2026-12-28",
+   "title": "T-MEM: Version-Aware Evidence Retrieval for Long-Term LLM Agent Memory",
+   "author": "Jinying Xiao, Bin Ji, Jianling Li et al.",
+   "summary": "T-MEM stores facts in slots with version chains that record whether a new fact confirms, coexists with, or supersedes an older one, retrieves with structured constraints plus semantic search, and returns a confidence signal when evidence is thin or inconsistent. The authors report up to 18.9% relative gains on LongMemEval-S, and the supersession idea addresses the most common failure in long-lived agent memory: retrieving a topically relevant fact that is no longer true.",
+   "url": "https://arxiv.org/abs/2612.34037",
+   "also_fits": [],
+   "seq": 1083
+  },
+  {
+   "id": "2026-12-28-my-2026-in-agents",
+   "beat": "agents",
+   "date": "2026-12-28",
+   "title": "My 2026 in Agents",
+   "author": "Christian Dupuis, Docker",
+   "summary": "Dupuis describes how his team went from refusing agents write access to GitHub to agents pushing signed commits daily, using Docker Sandboxes on microVMs, credentials injected on outbound requests so the agent never holds a real token, Sandbox Kits that package an agent's tools and permissions as a signed OCI image, and org-wide governance for network, files and MCP tools. It is a clear, practical design for the sandbox and permissioning layer under a company agent platform.",
+   "url": "https://www.docker.com/blog/my-2026-in-agents/",
+   "also_fits": [
+    "ai-security"
+   ],
+   "seq": 1084
   },
   {
    "id": "2026-12-25-what-s-new-in-grok-bot-4-live-web-apps-apple-watch-and-carpl",
