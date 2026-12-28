@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-25T09:01:53-06:00",
+ "updated": "2026-12-28T07:47:35-06:00",
  "issues": [
+  {
+   "beat": "grok-bot",
+   "date": "2026-12-28",
+   "summary": "A quiet holiday stretch for official Grok Bot releases: the SpaceXSI accounts posted nothing new and the changelog is still dated Dec 20, so this issue has no News section. Using Grok Bot well covers Ofli's 139-bot setup split into 30 team rooms with a manager bot per business, two Michael Fenech prompts (a read-only audit of memory, skills, and routines, and a self-review prompt), Chris Vanderplank's primary-bot-plus-specialists setup, Dawid's non-technical guide, and a 10-minute beginner video from In Theory Only. Grok Bot by startup function covers engineering (Jon Shulkin's six-bot deploy gate, Trevin Chow's T3 Code bridge, and Adeo Ressi on pairing Grok Bot with Grok Build), operations (team rollout guides from Jonathan Montoya and First Deploy), and legal ops. Competing and adjacent agent assistants covers the Microsoft Copilot Cowork model picker and Anthropic's Dec 27 Claude Cowork outage that may have damaged session files."
+  },
   {
    "beat": "grok-bot",
    "date": "2026-12-25",
@@ -588,6 +593,170 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-28-running-139-grok-bots-across-30-team-rooms-with-a-manager-bo",
+   "beat": "grok-bot",
+   "date": "2026-12-28",
+   "title": "Running 139 Grok Bots across 30 team rooms with a manager bot for each business",
+   "author": "Ofli (@Oflicg)",
+   "summary": "Multi-bot setup: replying to Elon Musk's Dec 26 post telling people to use Grok Bot like a team of employees with specific roles, founder Ofli listed 139 specialized bots in 30 team rooms across two accounts, where each business is kept separate with its own PM or lead bot, specialists, QA and verification bots, and its own memory, and he mostly talks only to the manager bots. It is a concrete org-chart pattern (one room per team, a lead bot that coordinates, a QA bot before anything reaches a human) that Zakk can scale down for Etherealize's team bots.",
+   "url": "https://x.com/Oflicg/status/2137196189116174577",
+   "also_fits": [
+    "swarms"
+   ],
+   "seq": 1059
+  },
+  {
+   "id": "2026-12-28-a-read-only-prompt-to-audit-grok-bot-memory-skills-and-routi",
+   "beat": "grok-bot",
+   "date": "2026-12-28",
+   "title": "A read-only prompt to audit Grok Bot memory, skills, and routines for stale and conflicting instructions",
+   "author": "Michael Fenech",
+   "summary": "Prompt: Michael Fenech shared the prompt he gave his Chief of Staff bot to audit durable memory, notes, reference files, and custom skills against his current instructions, bots, and routines without changing anything, sorting issues into contradictory, stale, duplicate, and out-of-place; he says it flagged 56 items, including 8 of his skills. Zakk could hand this to teammates as a monthly cleanup step once their bots have built up a few weeks of memory and skills.",
+   "url": "https://x.com/Michael_Fenech_/status/2136436547276722265",
+   "also_fits": [],
+   "seq": 1060
+  },
+  {
+   "id": "2026-12-28-a-prompt-that-has-grok-bot-review-its-own-recent-work-and-tr",
+   "beat": "grok-bot",
+   "date": "2026-12-28",
+   "title": "A prompt that has Grok Bot review its own recent work and trace mistakes to the instruction behind them",
+   "author": "Michael Fenech",
+   "summary": "Prompt: as a follow-up to his audit, Michael Fenech posted a prompt asking a bot to pick one recurring job, review its five most recent outputs against what was asked, trace the biggest mistake back to the instruction or skill that caused it, and propose a fix; his example was a skill still pointing at a routine he had deleted. It gives Zakk a simple self-review exercise for the AI Fluency program that teaches people to improve a bot instead of only giving it more work.",
+   "url": "https://x.com/Michael_Fenech_/status/2136914696620151128",
+   "also_fits": [],
+   "seq": 1061
+  },
+  {
+   "id": "2026-12-28-how-i-use-grok-bot-beyond-coding",
+   "beat": "grok-bot",
+   "date": "2026-12-28",
+   "title": "How I Use Grok Bot Beyond Coding",
+   "author": "Chris Vanderplank",
+   "summary": "Walkthrough: developer Chris Vanderplank describes running one primary bot (\"Seven\") that he talks to for most things and that creates specialist bots as needed, plus automations such as a weekly review of the other bots, with a companion video. The primary-bot-first structure is an easy default to recommend to Etherealize staff who are setting up their first few bots.",
+   "url": "https://intrepid-developer.com/blog/how-i-use-grok-bot",
+   "also_fits": [],
+   "seq": 1062
+  },
+  {
+   "id": "2026-12-28-the-non-technical-guide-to-grok-bot-7-things-i-actually-use",
+   "beat": "grok-bot",
+   "date": "2026-12-28",
+   "title": "The Non-Technical Guide to Grok Bot: 7 Things I Actually Use Every Week",
+   "author": "Dawid (@IWishHeWood)",
+   "summary": "Guide: an X article by Dawid on seven everyday Grok Bot uses for people who don't code, starting with texting the bot through iMessage, adding it to group chats, and having it make phone calls and wait on hold. It reads well as a starter handout for non-engineers at Etherealize, though some examples are personal and Zakk would want to swap in work ones.",
+   "url": "https://x.com/IWishHeWood/status/2136872259105046768",
+   "also_fits": [],
+   "seq": 1063
+  },
+  {
+   "id": "2026-12-28-the-only-grok-bot-tutorial-you-need-december-2026",
+   "beat": "grok-bot",
+   "date": "2026-12-28",
+   "title": "The Only Grok Bot Tutorial You Need (December 2026)",
+   "author": "In Theory Only (YouTube)",
+   "summary": "Video: a 10-minute beginner tutorial built from the official docs, covering plans and cost, install and sign-in, a first task and approvals, connecting apps and the cloud computer, routines and skills, the phone apps, and usage limits, with chapter markers and doc links. It is short enough to assign as pre-work before an onboarding session.",
+   "url": "https://www.youtube.com/watch?v=MEA3xrqsT5w",
+   "also_fits": [],
+   "seq": 1064
+  },
+  {
+   "id": "2026-12-28-six-grok-bots-run-a-family-office-software-project-and-its-d",
+   "beat": "grok-bot",
+   "date": "2026-12-28",
+   "title": "Six Grok Bots run a family office software project and its deploy gate",
+   "author": "Jon Shulkin",
+   "summary": "Engineering: Jon Shulkin, who says he is not an engineer, posted that six Grok Bots helped him build a family office software system over five months, and that a bot-built gate on his Mac Studio runs prechecks, merges, compiles, and requires a 100% test pass before deploying; he reports 521 deploys since Sept 21 and that about one in three pre-ship checks was refused. It is a concrete example of bots enforcing a release gate rather than just writing code, useful for Zakk's engineering AI tools session.",
+   "url": "https://x.com/jon/status/2136361657760899359",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1065
+  },
+  {
+   "id": "2026-12-28-giving-your-grok-bot-superpowers-with-t3code",
+   "beat": "grok-bot",
+   "date": "2026-12-28",
+   "title": "Giving your Grok Bot superpowers with T3Code",
+   "author": "Trevin Chow",
+   "summary": "Engineering: Trevin Chow (VP and GM of Asana Command) wrote up a bot template that connects Grok Bot to a local T3 Code server over MCP, so bots can send a prompt to Claude, Codex, and Gemini in parallel through existing subscriptions and use local skills, plugins, and repos; he says Grok's native models still lag and that third-party models cost more through Grok. Etherealize already pays for Claude and Codex, so this is a pattern Zakk could test for cross-model reviews without paying twice.",
+   "url": "https://x.com/trevin/status/2137039425867845663",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 1066
+  },
+  {
+   "id": "2026-12-28-adeo-ressi-on-using-grok-bot-with-grok-build-to-build-and-ho",
+   "beat": "grok-bot",
+   "date": "2026-12-28",
+   "title": "Adeo Ressi on using Grok Bot with Grok Build to build and host apps",
+   "author": "Adeo Ressi",
+   "summary": "Engineering: Adeo Ressi wrote that Grok Bot manages Grok Build end to end, starting parallel coding agents on any model so you can build with one model and test with another, and even having the bot use what it built for testing; Elon Musk reposted it on Dec 27 with \"Grok Bot can use Grok Build.\" It points to the bot-as-project-manager pattern for internal tools that Zakk could show non-engineers.",
+   "url": "https://x.com/adeoressi/status/2137229408713019408",
+   "also_fits": [],
+   "seq": 1067
+  },
+  {
+   "id": "2026-12-28-grok-bot-for-teams-shared-bots-and-safe-rollout",
+   "beat": "grok-bot",
+   "date": "2026-12-28",
+   "title": "Grok Bot for Teams: Shared Bots and Safe Rollout",
+   "author": "Jonathan Montoya",
+   "summary": "Operations: Jonathan Montoya summarizes the team docs, explaining that each member's bots share one cloud computer, how Collaborator and Manager roles work on shared bots, and the settings he would change before rollout: a few short Team Rules, a reviewed connector allowlist, and local execution set to Never allow. As a Grok Bot team admin, Zakk can use it as a pre-rollout checklist; note that the author sells a competing product, which he discloses.",
+   "url": "https://jonathanmontoya.com/post/grok-bot-for-teams",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 1068
+  },
+  {
+   "id": "2026-12-28-how-to-roll-out-grok-bot-to-a-team-without-running-out-of-us",
+   "beat": "grok-bot",
+   "date": "2026-12-28",
+   "title": "How to roll out Grok Bot to a team without running out of usage",
+   "author": "First Deploy (AgentHive Inc)",
+   "summary": "Operations: First Deploy, a consultancy, lays out a five-step rollout of inventorying bots and routines, cutting loops and silent retries, giving every critical routine an owner and fallback, starting new people on a small proven bot set, and adding people in groups while watching usage for a week. The steps match problems Zakk will hit as more of the 34-person company uses shared bots, though the page is also a sales pitch for paid audits.",
+   "url": "https://firstdeploy.ai/grok-bot-team-rollout/",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 1069
+  },
+  {
+   "id": "2026-12-28-grok-bot-for-legal-ops-prep-triage-contracts",
+   "beat": "grok-bot",
+   "date": "2026-12-28",
+   "title": "Grok Bot for Legal Ops: Prep, Triage, Contracts",
+   "author": "Jonathan Montoya",
+   "summary": "Legal: Jonathan Montoya summarizes SpaceXSI's official Legal Ops guide by Kelly Noguchi, where bots prep 1:1 agendas, watch legal Slack channels for stalled questions, refresh Legal Review trackers, and draft updates while humans review every outbound message. It gives Zakk a ready template to offer Etherealize's legal and compliance people.",
+   "url": "https://jonathanmontoya.com/post/grok-bot-for-legal-ops",
+   "also_fits": [],
+   "seq": 1070
+  },
+  {
+   "id": "2026-12-28-microsoft-documents-the-copilot-cowork-model-picker-includin",
+   "beat": "grok-bot",
+   "date": "2026-12-28",
+   "title": "Microsoft documents the Copilot Cowork model picker, including five Claude models",
+   "author": "Microsoft Learn",
+   "summary": "Microsoft's Copilot Cowork docs (updated Dec 25) list Auto as the default, which reads the first message and routes to a model the organization allows, plus GPT 6.2 Sol and Astra and Claude Opus 5.6, Opus 5.5, and Sonnet 5.6 among the choices; admins can turn off models, including Anthropic's, in the Microsoft 365 admin center. The per-request routing and admin model allowlist are the controls Zakk would want to compare against Grok Bot's model settings.",
+   "url": "https://learn.microsoft.com/en-us/copilot/cowork/cowork-models",
+   "also_fits": [],
+   "seq": 1071
+  },
+  {
+   "id": "2026-12-28-claude-cowork-and-claude-code-on-the-web-outage-may-have-dam",
+   "beat": "grok-bot",
+   "date": "2026-12-28",
+   "title": "Claude Cowork and Claude Code on the web outage may have damaged session files",
+   "author": "Anthropic (Claude Status)",
+   "summary": "Anthropic's status page says an upstream cloud provider issue on Dec 27 left some Claude Code on the web and Claude Cowork sessions unresponsive and that files in cloud sessions used between 10:40 and 11:30 UTC may be missing or damaged; it tells users to continue in a new session and not delete the old one. It is a reminder for Zakk to tell staff to keep important outputs in Drive or GitHub rather than only inside any agent's cloud session.",
+   "url": "https://status.claude.com/incidents/vvbkfxvwkx5m",
+   "also_fits": [],
+   "seq": 1072
+  },
   {
    "id": "2026-12-25-what-s-new-in-grok-bot-4-live-web-apps-apple-watch-and-carpl",
    "beat": "grok-bot",
