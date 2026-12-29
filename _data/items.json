@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-28T08:39:32-06:00",
+ "updated": "2026-12-29T07:44:34-06:00",
  "issues": [
+  {
+   "beat": "grok-bot",
+   "date": "2026-12-29",
+   "summary": "Matt Palmer's holiday-edition walkthrough of new Grok Bot features leads the News section, along with a Grok Build tip for controlling the terminal app from other devices. Using Grok Bot well covers Palmer's three levels of adoption video, the three skills Lauren Tan says agents will need in 2027, Shedrack Akintayo's fourteen-specialist setup, Rob Cressy's staged team guide, an Optimizer Bot prompt that hunts recurring mistakes, a skills-and-routines checklist, and a library of 201 sourced use cases. Grok Bot by startup function covers engineering (an eight-bot weekend with Codex and Lauren Tan's multiplayer Grok Build Projects), operations (how Team Bots handle privacy, roles and shared logins), marketing (a content team whose bots must back every theory with real post data, and a high-volume posting workflow video), sales and BD (two sales-team guides), and finance (a bookkeeper comparing Grok Bot, Claude and ChatGPT). Competing and adjacent agent assistants covers Manus Persistent Mode."
+  },
   {
    "beat": "grok-bot",
    "date": "2026-12-28",
@@ -603,6 +608,216 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-29-what-s-new-in-grok-bot-holiday-edition",
+   "beat": "grok-bot",
+   "date": "2026-12-29",
+   "title": "What's new in Grok Bot, holiday edition",
+   "author": "Matt Palmer (SpaceXSI)",
+   "summary": "Matt Palmer posted a seven-minute video on Dec 28 walking through recent Grok Bot changes: iMessage, a primary Bot in Slack, Watch a web page, double usage limits, referrals, read aloud, editable skill files, and Grok Bot Wrapped. It's the quickest way to catch up on the post-Dec 20 changes before showing them to the team, and the Slack primary Bot and editable skill files matter most for a company rollout.",
+   "url": "https://x.com/mattyp/status/2137600478431064481",
+   "also_fits": [],
+   "seq": 1085
+  },
+  {
+   "id": "2026-12-29-grok-build-can-now-be-controlled-from-other-devices-with-rem",
+   "beat": "grok-bot",
+   "date": "2026-12-29",
+   "title": "Grok Build can now be controlled from other devices with /remote",
+   "author": "Matt Palmer (SpaceXSI)",
+   "summary": "Palmer posted on Dec 27 that the Grok Build terminal app now has a /remote command so you can drive a session running on your computer from your phone or another machine. Engineers who pair Grok Bot with Grok Build can keep long coding sessions going away from the desk; this also fits the AI-Assisted Engineering beat.",
+   "url": "https://x.com/mattyp/status/2137187285884129570",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1086
+  },
+  {
+   "id": "2026-12-29-from-assistant-to-software-factory-with-grok-bot-and-grok-bu",
+   "beat": "grok-bot",
+   "date": "2026-12-29",
+   "title": "From Assistant to Software Factory with Grok Bot and Grok Build",
+   "author": "Matt Palmer (SpaceXSI)",
+   "summary": "Video: an 18-minute talk where Palmer explains three levels of Grok Bot use (an assistant, a bot with a job, and a team of bots), and on Dec 26 he added that new users stay at level 1 while SpaceXSI's biggest power users are at level 3. The three levels map cleanly onto stages for an AI Fluency program, so it's a ready-made framework for showing people where they are and what comes next.",
+   "url": "https://x.com/mattyp/status/2135752309174948193",
+   "also_fits": [
+    "ai-enablement"
+   ],
+   "seq": 1087
+  },
+  {
+   "id": "2026-12-29-lauren-tan-on-the-three-skills-agents-will-need-in-2027",
+   "beat": "grok-bot",
+   "date": "2026-12-29",
+   "title": "Lauren Tan on the three skills agents will need in 2027",
+   "author": "Lauren Tan (@poteto, SpaceXSI)",
+   "summary": "Skills: Lauren Tan wrote that she uses three skills in her new project, /design-principles, /project-goals, and /empirical-research, and expects those three to be enough for agents to work more autonomously once you have written and evaluated your principles and goals. It's a simple, copyable pattern for team bots: write down how decisions get made and how success is measured, and let the bot check new asks against them.",
+   "url": "https://x.com/poteto/status/2137630422595231887",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 1088
+  },
+  {
+   "id": "2026-12-29-how-i-use-grok-bot-shedrack-akintayo",
+   "beat": "grok-bot",
+   "date": "2026-12-29",
+   "title": "How I Use Grok Bot (Shedrack Akintayo)",
+   "author": "Shedrack Akintayo",
+   "summary": "Walkthrough: Akintayo runs a general teammate bot plus about fourteen single-job specialists, including a bot that designs new bots, one bot per company he works with, and an engineering lead bot that splits work into cloud coding agents, all sharing standing rules like drafts first and one owner per task. His shared rules came from real problems such as bots picking up the same work twice, which makes them good defaults to teach Etherealize staff building their first multi-bot setups.",
+   "url": "https://www.sheddy.xyz/blog/how-i-use-grok-bot/",
+   "also_fits": [],
+   "seq": 1089
+  },
+  {
+   "id": "2026-12-29-how-to-use-grok-bot-your-ai-team-in-2-hours",
+   "beat": "grok-bot",
+   "date": "2026-12-29",
+   "title": "How to Use Grok Bot: Your AI Team in 2 Hours",
+   "author": "Rob Cressy",
+   "summary": "Guide: Rob Cressy lays out eight stages from zero to a working team, starting with three bots (Chief of Staff, Goal Keeper, Inbox Manager), a pasted team rulebook, and copy-ready prompts that each name which bot they go into. The staged, one-seat-at-a-time structure is a useful model for onboarding non-technical colleagues without overwhelming them.",
+   "url": "https://robcressy.com/blog/how-to-use-grok-bot",
+   "also_fits": [],
+   "seq": 1090
+  },
+  {
+   "id": "2026-12-29-an-optimizer-bot-prompt-that-tracks-recurring-mistakes-acros",
+   "beat": "grok-bot",
+   "date": "2026-12-29",
+   "title": "An Optimizer Bot prompt that tracks recurring mistakes across your other bots",
+   "author": "@ecombreaker",
+   "summary": "Prompt: @ecombreaker shared a full setup prompt that creates an Optimizer Bot with a nightly 9 PM routine to ask other bots what went wrong, log every mistake to a JSON file, and propose one approval-gated rule only when the same root cause shows up two or three times in a week. It's a concrete way to make a fleet of team bots improve over time without anyone correcting each mistake by hand.",
+   "url": "https://x.com/ecombreaker/status/2137678480191943089",
+   "also_fits": [],
+   "seq": 1091
+  },
+  {
+   "id": "2026-12-29-skills-and-routines-grokbotguide",
+   "beat": "grok-bot",
+   "date": "2026-12-29",
+   "title": "Skills and routines (GrokBotGuide)",
+   "author": "@JeffShanCha (GrokBotGuide)",
+   "summary": "Guide: a short Dec 26 page that says a good skill covers six things (when to use it, inputs and access, steps, validation, what to return, and what needs approval) and recommends doing a task by hand, saving it as a skill, and only then putting it on a routine. The six-part checklist works as a review rubric when colleagues submit skills for shared team bots.",
+   "url": "https://grokbotguide.ai/en/advanced/skills-and-routines/",
+   "also_fits": [],
+   "seq": 1092
+  },
+  {
+   "id": "2026-12-29-grok-bot-use-cases-201-sourced-examples",
+   "beat": "grok-bot",
+   "date": "2026-12-29",
+   "title": "Grok Bot use cases: 201 sourced examples",
+   "author": "Agents In Use",
+   "summary": "Library: Agents In Use catalogs 201 Grok Bot cases, each linked to the person who reported it, with the most common categories being software and DevOps, money and bills, and work and operations. It's a searchable source of real, attributed examples for AI Fluency sessions when people ask what others actually use it for.",
+   "url": "https://agentsinuse.com/agents/grok-bot/",
+   "also_fits": [],
+   "seq": 1093
+  },
+  {
+   "id": "2026-12-29-i-did-48-hours-of-codex-work-in-my-weekend-spare-time-with-g",
+   "beat": "grok-bot",
+   "date": "2026-12-29",
+   "title": "I Did 48 Hours of Codex Work in My Weekend Spare Time (With Grok Bot)",
+   "author": "yumaiiii (@coldminmax)",
+   "summary": "Engineering: an X article reporting 112 commits across an internal Electron and Rust app using eight Grok Bots, with 114 of 122 messages sent to one coordinator bot that made 121 cross-bot dispatches, plus five rules: talk to one coordinator, prompt with outcomes and constraints, lock interfaces before fanning out into worktrees, never let a bot review its own PR, and queue overnight self-healing runs. The rules are specific enough to hand to Etherealize engineers as a starting playbook; this also fits the Swarms beat.",
+   "url": "https://x.com/coldminmax/status/2137183724454207871",
+   "also_fits": [
+    "swarms"
+   ],
+   "seq": 1094
+  },
+  {
+   "id": "2026-12-29-lauren-tan-s-multiplayer-grok-build-projects-with-a-coordina",
+   "beat": "grok-bot",
+   "date": "2026-12-29",
+   "title": "Lauren Tan's multiplayer Grok Build Projects with a coordinator and a Perf Demon",
+   "author": "Lauren Tan (@poteto, SpaceXSI)",
+   "summary": "Engineering: Tan posted stats from a project run in Grok Build where a main coordinator Project manages two other Projects (one she calls the Perf Demon), with four other people in the Projects, and said it relies on mechanical enforcement and shift-left checks rather than many skills. It shows how a SpaceXSI engineer structures shared, multi-person agent projects; this also fits the Swarms beat.",
+   "url": "https://x.com/poteto/status/2137749795133354178",
+   "also_fits": [
+    "swarms"
+   ],
+   "seq": 1095
+  },
+  {
+   "id": "2026-12-29-grok-bot-for-teams-how-to-share-one-bot",
+   "beat": "grok-bot",
+   "date": "2026-12-29",
+   "title": "Grok Bot for Teams: How to Share One Bot",
+   "author": "Grok Bot Explained",
+   "summary": "Operations: an independent Dec 26 explainer on Team Bots covering private chats, owner and manager approval of what the bot learns, Owner, Manager and Collaborator roles, whose apps and allowance it uses, and the admin switch for shared logins. It answers the questions colleagues ask before trusting a shared bot, including the warning that anyone using a shared login can act as that account.",
+   "url": "https://www.grokbotexplained.app/team-bots",
+   "also_fits": [],
+   "seq": 1096
+  },
+  {
+   "id": "2026-12-29-a-self-improving-grok-bot-content-team-where-every-bot-holds",
+   "beat": "grok-bot",
+   "date": "2026-12-29",
+   "title": "A self-improving Grok Bot content team where every bot holds a theory tested against real posts",
+   "author": "Dhru (@DhruTech)",
+   "summary": "Marketing: Dhru describes a Grok Bot team that researches hooks, tracks post performance, and generates videos, where no bot may reach a conclusion and each holds a theory that is rechecked against how posts actually performed at the start of every run. The theory-versus-data rule is a pattern Etherealize's marketing team could borrow for content bots.",
+   "url": "https://x.com/DhruTech/status/2137163083319812573",
+   "also_fits": [],
+   "seq": 1097
+  },
+  {
+   "id": "2026-12-29-how-i-post-1-000-viral-post-week-using-grok-bot",
+   "beat": "grok-bot",
+   "date": "2026-12-29",
+   "title": "How I post 1,000 Viral Post/Week Using Grok Bot",
+   "author": "Austin Armstrong",
+   "summary": "Marketing: a 17-minute Dec 24 video where Armstrong shows his workflow for finding posts that already performed, turning one podcast into many posts, and scheduling them across platforms with Grok Bot. It's volume-focused and includes affiliate links, but the repurposing steps are concrete enough to adapt for a small team's social calendar.",
+   "url": "https://www.youtube.com/watch?v=zmyxxYDCmvs",
+   "also_fits": [],
+   "seq": 1098
+  },
+  {
+   "id": "2026-12-29-grok-bot-team-plan-30-seats-enterprise-and-sales-use",
+   "beat": "grok-bot",
+   "date": "2026-12-29",
+   "title": "Grok Bot Team Plan: $30 Seats, Enterprise and Sales Use",
+   "author": "Nitish Garg (CellCog)",
+   "summary": "Sales and BD: CellCog's founder summarizes what a sales team pays for Team seats and what xAI's sales Team Bot templates do (account research, meeting briefs, Salesforce updates after calls, quotes), and says who should look elsewhere. Useful context for sizing a BD rollout and setting expectations about limits.",
+   "url": "https://cellcog.ai/blog/grok-bot-for-sales-teams/",
+   "also_fits": [],
+   "seq": 1099
+  },
+  {
+   "id": "2026-12-29-prebuilt-grok-bots-for-b2b-sales-reps",
+   "beat": "grok-bot",
+   "date": "2026-12-29",
+   "title": "Prebuilt Grok Bots for B2B Sales Reps",
+   "author": "AI Sales Stack",
+   "summary": "Sales and BD: a free guide to tailoring three prebuilt Grok Bots from the store for call prep, call scoring, and follow-up, with three copy-paste prompts, a sample run, and a first-week checklist; the author says setup took about 40 minutes. A short, practical starting kit for the BD team.",
+   "url": "https://ai-salesstack.com/guides/grok-bot-setup/",
+   "also_fits": [],
+   "seq": 1100
+  },
+  {
+   "id": "2026-12-29-grok-bot-chatgpt-or-claude-a-december-2026-breakdown",
+   "beat": "grok-bot",
+   "date": "2026-12-29",
+   "title": "Grok Bot, ChatGPT or Claude? A December 2026 breakdown",
+   "author": "Chris Kiefer (paintOS)",
+   "summary": "Finance: Kiefer, who runs a bookkeeping practice, explains why he uses Grok Bot for bookkeeping (it ran a client's QuickBooks Desktop migration overnight) and compares plans, cloud computers, routines, QuickBooks and HubSpot support, and data training settings across the three. A grounded, current comparison from someone doing finance operations, handy when colleagues ask why Grok Bot over Claude or ChatGPT.",
+   "url": "https://paintos.com/blog/which-ai-december-2026/",
+   "also_fits": [],
+   "seq": 1101
+  },
+  {
+   "id": "2026-12-29-manus-launches-persistent-mode-for-long-unattended-runs",
+   "beat": "grok-bot",
+   "date": "2026-12-29",
+   "title": "Manus launches Persistent Mode for long unattended runs",
+   "author": "Manus",
+   "summary": "Manus announced Persistent Mode on Dec 28, a setting where you state the goal and quality bar up front and the agent keeps building, testing, and refining for hours until it meets it. It's another competitor shipping long-running autonomous runs, worth comparing with what Grok Bot routines and Grok Build can do overnight.",
+   "url": "https://x.com/ManusAI/status/2137564796338008564",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 1102
+  },
   {
    "id": "2026-12-28-running-139-grok-bots-across-30-team-rooms-with-a-manager-bo",
    "beat": "grok-bot",
