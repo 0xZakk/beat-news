@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-29T07:44:34-06:00",
+ "updated": "2026-12-29T09:32:57-06:00",
  "issues": [
   {
    "beat": "grok-bot",
    "date": "2026-12-29",
    "summary": "Matt Palmer's holiday-edition walkthrough of new Grok Bot features leads the News section, along with a Grok Build tip for controlling the terminal app from other devices. Using Grok Bot well covers Palmer's three levels of adoption video, the three skills Lauren Tan says agents will need in 2027, Shedrack Akintayo's fourteen-specialist setup, Rob Cressy's staged team guide, an Optimizer Bot prompt that hunts recurring mistakes, a skills-and-routines checklist, and a library of 201 sourced use cases. Grok Bot by startup function covers engineering (an eight-bot weekend with Codex and Lauren Tan's multiplayer Grok Build Projects), operations (how Team Bots handle privacy, roles and shared logins), marketing (a content team whose bots must back every theory with real post data, and a high-volume posting workflow video), sales and BD (two sales-team guides), and finance (a bookkeeper comparing Grok Bot, Claude and ChatGPT). Competing and adjacent agent assistants covers Manus Persistent Mode."
+  },
+  {
+   "beat": "formal-verification",
+   "date": "2026-12-29",
+   "summary": "This week's Formal Verification issue leads with AWS's Doppio, a Lean proof checker that AI agents wrote in x86-64 assembly and proved correct against a reference checker, and Igor Konnov's report on fuzzing the TLA+ model checkers that agents now rely on. It also covers Corbulo's write-up of agents finding concurrency bugs with TLA+, AWS Greenlight's use of automated reasoning to bound agent behavior, Ant Group's Z3-based path testing for directive-following agents, a study on whether agreement across agent runs predicts patch correctness, and a harness for formally verified Rust CUDA kernels."
   },
   {
    "beat": "grok-bot",
@@ -817,6 +822,93 @@
     "agents"
    ],
    "seq": 1102
+  },
+  {
+   "id": "2026-12-29-aws-agents-build-doppio-a-lean-proof-checker-in-assembly-wit",
+   "beat": "formal-verification",
+   "date": "2026-12-29",
+   "title": "AWS agents build Doppio, a Lean proof checker in assembly with proofs of correctness",
+   "author": "Daejun Park, Soonho Kong and Marc Brooker (AWS)",
+   "summary": "AWS says agents wrote Doppio, a Lean proof checker, directly in x86-64 assembly and proved in Lean for each faster version that anything Doppio accepts is also accepted by their verified reference checker, and it used the fewest instructions of the 15 checkers in the Lean Kernel Arena on Mathlib. It is a concrete example of the verification-guided optimization loop Zakk would want for agent-written code: the agent can keep rewriting for speed while the proof, not a reviewer, checks that the guarantees still hold.",
+   "url": "https://leanprover.github.io/doppio/",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1103
+  },
+  {
+   "id": "2026-12-29-who-checks-the-model-checkers-hardened-testing-of-tlc-and-ap",
+   "beat": "formal-verification",
+   "date": "2026-12-29",
+   "title": "Who Checks the Model Checkers: hardened testing of TLC and Apalache",
+   "author": "Igor Konnov",
+   "summary": "Konnov's technical report, funded by the TLA+ Foundation, describes FuzzTLA, which cross-checks TLC and Apalache on generated specs and found 110 issues from August to December 2026, including four defects in TLC that gave incorrect verdicts. Agents now take model checker verdicts at face value, so a wrong 'no errors' from TLC is exactly the kind of false confidence Zakk should know about before leaning on TLA+ checks in agent workflows.",
+   "url": "https://arxiv.org/abs/2612.06013",
+   "also_fits": [],
+   "seq": 1104
+  },
+  {
+   "id": "2026-12-29-corbulo-on-finding-concurrency-bugs-with-agent-written-tla-m",
+   "beat": "formal-verification",
+   "date": "2026-12-29",
+   "title": "Corbulo on finding concurrency bugs with agent-written TLA+ models",
+   "author": "Corbulo",
+   "summary": "Corbulo describes having a coding agent read its code, write TLA+ models of the concurrent parts, and run the checker, which found a limit that could be exceeded after being lowered, results treated as final too early, and older updates overwriting newer ones, all missed by passing tests. It is a short, practical template for where to point an agent at TLA+ in an ordinary product codebase, with a table of when to use TLA+, Z3 or Lean.",
+   "url": "https://corbulo.ai/blog/formal-verification-with-coding-agents/",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1105
+  },
+  {
+   "id": "2026-12-29-aws-greenlight-uses-automated-reasoning-to-keep-agents-withi",
+   "beat": "formal-verification",
+   "date": "2026-12-29",
+   "title": "AWS Greenlight uses automated reasoning to keep agents within set rules",
+   "author": "Amazon",
+   "summary": "AWS announced Greenlight in preview at re:Invent on Dec 1: organizations write rules for their agents in natural language and Greenlight turns them into deterministic rules checked with automated reasoning, with AWS naming Datadog, Salesforce, PwC and Delta among companies looking at it. It is the first major cloud product that applies formal methods to agent permissions, which is relevant to how Zakk thinks about bounding agents that touch money or customer data.",
+   "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 1106
+  },
+  {
+   "id": "2026-12-29-agentgo-path-directed-testing-for-directive-following-llm-ag",
+   "beat": "formal-verification",
+   "date": "2026-12-29",
+   "title": "AgentGo: path-directed testing for directive-following LLM agents",
+   "author": "Jincheng Wang and Min Zheng (Ant Group)",
+   "summary": "The Ant Group paper compiles an agent's skills and SOPs into a control-flow graph, uses Z3 to synthesize a prompt that drives a chosen path, and checks traces against it; across 269 directives and 4,808 runs it reports reaching target paths 88.2% of the time versus 58.0% and finding 2.07 times more agent faults. It gives Zakk a way to test specific policy branches in a skill, such as identity checks before privileged actions, instead of only happy paths.",
+   "url": "https://arxiv.org/abs/2612.44623",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 1107
+  },
+  {
+   "id": "2026-12-29-can-agreement-across-agent-runs-serve-as-a-correctness-signa",
+   "beat": "formal-verification",
+   "date": "2026-12-29",
+   "title": "Can agreement across agent runs serve as a correctness signal?",
+   "author": "Aayush Garg, Jordi Cabot and Renzo Degiovanni (Luxembourg Institute of Science and Technology)",
+   "summary": "The authors ran SWE-agent six times per issue on SWE-bench Verified with nine LLMs and report that when runs converge on semantically equivalent patches, correctness reaches up to 76.3% for large models and 83.6% when two models agree, with the signal weakest on hard bugs. It is a cheap assurance check Zakk could add to agent coding pipelines where no spec or proof exists.",
+   "url": "https://arxiv.org/abs/2612.38770",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1108
+  },
+  {
+   "id": "2026-12-29-cuverflo-an-agent-harness-for-formally-verified-rust-cuda-ke",
+   "beat": "formal-verification",
+   "date": "2026-12-29",
+   "title": "CuVerFlo: an agent harness for formally verified Rust CUDA kernels",
+   "author": "Mahadi Hasan, Anamul Hoque Emtiaj, Xiayan Ji and Wenxi Wang",
+   "summary": "CuVerFlo gives coding agents Verus feedback plus trusted floating-point and GPU execution models, rejects spec changes and unauthorized assumptions, and the authors report the best agent solved all 30 kernel tasks with verified kernels that also passed tests built to catch reward hacking. Its guards against agents weakening specs or sneaking in assumptions are the design detail worth copying for any harness that asks agents to prove things.",
+   "url": "https://arxiv.org/abs/2612.29125",
+   "also_fits": [],
+   "seq": 1109
   },
   {
    "id": "2026-12-28-running-139-grok-bots-across-30-team-rooms-with-a-manager-bo",
