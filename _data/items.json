@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:35:02-06:00",
+ "updated": "2026-12-30T09:33:00-06:00",
  "issues": [
   {
    "beat": "grok-bot",
@@ -10,6 +10,11 @@
    "beat": "ai-enablement",
    "date": "2026-12-30",
    "summary": "This issue leads with Goldman Sachs' hedge fund survey, which puts AI spend at $20,262 per employee, up from $8,427 in June. It also covers K LINE's three company-wide AI KPIs and how it defined each one, Mitsubishi Heavy Industries' four-person team that built an internal AI workspace now used by 15,000 people a month, how Commonwealth Bank is taking lessons from engineering, where 80% of engineers use AI daily, to the rest of the bank, Infinite's report that agents now work 83% of its own compliance alerts on fiat and stablecoin payments, and South Korea's new AI ethics principles for workplaces."
+  },
+  {
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-30",
+   "summary": "A quiet holiday week for product releases, so this issue leans on research. A new benchmark from Mengjie Ren and colleagues, RealCodeBench, finds the best coding agent meets every requirement in only 22% of multi-turn scenarios, and Shanghai Jiao Tong University researchers report a code review system, FlashCodeReview, that uses 97.1% fewer tokens per pull request than a leading baseline. Two eval papers deal with judge validity and eval cost: Ankur Tomar shows benchmark labels disagree with human labels on 23% of enterprise agent runs, and Titrate from Singapore Management University and others cuts how many tasks you need to run to score an agent. It also catches up on two mid-December Anthropic releases the last issue missed: Claude Code 2.1.352 with stacked-branch code review and per-parameter MCP deny rules, and general availability of OpenTelemetry tracing on the Claude Platform."
   },
   {
    "beat": "grok-bot",
@@ -790,6 +795,80 @@
    "url": "https://biz.heraldcorp.com/article/10983653",
    "also_fits": [],
    "seq": 1123
+  },
+  {
+   "id": "2026-12-30-realcodebench-finds-the-top-coding-agent-meets-every-require",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-30",
+   "title": "RealCodeBench finds the top coding agent meets every requirement in only 22% of multi-turn scenarios",
+   "author": "Mengjie Ren, Guozhao Mo, Xingyu Li, and Jie Lou (arXiv)",
+   "summary": "RealCodeBench is a benchmark of 100 multi-turn coding scenarios rebuilt from recorded contributor-agent sessions, and the authors report that the best of nine agents (GPT-6.2 Sol) satisfied every requirement in only 22% of scenarios even though its mean final score was 88.81 out of 100. It gives a concrete number for the gap between benchmark scores and real sessions where requirements change mid-task, and the failure modes it names (violated constraints, stale state, regressions across turns) are the ones worth testing for when Etherealize engineers run long agent sessions.",
+   "url": "https://arxiv.org/abs/2612.46964",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 1124
+  },
+  {
+   "id": "2026-12-30-flashcodereview-cuts-ai-code-review-tokens-per-pull-request",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-30",
+   "title": "FlashCodeReview cuts AI code review tokens per pull request by 97.1%",
+   "author": "Xuning He, Zibin Feng, Yihong Dong, and colleagues (Shanghai Jiao Tong University RISE-X Lab, arXiv)",
+   "summary": "FlashCodeReview groups related changes in a pull request and loads them with their dependencies into one shared context before the model reasons, and the authors report a 7.3x speedup and 97.1% fewer tokens per pull request than a state-of-the-art baseline, while citing Anthropic's figure of $15 to $25 and about 20 minutes per Claude Code Review run. If AI review is going to run on every pull request, its cost per review starts to matter, and the paper shows that gathering context up front, instead of letting the agent explore file by file, is one way to bring that cost down.",
+   "url": "https://arxiv.org/abs/2612.45092",
+   "also_fits": [],
+   "seq": 1125
+  },
+  {
+   "id": "2026-12-30-benchmark-labels-disagree-with-human-labels-on-23-of-enterpr",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-30",
+   "title": "Benchmark labels disagree with human labels on 23% of enterprise agent runs, which skews LLM judges",
+   "author": "Ankur Tomar (arXiv)",
+   "summary": "Ankur Tomar hand-labeled every test run of four public agent benchmarks against their standard operating procedures and found the benchmark labels disagreed with the human labels on 23% of sampled runs, so judges tuned to benchmark labels scored 81% against those labels but 76% against the human ones. For anyone using an LLM judge to grade whether an agent followed a procedure, the paper suggests checking the judge against your own human labels, and reports that decision-procedure SOPs needed worked examples (84%) rather than the SOP alone (71%).",
+   "url": "https://arxiv.org/abs/2612.45506",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 1126
+  },
+  {
+   "id": "2026-12-30-titrate-scoring-llm-agents-accurately-while-running-fewer-be",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-30",
+   "title": "Titrate: scoring LLM agents accurately while running fewer benchmark tasks",
+   "author": "Junda He, Zhensu Sun, Yuling Shi, Zhou Yang, and David Lo (arXiv)",
+   "summary": "Titrate lets an evaluator pick an error tolerance in points and then picks benchmark tasks one at a time until the score is accurate enough, and the authors report up to 30% lower error than an adaptive baseline at the same budget and about 20% fewer runs on multi-attempt benchmarks. Agent evals are expensive to run in full on every model or prompt change, and this gives a principled way to decide when a partial run is good enough.",
+   "url": "https://arxiv.org/abs/2612.40453",
+   "also_fits": [],
+   "seq": 1127
+  },
+  {
+   "id": "2026-12-30-claude-code-2-1-352-adds-stacked-branch-code-review-and-per",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-30",
+   "title": "Claude Code 2.1.352 adds stacked-branch code review and per-parameter MCP deny rules",
+   "author": "Anthropic",
+   "summary": "Claude Code 2.1.352, released December 17, added /code-review --stack to review a branch and the branches it is stacked on in one run (with --comment posting each finding to its own branch's pull request), deny and ask rules on a single MCP tool parameter such as mcp__github__create_pull_request(repo:acme*), and a pluginRedirects managed setting that moves users from a plugin to a vetted copy. The per-parameter MCP rules and plugin redirects are guardrails an admin can set org-wide, which is finer control than allowing or blocking a whole tool.",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+   "also_fits": [
+    "ai-security"
+   ],
+   "seq": 1128
+  },
+  {
+   "id": "2026-12-30-opentelemetry-tracing-for-the-claude-platform-is-generally-a",
+   "beat": "ai-assisted-engineering",
+   "date": "2026-12-30",
+   "title": "OpenTelemetry tracing for the Claude Platform is generally available",
+   "author": "Anthropic",
+   "summary": "Anthropic made OpenTelemetry tracing generally available on the Claude Platform on December 16, including Claude Platform on AWS and Claude models on Google Cloud, with traces for Message Batches requests, tool use followed into MCP servers, and token usage and errors broken down by end user. Per-user token and error data in an existing observability tool is the basic input for tracking AI spend and failures by team, without building a separate logging layer.",
+   "url": "https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 1129
   },
   {
    "id": "2026-12-29-what-s-new-in-grok-bot-holiday-edition",
