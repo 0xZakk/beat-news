@@ -1,10 +1,15 @@
 {
- "updated": "2026-12-30T07:46:00-06:00",
+ "updated": "2026-12-30T08:35:02-06:00",
  "issues": [
   {
    "beat": "grok-bot",
    "date": "2026-12-30",
    "summary": "A shorter issue, since the Grok Bot release notes haven't changed since Dec 20. News covers Bloomberg's Mark Gurman saying Grok Bot's $300 and $800 annual plans don't give enough usage for the money. Using Grok Bot well covers Dave Gambrill's 21 habits gathered from the people who build Grok Bot, an annotated summary of Lauren Tan's launch-week Q&A with Matt Palmer on webhooks, usage and skills kept in Git, Michael Fenech's ten most-saved Grok Bot posts of 2026, and Omar from the Grok Bot team on naming bots by their job and having them report to one main bot. Grok Bot by startup function covers finance (Layerz keeping a financial model current with a monthly routine) and customer support (The Casual Leader's onboarding bot). Competing and adjacent agent assistants covers Anthropic letting Claude projects message each other."
+  },
+  {
+   "beat": "ai-enablement",
+   "date": "2026-12-30",
+   "summary": "This issue leads with Goldman Sachs' hedge fund survey, which puts AI spend at $20,262 per employee, up from $8,427 in June. It also covers K LINE's three company-wide AI KPIs and how it defined each one, Mitsubishi Heavy Industries' four-person team that built an internal AI workspace now used by 15,000 people a month, how Commonwealth Bank is taking lessons from engineering, where 80% of engineers use AI daily, to the rest of the bank, Infinite's report that agents now work 83% of its own compliance alerts on fiat and stablecoin payments, and South Korea's new AI ethics principles for workplaces."
   },
   {
    "beat": "grok-bot",
@@ -713,6 +718,78 @@
     "swarms"
    ],
    "seq": 1117
+  },
+  {
+   "id": "2026-12-30-goldman-sachs-hedge-fund-survey-ai-spend-per-employee-rose-f",
+   "beat": "ai-enablement",
+   "date": "2026-12-30",
+   "title": "Goldman Sachs hedge fund survey: AI spend per employee rose from $8,427 to $20,262 in five months",
+   "author": "Goldman Sachs (reported by Matt Robinson, AI Street)",
+   "summary": "Goldman Sachs surveyed 273 hedge funds managing $1.2 trillion in June and November 2026 and found 99% use generative AI, annual AI spend per employee more than doubled to $20,262, and only 18% name investment edge as the main goal. It gives Zakk an outside benchmark from finance for per-head AI spend and shows the firms are mostly buying productivity.",
+   "url": "https://www.ai-street.co/p/hedge-funds-spend-20k-per-employee",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1118
+  },
+  {
+   "id": "2026-12-30-k-line-hits-its-three-company-wide-generative-ai-targets-fou",
+   "beat": "ai-enablement",
+   "date": "2026-12-30",
+   "title": "K LINE hits its three company-wide generative AI targets four months early",
+   "author": "Kawasaki Kisen Kaisha (K LINE)",
+   "summary": "The Japanese shipping company set three KPIs in February: 100% weekly generative AI use at head office, 100 employee-built AI agents that more than one person uses, and 100 hours of AI collaboration per employee each year. It says it hit all three by November. The press release spells out how each metric is counted (for example, 3 minutes per prompt), which gives Zakk a concrete template for adoption targets he could set at Etherealize.",
+   "url": "https://www.kline.co.jp/en/news/csr/csr-20261222.html",
+   "also_fits": [],
+   "seq": 1119
+  },
+  {
+   "id": "2026-12-30-mitsubishi-heavy-industries-four-person-team-built-an-intern",
+   "beat": "ai-enablement",
+   "date": "2026-12-30",
+   "title": "Mitsubishi Heavy Industries' four-person team built an internal AI workspace used by 15,000 people a month",
+   "author": "ITmedia (Taichi Hamakawa), from an MHI talk at AI Engineering Summit",
+   "summary": "MHI's Shinya Harada described a chat and internal-document search tool that started with a 30-person trial in June 2025, went company-wide in April 2026, and reached 15,000 monthly users and about 310,000 chats a month. The team used coding agents to ship about 49 releases in seven months, used an AI agent to cut support work about 97%, and runs a separate evangelist team with monthly online sessions and site visits. It is a close match to what Zakk is doing: a very small team building internal AI and driving adoption at the same time. Article is in Japanese.",
+   "url": "https://www.itmedia.co.jp/business/articles/2612/23/news013.html",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 1120
+  },
+  {
+   "id": "2026-12-30-commonwealth-bank-takes-its-engineering-ai-playbook-to-the-r",
+   "beat": "ai-enablement",
+   "date": "2026-12-30",
+   "title": "Commonwealth Bank takes its engineering AI playbook to the rest of the bank",
+   "author": "iTnews (Brad Howarth)",
+   "summary": "CBA says 80% of its engineers now use AI tools daily, and Martha McKeen, who leads AI-powered engineering, has had her role expanded to cover AI adoption across the whole organization. She says the bank does not track licences provisioned and instead invests in daily learning and tools that help each team from day one. It is a bank-scale example of Zakk's own plan: start with engineering, then carry the lessons to non-technical teams.",
+   "url": "https://www.itnews.com.au/news/why-people-come-first-in-commbanks-ai-enabled-workplace-630936",
+   "also_fits": [],
+   "seq": 1121
+  },
+  {
+   "id": "2026-12-30-infinite-says-ai-agents-now-work-83-of-its-own-compliance-al",
+   "beat": "ai-enablement",
+   "date": "2026-12-30",
+   "title": "Infinite says AI agents now work 83% of its own compliance alerts, and it is selling them",
+   "author": "Infinite (PR Newswire)",
+   "summary": "Infinite, a payments company that handles fiat and stablecoin flows, says its onboarding, transaction monitoring, RFI and unusual-activity agents work about 83% of its compliance alerts and cut business onboarding from about eight days to one. The agents run inside a governed layer that holds the policies and review gates. It is a crypto-adjacent firm reporting numbers from its own internal compliance work, the sort of operational use case Etherealize's credit products will also need.",
+   "url": "https://www.prnewswire.com/news-releases/infinite-launches-infinite-agents-the-ai-workforce-for-fintechs-and-financial-institutions-302973557.html",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 1122
+  },
+  {
+   "id": "2026-12-30-south-korea-issues-ai-ethics-principles-for-the-workplace",
+   "beat": "ai-enablement",
+   "date": "2026-12-30",
+   "title": "South Korea issues AI ethics principles for the workplace",
+   "author": "Ministry of Employment and Labor, Korea (reported by The Herald Business)",
+   "summary": "The ministry's seven principles say humans must make key decisions about workers' duties and conditions even when AI is used for reviews or job assignments, that companies should explain AI's impact on workers and consult them beforehand, and that AI should not be used to surveil workers unjustly. It is an early government statement on workplace AI policy that Zakk can compare against his own internal AI use guidance.",
+   "url": "https://biz.heraldcorp.com/article/10983653",
+   "also_fits": [],
+   "seq": 1123
   },
   {
    "id": "2026-12-29-what-s-new-in-grok-bot-holiday-edition",
