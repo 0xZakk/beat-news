@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-29T09:32:57-06:00",
+ "updated": "2026-12-30T07:46:00-06:00",
  "issues": [
+  {
+   "beat": "grok-bot",
+   "date": "2026-12-30",
+   "summary": "A shorter issue, since the Grok Bot release notes haven't changed since Dec 20. News covers Bloomberg's Mark Gurman saying Grok Bot's $300 and $800 annual plans don't give enough usage for the money. Using Grok Bot well covers Dave Gambrill's 21 habits gathered from the people who build Grok Bot, an annotated summary of Lauren Tan's launch-week Q&A with Matt Palmer on webhooks, usage and skills kept in Git, Michael Fenech's ten most-saved Grok Bot posts of 2026, and Omar from the Grok Bot team on naming bots by their job and having them report to one main bot. Grok Bot by startup function covers finance (Layerz keeping a financial model current with a monthly routine) and customer support (The Casual Leader's onboarding bot). Competing and adjacent agent assistants covers Anthropic letting Claude projects message each other."
+  },
   {
    "beat": "grok-bot",
    "date": "2026-12-29",
@@ -613,6 +618,102 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-30-mark-gurman-says-grok-bot-s-annual-plans-don-t-give-enough-u",
+   "beat": "grok-bot",
+   "date": "2026-12-30",
+   "title": "Mark Gurman says Grok Bot's annual plans don't give enough usage for the price",
+   "author": "Mark Gurman (Bloomberg)",
+   "summary": "Gurman posted on Dec 28 that Grok Bot is good but not worth $800 a year, that the $300 annual plan gets 'a basically worthless amount of tokens,' and that usage could slip behind cheaper Dots and Muse; the post drew about 221,000 views and 259 replies. Usage limits are the complaint most likely to come up as Zakk moves more of the company onto Grok Bot, so it's worth knowing how this argument is going in public. The cost angle also fits the AI-Assisted Engineering, Evals, and Cost beat.",
+   "url": "https://x.com/markgurman/status/2137752135379177627",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1110
+  },
+  {
+   "id": "2026-12-30-i-studied-the-people-who-actually-build-grok-bot-21-things-t",
+   "beat": "grok-bot",
+   "date": "2026-12-30",
+   "title": "I Studied the People Who Actually Build Grok Bot: 21 things they do",
+   "author": "Dave Gambrill",
+   "summary": "Tutorial: an X article that pulls 21 habits from SpaceXSI staff's guides, posts, Lee Robinson's Stanford lecture and the Lauren Tan and Matt Palmer Q&As, such as handing off whole outcomes, connecting tools first with more than one account per connection, and starting with one clear job before building a fleet. Each habit links back to the guide or post it came from, so it works as a ready-made reading list for the AI Fluency program.",
+   "url": "https://x.com/gambrill/status/2137867409230790808",
+   "also_fits": [],
+   "seq": 1111
+  },
+  {
+   "id": "2026-12-30-grok-bot-q-a-with-lauren-tan-timestamped-notes",
+   "beat": "grok-bot",
+   "date": "2026-12-30",
+   "title": "Grok Bot Q&A with Lauren Tan: timestamped notes",
+   "author": "Lauren Tan and Matt Palmer (SpaceXSI)",
+   "summary": "Tutorial: Lauren Tan's site has timestamped notes from her 86-minute launch-week livestream with Matt Palmer, where she says routines burn tokens on every wake while webhooks wake a bot only when something happens, that cutting or merging routines is her first money-saving tip, and that stable behavior belongs in a skill kept in Git. These are the cost and reliability habits Zakk would want every team member to pick up, from someone on the team that builds the product.",
+   "url": "https://poteto.fyi/en/interviews/grok-bot-q-and-a-with-lauren-tan/",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 1112
+  },
+  {
+   "id": "2026-12-30-michael-fenech-s-10-most-saved-grok-bot-posts-of-2026",
+   "beat": "grok-bot",
+   "date": "2026-12-30",
+   "title": "Michael Fenech's 10 most saved Grok Bot posts of 2026",
+   "author": "@Michael_Fenech_",
+   "summary": "Tutorial: a Dec 29 roundup of his ten most-bookmarked Grok Bot posts this year, with save counts, including one Page per project that every bot reads first, a monthly audit of where bots still wait on you, a backup and recovery checklist for your setup, and a six-point audit of what your bots can access. The backup and access audits are good habits to require when people get their own bots at work.",
+   "url": "https://x.com/Michael_Fenech_/status/2137940707566567799",
+   "also_fits": [],
+   "seq": 1113
+  },
+  {
+   "id": "2026-12-30-name-bots-after-their-job-and-have-them-report-to-one-main-b",
+   "beat": "grok-bot",
+   "date": "2026-12-30",
+   "title": "Name bots after their job and have them report to one main bot",
+   "author": "Omar (@omarmsimon, Grok Bot team)",
+   "summary": "Tip: Omar, who builds Grok Bot at SpaceXSI, posted on Dec 29 that bots work better named after the task they own instead of a human name, each kept narrow so its skills and rules can be tuned, all reporting to one principal bot that you actually talk to. That's a simple naming and structure rule for a team guide, and the reporting setup also fits the Swarms beat.",
+   "url": "https://x.com/omarmsimon/status/2137781994486403377",
+   "also_fits": [
+    "swarms"
+   ],
+   "seq": 1114
+  },
+  {
+   "id": "2026-12-30-how-to-build-a-financial-model-with-grok-bot-and-keep-it-up",
+   "beat": "grok-bot",
+   "date": "2026-12-30",
+   "title": "How to Build a Financial Model with Grok Bot, and Keep It Up to Date",
+   "author": "Anthony Barbey (Layerz)",
+   "summary": "Finance: Layerz, which sells a modeling tool, writes that Grok Bot built a cash forecast from an 87-line bank export in about six minutes in its Nov 3 test, and argues the hard part is month two, since every rerun inside the bot's sandbox makes a new file unless the model lives outside it over MCP. The point about keeping the working file outside the bot and using a monthly routine to update it applies to any finance workflow Zakk sets up, whatever tool holds the model.",
+   "url": "https://layerz.cc/blog/grok-bot-financial-model",
+   "also_fits": [],
+   "seq": 1115
+  },
+  {
+   "id": "2026-12-30-how-to-onboard-new-customers-with-a-grok-bot-meet-onbo",
+   "beat": "grok-bot",
+   "date": "2026-12-30",
+   "title": "How to Onboard New Customers with a Grok Bot: Meet Onbo",
+   "author": "The Casual Leader",
+   "summary": "Customer support: a written guide and video for a Grok Bot named Onbo that sorts new signups each morning into who started, who got a first win and who stalled after seven days, ranks who to call first, and logs everything while the human does the talking. It's a concrete watch, flag and log bot with its own Gmail address, a pattern that fits any team at Etherealize that onboards outside users.",
+   "url": "https://www.thecasualleader.com/toolkits/grok-bot-for-customer-onboarding",
+   "also_fits": [],
+   "seq": 1116
+  },
+  {
+   "id": "2026-12-30-claude-projects-can-now-message-each-other",
+   "beat": "grok-bot",
+   "date": "2026-12-30",
+   "title": "Claude projects can now message each other",
+   "author": "Anthropic",
+   "summary": "Anthropic added a beta on Dec 22 that lets one Claude project send messages to your other projects on Pro, Max and Ultra plans, asking 'Allow once' or 'Always allow' the first time and with a per-project off switch. It's Anthropic's version of Grok Bot's cross-bot handoffs, and the first-time permission prompt is a control worth comparing when Zakk sets rules for bots talking to each other; it also fits the Swarms beat.",
+   "url": "https://claude.com/changelog/projects-can-message-each-other",
+   "also_fits": [
+    "swarms"
+   ],
+   "seq": 1117
+  },
   {
    "id": "2026-12-29-what-s-new-in-grok-bot-holiday-edition",
    "beat": "grok-bot",
