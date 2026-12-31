@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-30T09:33:00-06:00",
+ "updated": "2026-12-31T07:44:08-06:00",
  "issues": [
+  {
+   "beat": "grok-bot",
+   "date": "2026-12-31",
+   "summary": "This issue covers four news items, four items on using Grok Bot well, three function examples (customer support and marketing), and one comparison of competing agent assistants. The news is Grok Bot's new merchant program for online stores, Elon Musk opening a Grok 5 beta to select users, routine buttons in Pages, and linking more than one phone number to a Bot on iMessage. The using-well items are @Michael_Fenech_'s 30 lessons from 80 hours of testing, a list of self-improving Bots from the marketplace, a GitHub tune-up kit for bloated Bots, and a podcast clip arguing for one agent over a team of Bots."
+  },
   {
    "beat": "grok-bot",
    "date": "2026-12-30",
@@ -628,6 +633,138 @@
   }
  ],
  "items": [
+  {
+   "id": "2026-12-31-grok-bot-opens-a-merchant-program-so-online-stores-can-add-t",
+   "beat": "grok-bot",
+   "date": "2026-12-31",
+   "title": "Grok Bot opens a merchant program so online stores can add their catalogs",
+   "author": "Grok Bot (SpaceXAI)",
+   "summary": "SpaceXAI launched Grok Bot Merchants on Dec 30: stores allow Grok Bot's signed requests (Web Bot Auth) in their CDN, claim their site in a merchant portal, and upload a product catalog so the Bot can recommend products and go through checkout for shoppers. It shows Grok Bot moving into agent shopping with verifiable bot traffic, which is worth knowing as Bots start taking actions on outside sites for the people you're onboarding.",
+   "url": "https://grok.com/bot-shopping-partner",
+   "also_fits": [],
+   "seq": 1130
+  },
+  {
+   "id": "2026-12-31-elon-musk-opens-a-grok-5-beta-to-select-users",
+   "beat": "grok-bot",
+   "date": "2026-12-31",
+   "title": "Elon Musk opens a Grok 5 beta to select users",
+   "author": "Elon Musk",
+   "summary": "Musk posted on Dec 31 that the new Grok model beats all publicly released frontier models on some internal Tesla and SpaceX engineering benchmarks, that it will be called Grok 5, and that a beta is open to a select group of users for feedback. Grok Bot runs on Grok models, so a model change is likely to affect quality and usage for your team in the coming weeks.",
+   "url": "https://x.com/elonmusk/status/2138440381725319215",
+   "also_fits": [],
+   "seq": 1131
+  },
+  {
+   "id": "2026-12-31-routine-buttons-are-live-in-grok-bot-pages",
+   "beat": "grok-bot",
+   "date": "2026-12-31",
+   "title": "Routine buttons are live in Grok Bot Pages",
+   "author": "@blankspeaker",
+   "summary": "@blankspeaker posted that you can now ask your Bot to add a button to a Page that runs a routine, using a sales report that refreshes totals and lists orders waiting to ship as the example. A Page with a run button is an easy way to give non-technical teammates a report they can refresh themselves without opening a chat.",
+   "url": "https://x.com/blankspeaker/status/2137942380590637262",
+   "also_fits": [],
+   "seq": 1132
+  },
+  {
+   "id": "2026-12-31-grok-bot-rolls-out-multiple-phone-numbers-on-imessage",
+   "beat": "grok-bot",
+   "date": "2026-12-31",
+   "title": "Grok Bot rolls out multiple phone numbers on iMessage",
+   "author": "@blankspeaker",
+   "summary": "@blankspeaker posted that Grok Bot is rolling out support for linking both a work and a personal number to the same Bot on iMessage, through Settings → Link another phone. It matters for people at the company who want to text their Bot from a work phone without setting up a second Bot.",
+   "url": "https://x.com/blankspeaker/status/2138479957735338053",
+   "also_fits": [],
+   "seq": 1133
+  },
+  {
+   "id": "2026-12-31-michael-fenech-s-30-lessons-from-80-hours-of-testing-grok-bo",
+   "beat": "grok-bot",
+   "date": "2026-12-31",
+   "title": "@Michael_Fenech_'s 30 lessons from 80 hours of testing Grok Bot",
+   "author": "@Michael_Fenech_",
+   "summary": "Tutorial: @Michael_Fenech_ lists 30 findings from his own experiments, such as 15 of 55 memory notes coming back cut at exactly 500 characters, clicking through a website costing about 213,000 tokens versus 51,000 with a browser script, and a sloppy prompt scoring 12/13 once and -4 on a rerun. These are measured, copyable rules (short memory notes, test a script before making a routine, run important prompts three times) that fit directly into your AI Fluency material.",
+   "url": "https://x.com/Michael_Fenech_/status/2138298820593135888",
+   "also_fits": [],
+   "seq": 1134
+  },
+  {
+   "id": "2026-12-31-ten-marketplace-bots-that-review-and-improve-your-other-bots",
+   "beat": "grok-bot",
+   "date": "2026-12-31",
+   "title": "Ten marketplace Bots that review and improve your other Bots",
+   "author": "@Mahaximus_",
+   "summary": "Tutorial: @Mahaximus_ lists ten Bots for maintaining a setup, including nightly improvement, finding wasted usage, giving each Bot a clear job, one shared memory, turning chats into skills, and cleaning stale memory and dead routines, each changing things only after your yes. A maintenance Bot like these is a pattern you could hand to teammates whose setups grow messy after a few weeks.",
+   "url": "https://x.com/Mahaximus_/status/2138003745074229416",
+   "also_fits": [],
+   "seq": 1135
+  },
+  {
+   "id": "2026-12-31-chat-clear-and-optimization-package-for-bloated-grok-bots",
+   "beat": "grok-bot",
+   "date": "2026-12-31",
+   "title": "Chat-clear and optimization package for bloated Grok Bots",
+   "author": "ziggysglizzygreaseco (GitHub)",
+   "summary": "Tutorial: a public GitHub kit that bundles a read-only Report Card scoring a whole setup out of 100, Dr. Eggbot for building one-job Bots, and a chat-clear skill that rebuilds a long-running Bot fresh while carrying over its rules, routines, webhooks and voice. Long conversations burning usage is a common complaint, and this gives you a concrete reset procedure to test before recommending it.",
+   "url": "https://github.com/ziggysglizzygreaseco/Chat-Clear-and-Grok-Bot-Optimization-Package-by-Ziggy",
+   "also_fits": [],
+   "seq": 1136
+  },
+  {
+   "id": "2026-12-31-aaron-makelky-argues-one-agent-with-subagents-beats-a-team-o",
+   "beat": "grok-bot",
+   "date": "2026-12-31",
+   "title": "Aaron Makelky argues one agent with subagents beats a team of Grok Bots",
+   "author": "Aaron Makelky (@theaaron)",
+   "summary": "Tutorial: in a clip from the AI Rabbit Holes Podcast with Ryan Doser, Makelky says a team of Grok Bot agents looks cool but is slow and inefficient, and that he prefers one agent that delegates and spawns subagents he never sees. It is a useful counterpoint when you decide how many Bots each teammate should run, since every extra Bot also uses more of the shared limit.",
+   "url": "https://x.com/theaaron/status/2138317468997439956",
+   "also_fits": [],
+   "seq": 1137
+  },
+  {
+   "id": "2026-12-31-a-small-shop-s-grok-bot-resolves-a-double-billing-support-ca",
+   "beat": "grok-bot",
+   "date": "2026-12-31",
+   "title": "A small shop's Grok Bot resolves a double-billing support case end to end",
+   "author": "@Texas_Twins_Dad",
+   "summary": "Customer support: @Texas_Twins_Dad says his Bot matched emails, orders and payments for a customer charged twice after buying a gift subscription, found the cause, canceled the monthly plan, issued a refund and drafted an apology email. It is a concrete support workflow to show teammates, though you'd want refunds behind an approval step for a company setup.",
+   "url": "https://x.com/Texas_Twins_Dad/status/2138495735519703197",
+   "also_fits": [],
+   "seq": 1138
+  },
+  {
+   "id": "2026-12-31-mike-fishbein-s-content-marketing-tool-stack-with-grok-bot-a",
+   "beat": "grok-bot",
+   "date": "2026-12-31",
+   "title": "Mike Fishbein's content marketing tool stack with Grok Bot as the hub",
+   "author": "Mike Fishbein",
+   "summary": "Marketing: Mike Fishbein lays out the tools his 'Personal Head of Content' Bot connects to, including X trend pulls, TikTok and Reels transcript mining, Fireflies call notes turned into posts, Exa podcast search, and hook scoring, with routines that keep a draft ready without prompting. It gives your marketing team a specific list of inputs to wire into a content routine.",
+   "url": "https://x.com/mfishbein/status/2138417219621265846",
+   "also_fits": [],
+   "seq": 1139
+  },
+  {
+   "id": "2026-12-31-ericosiu-clones-ad-funnels-by-sharing-them-to-grok-bot",
+   "beat": "grok-bot",
+   "date": "2026-12-31",
+   "title": "@ericosiu clones ad funnels by sharing them to Grok Bot",
+   "author": "@ericosiu",
+   "summary": "Marketing: @ericosiu describes seeing a working ad funnel, sharing it to Grok Bot to rebuild with his own offers and brand guidelines, and having the Bot push to his stack and prepare screens and a staging link. It shows the share-sheet as a quick capture path for marketing work, which is easy to teach.",
+   "url": "https://x.com/ericosiu/status/2138512181897666600",
+   "also_fits": [],
+   "seq": 1140
+  },
+  {
+   "id": "2026-12-31-felipe-chaves-compares-claude-duet-dots-grok-bot-and-meta-mu",
+   "beat": "grok-bot",
+   "date": "2026-12-31",
+   "title": "Felipe Chaves compares Claude Duet, Dots, Grok Bot and Meta Muse after holiday testing",
+   "author": "Felipe Chaves",
+   "summary": "Chaves says the four share a persistent-agent base but split into a Slack metaphor (Claude Duet) and a messaging metaphor (Grok Bot's multiple Bots), notes that Dots chats don't burn ChatGPT limits while delegated tasks do, and questions whether many Bots beat one when each burns tokens. It is a short, current read on how competitors frame team agents, useful when people at the company ask why Grok Bot over Claude or ChatGPT.",
+   "url": "https://x.com/felipetchaves/status/2138010992730681850",
+   "also_fits": [],
+   "seq": 1141
+  },
   {
    "id": "2026-12-30-mark-gurman-says-grok-bot-s-annual-plans-don-t-give-enough-u",
    "beat": "grok-bot",
