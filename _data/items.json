@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:33:02-06:00",
+ "updated": "2026-12-31T09:11:48-06:00",
  "issues": [
   {
    "beat": "swarms",
@@ -10,6 +10,11 @@
    "beat": "grok-bot",
    "date": "2026-12-31",
    "summary": "This issue covers four news items, four items on using Grok Bot well, three function examples (customer support and marketing), and one comparison of competing agent assistants. The news is Grok Bot's new merchant program for online stores, Elon Musk opening a Grok 5 beta to select users, routine buttons in Pages, and linking more than one phone number to a Bot on iMessage. The using-well items are @Michael_Fenech_'s 30 lessons from 80 hours of testing, a list of self-improving Bots from the marketplace, a GitHub tune-up kit for bloated Bots, and a podcast clip arguing for one agent over a team of Bots."
+  },
+  {
+   "beat": "ai-security",
+   "date": "2026-12-31",
+   "summary": "Six items, mostly first-hand accounts of how people ran LLMs to find real bugs. An XBOW researcher explains how an LLM found both Crashpad bugs behind a Chrome sandbox escape and built most of the exploit while he designed the plan. Eye Security publishes the 12-step agent process it used to find a CVSS 10.0 chain in ASUS Control Center, and Accretion Labs walks through a Solana bug in Light Protocol that AI auditors keep missing in its backtests. The Ruby2Shell advisory credits Veria Labs, Anthropic and an OpenAI collaboration for the same Ruby heap overflow, Daniel Stenberg's year-end curl numbers show what AI-assisted reporting does to a maintainer, and a PMLR paper measures how much the harness matters across 24 model setups on a codebase with non-public bugs."
   },
   {
    "beat": "grok-bot",
@@ -845,6 +850,76 @@
     "ai-assisted-engineering"
    ],
    "seq": 1147
+  },
+  {
+   "id": "2026-12-31-crashing-the-crashpad-how-an-llm-found-and-exploited-two-chr",
+   "beat": "ai-security",
+   "date": "2026-12-31",
+   "title": "Crashing the Crashpad: how an LLM found and exploited two Chrome sandbox-escape bugs",
+   "author": "A. Luksenberg, XBOW Labs",
+   "summary": "Luksenberg writes that an LLM found both Crashpad bugs (one leaks a single bit, the other writes a fixed value) and built most of the exploit that turns them into a renderer sandbox escape with a CFI bypass, while he described the state he needed, gave it the constraints, and checked its solutions in GDB against the source. It is a rare step-by-step account of splitting exploit work between a human and a model, including the parts the model proposed on its own, and it goes deeper on the Crashpad stage of the XBOW Chrome chain covered on Nov 19.",
+   "url": "https://xbow.com/labs/research/crashing-the-crashpad",
+   "also_fits": [],
+   "seq": 1148
+  },
+  {
+   "id": "2026-12-31-eye-security-s-kitten-process-a-12-step-agent-workflow-that",
+   "beat": "ai-security",
+   "date": "2026-12-31",
+   "title": "Eye Security's Kitten process: a 12-step agent workflow that found CVE-2026-75754 in ASUS Control Center",
+   "author": "Niels Teusink, Eye Security",
+   "summary": "Eye Security had Claude Code follow a 12-step process (get the software, reverse engineer it, map the attack surface before hunting, prove every finding against a lab target, write notes at each step) with tool skills for Binary Ninja and ILSpy, and found a CVSS 10.0 chain of a leaked key, an exposed Guacamole servlet and a hardcoded root password, starting on a $20 Claude Pro plan. Teusink is candid about where the agent skipped steps, chased the end goal and got stuck, and the process is published as skills on GitHub, so it is a workflow you can copy.",
+   "url": "https://labs.eye.security/ai-vulnerability-discovery-using-the-kitten-process-how-we-found-cve-2026-75754/",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1149
+  },
+  {
+   "id": "2026-12-31-a-critical-light-protocol-bug-that-ai-auditors-keep-missing",
+   "beat": "ai-security",
+   "date": "2026-12-31",
+   "title": "A critical Light Protocol bug that AI auditors keep missing",
+   "author": "Robert Reith, Accretion Labs",
+   "summary": "Accretion walks through a critical bug it found in Light Protocol's Solana token program upgrade, where an account created through Anchor's generated IDL instructions in the old version could be treated as a token account by the new one, and says AI auditors in its hackhack.ai backtests keep missing it. Their guess is that the models reason only about accounts the new code can create, not the state an upgrade inherits, which is a concrete blind spot to test any smart contract AI auditor against.",
+   "url": "https://accretion.xyz/blog/a-critical-bug-that-ai-misses",
+   "also_fits": [],
+   "seq": 1150
+  },
+  {
+   "id": "2026-12-31-ruby2shell-cve-2026-132825-a-ruby-heap-overflow-found-indepe",
+   "beat": "ai-security",
+   "date": "2026-12-31",
+   "title": "Ruby2Shell (CVE-2026-132825): a Ruby heap overflow found independently by Veria, Anthropic and an OpenAI collaboration",
+   "author": "Veria Labs",
+   "summary": "Veria's advisory covers a one-byte heap overflow in Ruby's upcasing of the German sharp s that reaches remote code execution on default Rails and Sinatra and hit GitHub Enterprise Server, GitLab and Mastodon; Veria says it found the bug on its own and was first to show RCE, and the Ruby advisory also credits Stephan Lipp (Ada Logics) and Anthropic, with Moritz Sanft working with OpenAI as another discoverer. Several AI-assisted teams landing the same bug in mature code is a sign of how crowded this kind of hunting has become, and of how short the window between discovery and rediscovery now is.",
+   "url": "https://verialabs.com/ruby2shell/",
+   "also_fits": [],
+   "seq": 1151
+  },
+  {
+   "id": "2026-12-31-curl-2026-unwrapped-what-ai-assisted-vulnerability-reports-d",
+   "beat": "ai-security",
+   "date": "2026-12-31",
+   "title": "curl 2026 unwrapped: what AI-assisted vulnerability reports did to curl this year",
+   "author": "Daniel Stenberg, curl",
+   "summary": "Stenberg's year-end post shows vulnerability reports and confirmed curl vulnerabilities both rising sharply, says there is basically no report now that doesn't use AI to some extent, and explains that the load led curl to end its bug bounty, take July off and handle low and medium issues in public. It is the maintainer's side of LLM bug hunting, with his idea of watching the average age of reported bugs to tell when the wave peaks.",
+   "url": "https://daniel.haxx.se/blog/2026/12/21/curl-2026-unwrapped-with-graphs/",
+   "also_fits": [],
+   "seq": 1152
+  },
+  {
+   "id": "2026-12-31-how-much-does-the-harness-matter-and-for-whom-a-multi-model",
+   "beat": "ai-security",
+   "date": "2026-12-31",
+   "title": "How much does the harness matter, and for whom? A multi-model study of LLM vulnerability discovery",
+   "author": "Ganni Galea Curmi and Ben Wilde (CAMLIS 2026, PMLR)",
+   "summary": "The authors ran 24 model and runner setups through an open-source harness (static screening, agent investigation, self-revalidation, independent review, isolated PoC confirmation) on a production codebase whose bugs were not public, and report 265 confirmed root causes, with no single setup finding more than about 60% and 14.3% found by only one model. They also report that a CodeQL call graph in the prompt helped smaller models by 20 to 86% but the frontier model by 2%, and that cheaper models came close at about a tenth of the cost, which is useful when deciding what to spend on a hunting pipeline.",
+   "url": "https://proceedings.mlr.press/v349/galea-curmi26a.html",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1153
   },
   {
    "id": "2026-12-30-mark-gurman-says-grok-bot-s-annual-plans-don-t-give-enough-u",
