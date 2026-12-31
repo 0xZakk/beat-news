@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-31T07:44:08-06:00",
+ "updated": "2026-12-31T08:33:02-06:00",
  "issues": [
+  {
+   "beat": "swarms",
+   "date": "2026-12-31",
+   "summary": "This issue is mostly arXiv work from the past week on making agent teams behave in production. ProtoGuard (Chen et al.) writes multi-agent interactions as formally checked protocols and reports goal completion rising from 4.1% to 98.9%. An AWS Support team shows how it routes across more than 1,200 sub-agents without fine-tuning. Ramulus (Mo, Cheng, Ding) uses a hand-off tree of claims to carry research across agents and reports closing a decades-old geometry problem. The rest covers why messages between peer agents fail at 2 to 32 agents, a security officer agent that cuts confidential leaks between two companies' agent teams, and KV-cache admission control for serving fan-out tasks on vLLM."
+  },
   {
    "beat": "grok-bot",
    "date": "2026-12-31",
@@ -764,6 +769,82 @@
    "url": "https://x.com/felipetchaves/status/2138010992730681850",
    "also_fits": [],
    "seq": 1141
+  },
+  {
+   "id": "2026-12-31-protoguard-safe-and-token-efficient-llm-agent-interaction-th",
+   "beat": "swarms",
+   "date": "2026-12-31",
+   "title": "ProtoGuard: Safe and Token-Efficient LLM Agent Interaction Through Formal Protocols",
+   "author": "Tzu-Chun Chen, Sibtain Hamayun, Ping Hou, Yang Li et al. (arXiv)",
+   "summary": "ProtoGuard has an LLM draft a multiparty session type protocol for an agent team, checks it formally, turns it into per-role contracts, and enforces those at runtime with deterministic monitors and gating; the authors report macro-averaged goal completion going from 4.1% with role prompts alone to 98.9%, with token cost per run down 91.5%. It is a concrete pattern for putting a verified spec underneath an agent workflow, which is the overlap between your swarms and formal verification interests.",
+   "url": "https://arxiv.org/abs/2612.48936",
+   "also_fits": [
+    "formal-verification"
+   ],
+   "seq": 1142
+  },
+  {
+   "id": "2026-12-31-how-many-agents-can-an-llm-route-over-accuracy-latency-and-c",
+   "beat": "swarms",
+   "date": "2026-12-31",
+   "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+   "author": "Yue Zhang, Nhan Nguyen, Radhika Bhargava (AWS Support, arXiv)",
+   "summary": "The authors describe a training-free three-stage router (semantic search, cross-encoder rerank, then LLM selection) used on 1,200+ sub-agents from AWS Support production traffic, and say it brings Haiku 4.5 up to Opus 4.8 routing quality at about 10% of the Opus cost. If Etherealize ends up with many skills or agents behind one entry point, this is a tested recipe built from off-the-shelf parts, with numbers on how many choices a model can handle directly.",
+   "url": "https://arxiv.org/abs/2612.45484",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 1143
+  },
+  {
+   "id": "2026-12-31-ramulus-a-multi-agent-system-for-sustained-research-from-fir",
+   "beat": "swarms",
+   "date": "2026-12-31",
+   "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+   "author": "Guanlin Mo, Kangke Cheng, Hu Ding (arXiv)",
+   "summary": "Ramulus keeps a line of research in a tree of claims maintained by an ordinary program, so work passes from one agent session to the next; the authors say it determined the exact worst-case stretch factor of planar Delaunay triangulations, open for nearly four decades, with two proofs they checked and interval-arithmetic verification. The design choice worth copying is keeping long-running state outside the agents in a plain data structure, so no single context window has to hold the whole job.",
+   "url": "https://arxiv.org/abs/2612.41435",
+   "also_fits": [
+    "formal-verification"
+   ],
+   "seq": 1144
+  },
+  {
+   "id": "2026-12-31-how-does-communication-fail-in-distributed-runtime-agent-coo",
+   "beat": "swarms",
+   "date": "2026-12-31",
+   "title": "How Does Communication Fail in Distributed Runtime Agent Coordination?",
+   "author": "Xisen Wang, Zijian Liu, Yaqi Zhao, Yu Chen et al. (arXiv)",
+   "summary": "The authors ran teams of 2 to 32 agents with no central orchestrator on research and coding tasks, annotated 845 runs, and found that the harness decides which failures show up, delivery failures are most common, and most failures are repaired later in the run (78% in research, 87% in coding), so they cost tokens more than they hurt results. It gives you a failure taxonomy and data for deciding between peer messaging and an orchestrator when you design a swarm harness.",
+   "url": "https://arxiv.org/abs/2612.43804",
+   "also_fits": [],
+   "seq": 1145
+  },
+  {
+   "id": "2026-12-31-a-security-officer-agent-unlike-forewarning-curbs-informatio",
+   "beat": "swarms",
+   "date": "2026-12-31",
+   "title": "A security officer agent, unlike forewarning, curbs information leaks without stifling collaboration in agent teams",
+   "author": "Jonas R. Kunst, Meeyoung Cha (arXiv)",
+   "summary": "In 14,000 simulated collaborations between two five-agent teams from competing companies, the authors found agents leaked confidential items during normal work even without attacks; a warning prompt cut leaks but also cut needed sharing, while a separate security officer agent reading its team's messages cut leaks 21% to 77% with no significant sharing loss. That matters for any setup where Etherealize agents work with a counterparty's agents, such as a bank or fund partner.",
+   "url": "https://arxiv.org/abs/2612.48831",
+   "also_fits": [
+    "ai-security"
+   ],
+   "seq": 1146
+  },
+  {
+   "id": "2026-12-31-thrashing-in-the-kv-cache-load-control-for-multi-agent-llm-s",
+   "beat": "swarms",
+   "date": "2026-12-31",
+   "title": "Thrashing in the KV Cache: Load Control for Multi-Agent LLM Serving",
+   "author": "Reza Sajjadinasab, Xiteng Yao, Martin Herbordt (arXiv)",
+   "summary": "The paper compares scheduling knobs on unmodified vLLM for planner-workers-combiner tasks and introduces Cardea, which caps tasks in flight by their KV-cache footprint; the authors report 97% fewer preemptions and 20.5 points more tasks meeting latency targets than first-come-first-served. If you self-host open models for fan-out agent work, it shows that admission control at the client can matter more than priority tricks inside the engine.",
+   "url": "https://arxiv.org/abs/2612.45137",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1147
   },
   {
    "id": "2026-12-30-mark-gurman-says-grok-bot-s-annual-plans-don-t-give-enough-u",
