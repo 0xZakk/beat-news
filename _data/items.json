@@ -1,10 +1,15 @@
 {
- "updated": "2027-01-01T07:48:52-06:00",
+ "updated": "2027-01-01T08:40:25-06:00",
  "issues": [
   {
    "beat": "grok-bot",
    "date": "2027-01-01",
    "summary": "This issue covers eight news items, eight items on using Grok Bot well, three function examples (marketing and engineering), and two pieces on competing agent assistants. The news is mostly Grok Bot 1.17.0, which @blankspeaker reports is rolling out local computer use on the Mac, Tailscale tailnets, a spend approval card and order tracking, with call prompts, Contacts sync, Okta identity Bots and a share warning in testing, plus SpaceXSI's official Grok 5 beta launch and double usage through January 4. The using-well items include Corey Ganim's ten lessons from 500 hours, Miles Deutscher's six tips from Grok University, a write-up on cutting usage after one update ate 42% of a weekly limit, and a timeline of everything Grok Bot shipped in 2026. The function items are a company that rebuilt its marketing and call center reporting with seven Bots overnight, an engineer's receptionist and chief-of-staff setup, and a content team's tool stack. The competing section has CNET's roundup of the 2026 agent launches and a comparison of Agently, OpenBot, Grok Bot and Meta Muse."
+  },
+  {
+   "beat": "ai-enablement",
+   "date": "2027-01-01",
+   "summary": "A short holiday issue. It leads with OpenAI's case study on MUFG Bank, which made an AI e-learning course a condition of getting ChatGPT Enterprise, put an AI champion in each department, and saw about 1,800 custom GPTs built in four months across roughly 35,000 staff. It also covers Vivo's AI Champions program in Brazil, which sets a return yardstick before each project starts, Kyowon Group's 25 AI champions who start work this month after a four-month training program, and an LSE survey of 9,446 responses showing that trained employees use AI at work far more often than untrained ones."
   },
   {
    "beat": "swarms",
@@ -894,6 +899,50 @@
     "ai-security"
    ],
    "seq": 1174
+  },
+  {
+   "id": "2027-01-01-mufg-bank-makes-ai-training-a-condition-of-chatgpt-enterpris",
+   "beat": "ai-enablement",
+   "date": "2027-01-01",
+   "title": "MUFG Bank makes AI training a condition of ChatGPT Enterprise access for about 35,000 staff",
+   "author": "OpenAI (customer story, in Japanese)",
+   "summary": "OpenAI's case study says MUFG Bank is rolling ChatGPT Enterprise out to all of its roughly 35,000 employees, requires staff to finish an AI e-learning course before they get access, and has placed an AI champion in each department. MUFG reports about 100% training completion among people given accounts, more than 1,800 custom GPTs built in the four months after custom GPT training, and a 20 to 30% cut in work on certain research tasks. It gives Zakk a finance-industry example of two choices he could copy at Etherealize: tying access to a short course, and counting employee-built GPTs as an adoption metric. MUFG's staff say the main blocker was people not knowing how to use it, not technical issues.",
+   "url": "https://openai.com/ja-JP/index/mufg/",
+   "also_fits": [],
+   "seq": 1175
+  },
+  {
+   "id": "2027-01-01-vivo-s-ai-champions-program-100-staff-from-100-departments-w",
+   "beat": "ai-enablement",
+   "date": "2027-01-01",
+   "title": "Vivo's AI Champions program: 100 staff from 100 departments, with a return target set before each project starts",
+   "author": "NeoFeed (Brazil, in Portuguese)",
+   "summary": "NeoFeed reports that Brazilian telecom Vivo is training 100 senior specialists, one from each of 100 departments, over a 90-day program in three stages: find the problem, design the solution and its metrics, then build and ship it. The first cohort of 37 found 129 AI opportunities, department heads approve projects in monthly meetings, and VP of people Fernando Luciano says the gains are expected to cover at least the program's annual salary cost. It is a detailed champions-network design Zakk could borrow, especially agreeing how each project's return will be measured before the work starts.",
+   "url": "https://neofeed.com.br/inovacao/a-vivo-quer-ir-alem-do-hype-da-ia-e-escalou-100-funcionarios-para-mostrar-o-retorno/",
+   "also_fits": [],
+   "seq": 1176
+  },
+  {
+   "id": "2027-01-01-kyowon-group-appoints-25-ai-champions-after-a-training-progr",
+   "beat": "ai-enablement",
+   "date": "2027-01-01",
+   "title": "Kyowon Group appoints 25 AI champions after a training program that produced 33 projects",
+   "author": "NBNTV Global (Kim Seul-bin)",
+   "summary": "The Korean education and consumer group picked 25 employees for expertise and AI skill, trained them with group sessions and one-on-one mentoring from AI experts, and had them build 33 AI projects on their own work, three of which were shown at a December 21 demo day. The champions formally start in January 2027, with jobs that include finding AI uses in each business unit, building solutions, and teaching colleagues. It shows what a company-wide champions cohort looks like when a company sets it up formally, which Zakk can compare with Etherealize's much smaller team.",
+   "url": "https://www.nbntv.co.kr/en/news/articleView.html?idxno=4029564",
+   "also_fits": [],
+   "seq": 1177
+  },
+  {
+   "id": "2027-01-01-lse-survey-93-of-trained-employees-use-ai-at-work-compared-w",
+   "beat": "ai-enablement",
+   "date": "2027-01-01",
+   "title": "LSE survey: 93% of trained employees use AI at work, compared with 57% of untrained ones",
+   "author": "Hitoshi Nishimura, Daniel Jolles and Grace Lordan, LSE Business Review",
+   "summary": "Drawing on 9,446 survey responses over three years, the LSE authors report workplace AI use rising from 29% in 2024 to 74% in 2026, and employees getting AI training rising from 31% to 56%. They find that access to training explains more of the usage gap than age does: 93% of trained employees use AI at work against 57% of untrained ones. It gives Zakk outside evidence for putting training ahead of tool access, and a reason not to assume younger staff will pick AI up on their own.",
+   "url": "https://blogs.lse.ac.uk/businessreview/2026/12/30/beyond-ai-adoption-making-work-more-inclusive-and-productive-in-2027/",
+   "also_fits": [],
+   "seq": 1178
   },
   {
    "id": "2026-12-31-grok-bot-opens-a-merchant-program-so-online-stores-can-add-t",
