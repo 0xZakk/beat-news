@@ -1,6 +1,11 @@
 {
- "updated": "2026-12-31T09:11:48-06:00",
+ "updated": "2027-01-01T07:48:52-06:00",
  "issues": [
+  {
+   "beat": "grok-bot",
+   "date": "2027-01-01",
+   "summary": "This issue covers eight news items, eight items on using Grok Bot well, three function examples (marketing and engineering), and two pieces on competing agent assistants. The news is mostly Grok Bot 1.17.0, which @blankspeaker reports is rolling out local computer use on the Mac, Tailscale tailnets, a spend approval card and order tracking, with call prompts, Contacts sync, Okta identity Bots and a share warning in testing, plus SpaceXSI's official Grok 5 beta launch and double usage through January 4. The using-well items include Corey Ganim's ten lessons from 500 hours, Miles Deutscher's six tips from Grok University, a write-up on cutting usage after one update ate 42% of a weekly limit, and a timeline of everything Grok Bot shipped in 2026. The function items are a company that rebuilt its marketing and call center reporting with seven Bots overnight, an engineer's receptionist and chief-of-staff setup, and a content team's tool stack. The competing section has CNET's roundup of the 2026 agent launches and a comparison of Agently, OpenBot, Grok Bot and Meta Muse."
+  },
   {
    "beat": "swarms",
    "date": "2026-12-31",
@@ -643,6 +648,253 @@
   }
  ],
  "items": [
+  {
+   "id": "2027-01-01-grok-bot-1-17-0-turns-on-local-computer-use-on-the-mac",
+   "beat": "grok-bot",
+   "date": "2027-01-01",
+   "title": "Grok Bot 1.17.0 turns on local computer use on the Mac",
+   "author": "@blankspeaker",
+   "summary": "@blankspeaker reports that 1.17.0 is rolling out local computer use: the Bot asks with a permission card that lasts only for that turn before it uses a Mac app, and a live bar with a Stop button stays on screen while it works. This is the biggest change for staff at Etherealize who rely on desktop-only apps, and it is worth a short note in the rollout guide on how the per-turn permission works.",
+   "url": "https://x.com/blankspeaker/status/2138622164773536064",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 1154
+  },
+  {
+   "id": "2027-01-01-spacexsi-launches-grok-5-in-beta",
+   "beat": "grok-bot",
+   "date": "2027-01-01",
+   "title": "SpaceXSI launches Grok 5 in beta",
+   "author": "SpaceXSI (@grok)",
+   "summary": "SpaceXSI's @grok account announced Grok 5 as available in beta on Dec 31, following Elon Musk's earlier post about select users; @blankspeaker notes SpaceXSI puts it at 60 on the Artificial Analysis index, up from 34 for Grok 4.7, and that access is by request. If it reaches Bots on the team plan, model quality and speed complaints from the rollout may change, so it is worth watching when it opens up.",
+   "url": "https://x.com/grok/status/2138742482674540769",
+   "also_fits": [],
+   "seq": 1155
+  },
+  {
+   "id": "2027-01-01-grok-bot-1-17-0-turns-on-personal-and-company-tailscale-tail",
+   "beat": "grok-bot",
+   "date": "2027-01-01",
+   "title": "Grok Bot 1.17.0 turns on personal and company Tailscale tailnets",
+   "author": "@blankspeaker",
+   "summary": "@blankspeaker reports that Tailscale support is rolling out in 1.17.0, so a Bot can join a personal or company tailnet and reach private internal services, with latency, peer count and key expiry shown on the card. This is the sanctioned way to give Bots access to internal tools without exposing them to the internet, which matters for any internal service you want Bots to use.",
+   "url": "https://x.com/blankspeaker/status/2138628776464613654",
+   "also_fits": [
+    "agents"
+   ],
+   "seq": 1156
+  },
+  {
+   "id": "2027-01-01-grok-bot-shows-a-spend-approval-card-before-orders-and-track",
+   "beat": "grok-bot",
+   "date": "2027-01-01",
+   "title": "Grok Bot shows a spend approval card before orders, and tracks orders and flights in the Library",
+   "author": "@blankspeaker",
+   "summary": "@blankspeaker reports that in 1.17.0 a Bot shows the merchant and total in chat before an order goes through, and the Library now tracks packages and flights with status and cancel buttons. A visible approval step before spending is a useful control to point to when people ask whether Bots can buy things on a company card.",
+   "url": "https://x.com/blankspeaker/status/2138724110096310273",
+   "also_fits": [],
+   "seq": 1157
+  },
+  {
+   "id": "2027-01-01-grok-bot-is-testing-conversion-of-personal-bots-into-okta-id",
+   "beat": "grok-bot",
+   "date": "2027-01-01",
+   "title": "Grok Bot is testing conversion of personal Bots into Okta identity Bots",
+   "author": "@blankspeaker",
+   "summary": "@blankspeaker reports a 1.17.0 test that promotes an idle personal Bot to a team Bot through your identity provider, where Okta creates the Bot's own user, email and apps, usage is billed to the team plan, and the change is permanent. As a team admin, this would let people who built a good personal Bot hand it to the company without rebuilding it, so it's worth knowing before anyone starts rebuilding by hand.",
+   "url": "https://x.com/blankspeaker/status/2138659386751119716",
+   "also_fits": [],
+   "seq": 1158
+  },
+  {
+   "id": "2027-01-01-grok-bot-is-testing-a-warning-that-sharing-a-bot-can-share-i",
+   "beat": "grok-bot",
+   "date": "2027-01-01",
+   "title": "Grok Bot is testing a warning that sharing a Bot can share its files, skills, credentials and connectors",
+   "author": "@blankspeaker",
+   "summary": "@blankspeaker reports that Grok Bot is testing a reminder at the share step, because sharing a Bot can give collaborators its files, skills, credentials and connectors by default. This belongs in the team's sharing guidance now, before the in-app warning ships.",
+   "url": "https://x.com/blankspeaker/status/2138698197736521937",
+   "also_fits": [
+    "ai-security"
+   ],
+   "seq": 1159
+  },
+  {
+   "id": "2027-01-01-grok-bot-is-testing-call-prompts-and-contacts-sync-in-1-17-0",
+   "beat": "grok-bot",
+   "date": "2027-01-01",
+   "title": "Grok Bot is testing call prompts and Contacts sync in 1.17.0",
+   "author": "@blankspeaker",
+   "summary": "@blankspeaker reports two features in testing and not yet rolled out: a prompt when you join a Zoom, Meet or Teams call that sends your Bot in with one click, and Contacts sync so a Bot can find numbers and emails. Call prompts would make it easier for staff to get Bot notes from meetings without remembering to invite it.",
+   "url": "https://x.com/blankspeaker/status/2138675017982554143",
+   "also_fits": [],
+   "seq": 1160
+  },
+  {
+   "id": "2027-01-01-grok-bot-double-usage-runs-until-january-4",
+   "beat": "grok-bot",
+   "date": "2027-01-01",
+   "title": "Grok Bot double usage runs until January 4",
+   "author": "@blankspeaker",
+   "summary": "@blankspeaker says the holiday double usage runs until January 4 and shows as a card under Settings and Usage. It's a short window to run heavier setup work, such as building skills or backfilling routines, before normal limits return.",
+   "url": "https://x.com/blankspeaker/status/2138625314309976470",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1161
+  },
+  {
+   "id": "2027-01-01-corey-ganim-s-ten-lessons-from-500-hours-of-grok-bot",
+   "beat": "grok-bot",
+   "date": "2027-01-01",
+   "title": "Corey Ganim's ten lessons from 500 hours of Grok Bot",
+   "author": "Corey Ganim",
+   "summary": "Tutorial: Corey Ganim lists what he learned running 16 Bots in five lanes (sales, marketing, intelligence, operations, finance) with 25+ routines, including starting with one Chief of Staff, treating skills as the asset and Bots as disposable, a shared AGENTS.md knowledge base in GitHub, and letting Bots only draft. It is one of the more concrete operating models posted so far and maps closely to how a 34-person company could organize team Bots.",
+   "url": "https://x.com/coreyganim/status/2138984285893775629",
+   "also_fits": [],
+   "seq": 1162
+  },
+  {
+   "id": "2027-01-01-miles-deutscher-s-six-tips-from-grok-university-for-running",
+   "beat": "grok-bot",
+   "date": "2027-01-01",
+   "title": "Miles Deutscher's six tips from Grok University for running 20 Bots",
+   "author": "Miles Deutscher",
+   "summary": "Tutorial: Miles Deutscher summarizes what he took from SpaceX's free Grok University course: a Chief of Staff Bot as the front door, briefing each Bot like a new hire with what it must never do, saving every correction as a rule, and proving a task in chat before making it a skill and then a routine. These are easy to reuse as the core checklist in an AI Fluency session.",
+   "url": "https://x.com/milesdeutscher/status/2138775991187300803",
+   "also_fits": [],
+   "seq": 1163
+  },
+  {
+   "id": "2027-01-01-one-website-update-used-42-of-a-weekly-grok-bot-limit-and-ho",
+   "beat": "grok-bot",
+   "date": "2027-01-01",
+   "title": "One website update used 42% of a weekly Grok Bot limit, and how I AM DEGEN LABS cut usage",
+   "author": "I AM DEGEN LABS",
+   "summary": "Tutorial: The author says one weekly site update burned 41.8% of their weekly limit in about four hours, then moved screenshots, link checks and scanners to a local model on a Mac mini, cut a scanner from 11 runs a day to 3, and paused routines nobody read. It is a practical checklist for spotting usage leaks as more people at Etherealize run routines.",
+   "url": "https://x.com/IamDegenLabs/status/2138962051833708952",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1164
+  },
+  {
+   "id": "2027-01-01-a-timeline-of-everything-grok-bot-shipped-in-2026",
+   "beat": "grok-bot",
+   "date": "2027-01-01",
+   "title": "A timeline of everything Grok Bot shipped in 2026",
+   "author": "@0xMorlex",
+   "summary": "Tutorial: @0xMorlex lays out 36 Grok Bot updates across 143 days, from the August 11 beta through 1.0 on November 11 and Team Bots, alongside Matt Palmer's videos and Lauren Tan's setups. It is a ready-made history slide for onboarding people who joined the rollout late.",
+   "url": "https://x.com/0xMorlex/status/2138722194272215511",
+   "also_fits": [],
+   "seq": 1165
+  },
+  {
+   "id": "2027-01-01-dejan-krstic-s-bot-team-including-a-bot-that-audits-his-toke",
+   "beat": "grok-bot",
+   "date": "2027-01-01",
+   "title": "Dejan Krstic's Bot team, including a Bot that audits his token spend",
+   "author": "Aakash Gupta",
+   "summary": "Tutorial: Aakash Gupta describes how Dejan Krstic runs named Grok Bots for separate jobs, including one whose only job is to audit his token spend and flag over-engineering and one that updates Linear and Jira and writes status updates, while he uses Claude Code for hands-on problems. A dedicated spend-audit Bot is a pattern worth copying for the team plan.",
+   "url": "https://x.com/aakashgupta/status/2138410258238447672",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1166
+  },
+  {
+   "id": "2027-01-01-grok-bot-skills-vs-routines-what-each-does-and-when-to-use-w",
+   "beat": "grok-bot",
+   "date": "2027-01-01",
+   "title": "Grok Bot skills vs routines: what each does and when to use which",
+   "author": "Rosh Perera (whatshouldmybotdo.com)",
+   "summary": "Tutorial: Rosh Perera's guide explains that a skill is how a job is done and a routine is when it runs, covers how to save and find both, lists limits, and gives three skill-and-routine pairs to start with. It is a clean reference to link in onboarding for people confused about which one to make.",
+   "url": "https://whatshouldmybotdo.com/guides/grok-bot-skills-vs-routines",
+   "also_fits": [],
+   "seq": 1167
+  },
+  {
+   "id": "2027-01-01-how-to-set-up-grok-bot-routines-and-skills-with-examples",
+   "beat": "grok-bot",
+   "date": "2027-01-01",
+   "title": "How to set up Grok Bot routines and skills, with examples",
+   "author": "CNR Code",
+   "summary": "Tutorial: This step-by-step guide follows the docs' order (do the task by hand, make it reliable, save a skill, then schedule a routine) and ends with three business examples. It works as a hands-on exercise for a learn/teach/show session.",
+   "url": "https://cnrcode.com/guides/grok-bot/routines-and-skills",
+   "also_fits": [],
+   "seq": 1168
+  },
+  {
+   "id": "2027-01-01-skills-dojo-s-14-grok-bot-skills-grouped-by-job",
+   "beat": "grok-bot",
+   "date": "2027-01-01",
+   "title": "Skills Dojo's 14 Grok Bot skills grouped by job",
+   "author": "Skills Dojo",
+   "summary": "Tutorial: Skills Dojo lists 14 public SKILL.md skills that pair with Grok Bots, grouped by research, watching, writing, reading files, planning posts and checking work, and says plainly it did not test them inside Grok Bot. It is a starting list for finding shared skills, but each one needs a read before anyone installs it.",
+   "url": "https://skillsdojo.com/guides/best-grok-bot-skills",
+   "also_fits": [],
+   "seq": 1169
+  },
+  {
+   "id": "2027-01-01-marketing-a-company-rebuilt-its-ads-call-analysis-and-websit",
+   "beat": "grok-bot",
+   "date": "2027-01-01",
+   "title": "Marketing: a company rebuilt its ads, call analysis and website with seven Grok Bots overnight",
+   "author": "@JPRbiz",
+   "summary": "Marketing: @JPRbiz says seven Grok Bots rebuilt his company's Google Ads, sorted about 2,900 RingCentral call records into roughly 1,050 real calls to find miss rates, and ran a 148-page website content audit over one night, with the lead Bot estimating 75 to 120 hours of human work. It is a concrete example of Bots doing cross-functional marketing and operations work in one push.",
+   "url": "https://x.com/JPRbiz/status/2138913718981317095",
+   "also_fits": [],
+   "seq": 1170
+  },
+  {
+   "id": "2027-01-01-engineering-a-receptionist-agent-a-chief-of-staff-agent-and",
+   "beat": "grok-bot",
+   "date": "2027-01-01",
+   "title": "Engineering: a receptionist agent, a chief of staff agent and a review loop behind 310K lines of code",
+   "author": "@jiatastic520",
+   "summary": "Engineering: The PodPitch engineer describes a setup where a receptionist agent takes in email, Slack and Intercom, a chief of staff agent routes work, and every change goes through an agentic loop so about 90% of changes ship without his review. The triage-first design is useful for thinking about how engineering Bots at Etherealize should decide what needs a human.",
+   "url": "https://x.com/jiatastic520/status/2138678746689249755",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1171
+  },
+  {
+   "id": "2027-01-01-marketing-jake-castillo-s-content-stack-with-grokbot-for-res",
+   "beat": "grok-bot",
+   "date": "2027-01-01",
+   "title": "Marketing: Jake Castillo's content stack with GrokBot for research and X scraping",
+   "author": "Jake Castillo",
+   "summary": "Marketing: Jake Castillo lists the tools behind 450+ pieces of content a month, using GrokBot for trend and outlier alerts and pulling X data several times a week, Claude Code for other platforms, Notion for storage, and Postiz and Beehiiv for scheduling. It shows where Grok Bot fits next to other tools in a real marketing workflow.",
+   "url": "https://x.com/jakecastilloooo/status/2138991254171951384",
+   "also_fits": [],
+   "seq": 1172
+  },
+  {
+   "id": "2027-01-01-cnet-from-openclaw-to-muse-2026-was-the-year-of-the-ai-agent",
+   "beat": "grok-bot",
+   "date": "2027-01-01",
+   "title": "CNET: From OpenClaw to Muse, 2026 was the year of the AI agent",
+   "author": "Macy Meyer (CNET)",
+   "summary": "CNET's year-end roundup walks through OpenClaw, OpenAI's Dots, Google's Spark and Gemini agent, Meta's Muse, and Anthropic's Claude Duet, which it describes as aimed at business owners and professionals. It is a quick map of the competing agents staff are likely to ask about during the rollout.",
+   "url": "https://www.cnet.com/tech/services-and-software/from-openclaw-to-muse-2026-was-the-year-of-the-ai-agent/",
+   "also_fits": [],
+   "seq": 1173
+  },
+  {
+   "id": "2027-01-01-comparing-agently-openbot-grok-bot-and-meta-muse-on-control",
+   "beat": "grok-bot",
+   "date": "2027-01-01",
+   "title": "Comparing Agently, OpenBot, Grok Bot and Meta Muse on control, privacy and cost",
+   "author": "@MyPassion_M9T",
+   "summary": "@MyPassion_M9T compares four agents on approvals, data agreements and running cost, noting Agently routes sends and payments through approval, OpenBot defaults to full access, and Grok Bot's Bots share one VM per account so separate Bots are not separate security boundaries. That last point is worth stating in the team's Bot setup guidance.",
+   "url": "https://x.com/MyPassion_M9T/status/2138945836721783154",
+   "also_fits": [
+    "ai-security"
+   ],
+   "seq": 1174
+  },
   {
    "id": "2026-12-31-grok-bot-opens-a-merchant-program-so-online-stores-can-add-t",
    "beat": "grok-bot",
