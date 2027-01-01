@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:40:25-06:00",
+ "updated": "2027-01-01T09:03:00-06:00",
  "issues": [
   {
    "beat": "grok-bot",
@@ -10,6 +10,11 @@
    "beat": "ai-enablement",
    "date": "2027-01-01",
    "summary": "A short holiday issue. It leads with OpenAI's case study on MUFG Bank, which made an AI e-learning course a condition of getting ChatGPT Enterprise, put an AI champion in each department, and saw about 1,800 custom GPTs built in four months across roughly 35,000 staff. It also covers Vivo's AI Champions program in Brazil, which sets a return yardstick before each project starts, Kyowon Group's 25 AI champions who start work this month after a four-month training program, and an LSE survey of 9,446 responses showing that trained employees use AI at work far more often than untrained ones."
+  },
+  {
+   "beat": "agentic-engineering",
+   "date": "2027-01-01",
+   "summary": "This week's issue covers how teams ran agents with less supervision at the turn of the year: Salesforce's EngOS, which drives Claude workflows for 3,000 developers from structured ticket fields; Addy Osmani's 12 practices for handing Claude Code bigger work; re:cinq's cost and throughput numbers from a weekend of an autonomous ticket-to-PR agent; Coder's six-step framework for unattended agent jobs, built around its Doc-Check workflow; and Armin Ronacher's year-end argument that slow verification loops, not humans, are now the bottleneck."
   },
   {
    "beat": "swarms",
@@ -943,6 +948,69 @@
    "url": "https://blogs.lse.ac.uk/businessreview/2026/12/30/beyond-ai-adoption-making-work-more-inclusive-and-productive-in-2027/",
    "also_fits": [],
    "seq": 1178
+  },
+  {
+   "id": "2027-01-01-salesforce-how-engos-runs-claude-based-autonomous-engineerin",
+   "beat": "agentic-engineering",
+   "date": "2027-01-01",
+   "title": "Salesforce: How EngOS runs Claude-based autonomous engineering for 3,000 developers",
+   "author": "Billy Ma (Salesforce Engineering)",
+   "summary": "Billy Ma, a Principal Architect at Salesforce, describes EngOS, a lightweight wrapper around Claude that drives autonomous workflows off structured fields in Salesforce's internal work-item tracker (assignee, team, status, record type, scheduled build), and he says one cloud segment's 72 requested workflows collapsed into nine, with 56% of work items getting an automatic pull request for human validation in early results. Zakk could copy two specific moves: make the ticket the deterministic source of truth for which repo, branch, and skills an agent uses instead of letting the agent interpret intent, and lazy-load conventions like branch and PR naming as skills rather than stuffing them into always-on context.",
+   "url": "https://engineering.salesforce.com/claude-beyond-code-generation-architecting-autonomous-engineering-at-scale/",
+   "also_fits": [
+    "swarms"
+   ],
+   "seq": 1179
+  },
+  {
+   "id": "2027-01-01-addy-osmani-how-to-hand-claude-code-bigger-work",
+   "beat": "agentic-engineering",
+   "date": "2027-01-01",
+   "title": "Addy Osmani: How to hand Claude Code bigger work",
+   "author": "Addy Osmani (Anthropic)",
+   "summary": "Addy Osmani, who works on Claude Code at Anthropic, published 12 practices for handing an agent whole problems, starting with a one-time session where Claude learns how to start and test the app and writes that down as a skill, then covering having Claude interview you before a big job, challenging its conclusion with a second Claude, a Stop hook that triggers tests, and deciding what you will review before the work is done. The rule \"if you have to correct Claude twice, make it a rule\" and the run-and-test skill are both easy to roll out at Etherealize as team defaults.",
+   "url": "https://addyo.substack.com/p/how-to-hand-claude-code-bigger-work",
+   "also_fits": [],
+   "seq": 1180
+  },
+  {
+   "id": "2027-01-01-re-cinq-352-tickets-and-23-merges-from-an-autonomous-coding",
+   "beat": "agentic-engineering",
+   "date": "2027-01-01",
+   "title": "re:cinq: 352 tickets and 23 merges from an autonomous coding agent in one weekend",
+   "author": "re:cinq",
+   "summary": "re:cinq let the autonomous agent in Lore, its open-source software factory, pick its own tickets across four repos for a weekend in October and published the numbers: 255 of 352 tickets were already done, the step that defines a failing test for \"done\" took 37% of AI spend, the AI worked 45 of 821 open-to-merge hours because of the team's own 24-hour minimum PR age, and cost came to roughly $105 to $143 per merge. It is one of the few honest cost and throughput breakdowns of an unattended ticket-to-PR loop, and the finding that a stale, spec-generated backlog wasted most of the money is a useful check before Zakk points agents at a ticket queue.",
+   "url": "https://re-cinq.com/blog/autonomous-coding-agent",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1181
+  },
+  {
+   "id": "2027-01-01-coder-six-steps-for-running-unattended-agent-jobs-on-its-own",
+   "beat": "agentic-engineering",
+   "date": "2027-01-01",
+   "title": "Coder: Six steps for running unattended agent jobs on its own repos",
+   "author": "Kodie Dower, Ben Potter, and Jenna Beckett (Coder)",
+   "summary": "Coder's team walks through Doc-Check, a GitHub Action that starts an agent on every pull request to flag missing docs updates, as the model for its framework: pick one job that is safe to get wrong, have a subject-matter expert write the steps into a skill, give the job its own environment and narrowly scoped identity, start it in advising mode, and prove it with evals before widening its permissions. Ben Potter's test of assuming the agent is already prompt-injected, so a hijacked Doc-Check can only post junk comments and spend about $10, is a concrete design check Zakk can apply to any scheduled agent job.",
+   "url": "https://coder.com/blog/building-autonomous-agent-workflows-you-can-trust",
+   "also_fits": [
+    "ai-assisted-engineering"
+   ],
+   "seq": 1182
+  },
+  {
+   "id": "2027-01-01-armin-ronacher-endings-and-beginnings",
+   "beat": "agentic-engineering",
+   "date": "2027-01-01",
+   "title": "Armin Ronacher: Endings and Beginnings",
+   "author": "Armin Ronacher",
+   "summary": "In his year-end post, Armin Ronacher says he was wrong in January to think models had peaked, that humans are no longer the main bottleneck, and that the constraint is now slow verification loops, with teams moving development into ephemeral cloud boxes and experimenting with agent-first languages and tooling. It is a senior practitioner's argument for spending effort on faster feedback (build, test, and compile-time checks in milliseconds instead of minutes), which fits the verification-first theme in the Salesforce and Osmani items; the formal-verification angle also touches that beat.",
+   "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+   "also_fits": [
+    "formal-verification"
+   ],
+   "seq": 1183
   },
   {
    "id": "2026-12-31-grok-bot-opens-a-merchant-program-so-online-stores-can-add-t",
